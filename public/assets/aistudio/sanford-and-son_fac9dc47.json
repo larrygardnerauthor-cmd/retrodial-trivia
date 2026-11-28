@@ -1,0 +1,282 @@
+{
+  "id": "sanford-and-son",
+  "title": "Sanford and Son",
+  "amazonQuery": "Sanford and Son complete series DVD",
+  "questions": [
+    {
+      "q": "What is Fred Sanford's line of business in Watts, Los Angeles?",
+      "options": [
+        "Junk and salvage dealer",
+        "Auto mechanic",
+        "Diner owner",
+        "Barber"
+      ],
+      "correctIndex": 0,
+      "fact": "Fred operated Sanford and Son Salvage out of his home and yard at 9114 South Central Avenue."
+    },
+    {
+      "q": "What does Fred Sanford pretend to have whenever he wants to get out of work or guilt his son?",
+      "options": [
+        "A heart attack ('The Big One!')",
+        "A broken leg",
+        "Amnesia",
+        "Sudden blindness"
+      ],
+      "correctIndex": 0,
+      "fact": "Fred would clutch his chest, look upward, and shout 'I'm coming to join you, Elizabeth!' to his late wife."
+    },
+    {
+      "q": "Who is Fred Sanford's fiercely religious sister-in-law who constantly clashes with him?",
+      "options": [
+        "Aunt Esther",
+        "Aunt Jemima",
+        "Sister Clara",
+        "Cousin Donna"
+      ],
+      "correctIndex": 0,
+      "fact": "Played by LaWanda Page, Aunt Esther was known for swinging her purse at Fred and calling him a 'heathen.'"
+    },
+    {
+      "q": "What is the name of Fred's best friend who often joins him in get-rich-quick schemes?",
+      "options": [
+        "Grady Wilson",
+        "Bubba Bexley",
+        "Rollo Lawson",
+        "Julio Fuentes"
+      ],
+      "correctIndex": 0,
+      "fact": "Whitman Mayo played lovable, forgetful Grady Wilson, who even got his own short-lived spin-off series titled Grady."
+    },
+    {
+      "q": "What is the name of Fred Sanford's late wife?",
+      "options": [
+        "Elizabeth",
+        "Esther",
+        "Donna",
+        "Evelyn"
+      ],
+      "correctIndex": 0,
+      "fact": "Redd Foxx named Fred's late wife Elizabeth in honor of his own real-life mother, Mary Elizabeth Carson."
+    },
+    {
+      "q": "Who composed the famous funk-jazz theme song for Sanford and Son ('The Streetbeater')?",
+      "options": [
+        "Quincy Jones",
+        "Isaac Hayes",
+        "Herbie Hancock",
+        "Curtis Mayfield"
+      ],
+      "correctIndex": 0,
+      "fact": "Quincy Jones composed and performed 'The Streetbeater,' featuring harmonica legend Tommy Morgan."
+    },
+    {
+      "q": "What is the name of Lamont Sanford's best friend whom Fred constantly distrusts?",
+      "options": [
+        "Rollo Lawson",
+        "Bubba Bexley",
+        "Smitty",
+        "Hoppy"
+      ],
+      "correctIndex": 0,
+      "fact": "Played by Nathaniel Taylor, Rollo had served time in jail, giving Fred endless ammunition to tease him."
+    },
+    {
+      "q": "What brand of cheap wine is Fred Sanford's favorite drink?",
+      "options": [
+        "Ripple",
+        "Boone's Farm",
+        "Thunderbird",
+        "Mad Dog 20/20"
+      ],
+      "correctIndex": 0,
+      "fact": "Fred famously tried to invent classy cocktails using Ripple, including 'Champipple' (champagne mixed with Ripple)."
+    },
+    {
+      "q": "What British sitcom was Sanford and Son adapted from?",
+      "options": [
+        "Steptoe and Son",
+        "Til Death Us Do Part",
+        "Rising Damp",
+        "On the Buses"
+      ],
+      "correctIndex": 0,
+      "fact": "Producer Norman Lear adapted the British hit Steptoe and Son for American audiences."
+    },
+    {
+      "q": "Who is the Sanfords' Puerto Rican neighbor who often trades friendly insults with Fred?",
+      "options": [
+        "Julio Fuentes",
+        "Carlos Santana",
+        "Chico Rodriguez",
+        "Hector Morales"
+      ],
+      "correctIndex": 0,
+      "fact": "Played by Gregory Sierra, Julio kept a pet goat named Chico in his backyard next door to the Sanfords."
+    },
+    {
+      "q": "What is Aunt Esther's husband's name?",
+      "options": [
+        "Woodrow Anderson",
+        "Grady Wilson",
+        "Bubba Bexley",
+        "Reverend Trimble"
+      ],
+      "correctIndex": 0,
+      "fact": "Raymond Allen played Esther's mild-mannered, frequently tipsy husband Woodrow."
+    },
+    {
+      "q": "Who are the two LAPD officers who regularly stop by the Sanford house?",
+      "options": [
+        "Smitty and Hoppy",
+        "Reed and Malloy",
+        "Starsky and Hutch",
+        "Cagney and Lacey"
+      ],
+      "correctIndex": 0,
+      "fact": "Officer Howard 'Hoppy' Hopkins (Howard Platt) often needed his partner Officer 'Smitty' Smith (Hal Williams) to translate street slang."
+    },
+    {
+      "q": "What is Fred Sanford's middle initial, which he claimed stood for different things?",
+      "options": [
+        "G",
+        "J",
+        "E",
+        "W"
+      ],
+      "correctIndex": 0,
+      "fact": "Fred G. Sanford famously joked that the 'G' stood for 'Greatest,' 'Genius,' or whatever suited his argument."
+    },
+    {
+      "q": "What kind of pickup truck do Fred and Lamont use for their salvage business?",
+      "options": [
+        "A rusty 1951 Ford F-1 pickup",
+        "A 1965 Chevy C10",
+        "A 1972 Dodge D100",
+        "A 1948 Studebaker"
+      ],
+      "correctIndex": 0,
+      "fact": "The battered red 1951 Ford F-1 pickup truck became one of the most recognizable vehicles on 1970s television."
+    },
+    {
+      "q": "Who played Lamont Sanford?",
+      "options": [
+        "Demond Wilson",
+        "Whitman Mayo",
+        "Nathaniel Taylor",
+        "Don Bexley"
+      ],
+      "correctIndex": 0,
+      "fact": "Demond Wilson starred as Lamont alongside Redd Foxx for all six seasons of the show."
+    },
+    {
+      "q": "What is the name of Fred's nurse girlfriend whom he dates on and off?",
+      "options": [
+        "Donna Harris",
+        "Janet Wood",
+        "Melvinia",
+        "Florence Johnston"
+      ],
+      "correctIndex": 0,
+      "fact": "Lynn Hamilton played Donna Harris, a patient nurse who tried to keep Fred's temper and diet in check."
+    },
+    {
+      "q": "What is Fred Sanford's favorite insulting nickname for Lamont when Lamont does something foolish?",
+      "options": [
+        "Big dummy",
+        "Meathead",
+        "Dingbat",
+        "Numbskull"
+      ],
+      "correctIndex": 0,
+      "fact": "Redd Foxx's delivery of 'You big dummy!' became one of the most quoted catchphrases of the 1970s."
+    },
+    {
+      "q": "Which portly friend of Fred's wears a signature cap and shares laughs at the junkyard?",
+      "options": [
+        "Bubba Bexley",
+        "Grady Wilson",
+        "Woodrow Anderson",
+        "Melvin"
+      ],
+      "correctIndex": 0,
+      "fact": "Actor Don Bexley was a longtime real-life friend of Redd Foxx from their stand-up comedy days."
+    },
+    {
+      "q": "Where was Redd Foxx born, which he often referenced in Fred Sanford's backstory?",
+      "options": [
+        "St. Louis, Missouri",
+        "Chicago, Illinois",
+        "Detroit, Michigan",
+        "Atlanta, Georgia"
+      ],
+      "correctIndex": 0,
+      "fact": "Redd Foxx (born John Elroy Sanford) grew up in St. Louis and named the TV character after his own birth surname and brother Fred."
+    },
+    {
+      "q": "What network aired Sanford and Son from 1972 to 1977?",
+      "options": [
+        "NBC",
+        "CBS",
+        "ABC",
+        "PBS"
+      ],
+      "correctIndex": 0,
+      "fact": "Sanford and Son was a Friday-night powerhouse on NBC, regularly ranking in the top 5 highest-rated shows in America."
+    },
+    {
+      "q": "What does Fred keep hidden inside his living room dresser or under the couch cushions?",
+      "options": [
+        "Bottles of Ripple wine",
+        "Gold bars",
+        "Lottery tickets",
+        "Comic books"
+      ],
+      "correctIndex": 0,
+      "fact": "Lamont was constantly confiscating Fred's stashes of Ripple hidden in vases, lamps, and dresser drawers."
+    },
+    {
+      "q": "In Season 3, when Redd Foxx briefly walked out over a contract dispute, which character temporarily ran the house?",
+      "options": [
+        "Grady Wilson",
+        "Aunt Esther",
+        "Rollo Lawson",
+        "Bubba Bexley"
+      ],
+      "correctIndex": 0,
+      "fact": "Whitman Mayo's Grady moved in to look after the place while Fred was written out as visiting St. Louis."
+    },
+    {
+      "q": "What does Aunt Esther usually call Fred Sanford when she walks through the front door?",
+      "options": [
+        "You old fish-eyed fool!",
+        "You crazy old coot!",
+        "You lazy rascal!",
+        "You silly goat!"
+      ],
+      "correctIndex": 0,
+      "fact": "LaWanda Page and Redd Foxx knew each other since childhood in St. Louis, giving their verbal sparring effortless chemistry."
+    },
+    {
+      "q": "What was the title of the 1980 revival series starring Redd Foxx without Demond Wilson?",
+      "options": [
+        "Sanford",
+        "Fred's Place",
+        "Sanford Arms",
+        "Watts Happening"
+      ],
+      "correctIndex": 0,
+      "fact": "Redd Foxx returned as Fred in Sanford (1980–1981) after an earlier spin-off, Sanford Arms, ran briefly in 1977."
+    },
+    {
+      "q": "What is the name of Julio's pet goat that lives next door to the Sanfords?",
+      "options": [
+        "Chico",
+        "Pancho",
+        "Amigo",
+        "Pepito"
+      ],
+      "correctIndex": 0,
+      "fact": "Fred constantly complained about Julio's goat eating items from the Sanford junkyard."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "appName": "Classic 70's TV Trivia",
+  "studio": "RetroDial Interactive",
+  "shows": [
+    {
+      "id": "all-in-the-family",
+      "title": "All in the Family",
+      "file": "all-in-the-family.json",
+      "amazonQuery": "All in the Family complete series DVD"
+    },
+    {
+      "id": "mash",
+      "title": "M*A*S*H",
+      "file": "mash.json",
+      "amazonQuery": "MASH complete series DVD"
+    },
+    {
+      "id": "happy-days",
+      "title": "Happy Days",
+      "file": "happy-days.json",
+      "amazonQuery": "Happy Days complete series DVD"
+    },
+    {
+      "id": "brady-bunch",
+      "title": "The Brady Bunch",
+      "file": "brady-bunch.json",
+      "amazonQuery": "The Brady Bunch complete series DVD"
+    },
+    {
+      "id": "threes-company",
+      "title": "Three's Company",
+      "file": "threes-company.json",
+      "amazonQuery": "Three's Company complete series DVD"
+    },
+    {
+      "id": "sanford-and-son",
+      "title": "Sanford and Son",
+      "file": "sanford-and-son.json",
+      "amazonQuery": "Sanford and Son complete series DVD"
+    },
+    {
+      "id": "the-jeffersons",
+      "title": "The Jeffersons",
+      "file": "the-jeffersons.json",
+      "amazonQuery": "The Jeffersons complete series DVD"
+    },
+    {
+      "id": "charlies-angels",
+      "title": "Charlie's Angels",
+      "file": "charlies-angels.json",
+      "amazonQuery": "Charlie's Angels complete series DVD"
+    },
+    {
+      "id": "good-times",
+      "title": "Good Times",
+      "file": "good-times.json",
+      "amazonQuery": "Good Times complete series DVD"
+    },
+    {
+      "id": "barney-miller",
+      "title": "Barney Miller",
+      "file": "barney-miller.json",
+      "amazonQuery": "Barney Miller complete series DVD"
+    },
+    {
+      "id": "columbo",
+      "title": "Columbo",
+      "file": "columbo.json",
+      "amazonQuery": "Columbo complete series DVD"
+    },
+    {
+      "id": "the-rockford-files",
+      "title": "The Rockford Files",
+      "file": "the-rockford-files.json",
+      "amazonQuery": "The Rockford Files complete series DVD"
+    },
+    {
+      "id": "mary-tyler-moore",
+      "title": "The Mary Tyler Moore Show",
+      "file": "mary-tyler-moore.json",
+      "amazonQuery": "The Mary Tyler Moore Show complete series DVD"
+    },
+    {
+      "id": "wkrp-in-cincinnati",
+      "title": "WKRP in Cincinnati",
+      "file": "wkrp-in-cincinnati.json",
+      "amazonQuery": "WKRP in Cincinnati complete series DVD"
+    },
+    {
+      "id": "laverne-and-shirley",
+      "title": "Laverne & Shirley",
+      "file": "laverne-and-shirley.json",
+      "amazonQuery": "Laverne and Shirley complete series DVD"
+    },
+    {
+      "id": "six-million-dollar-man",
+      "title": "The Six Million Dollar Man",
+      "file": "six-million-dollar-man.json",
+      "amazonQuery": "The Six Million Dollar Man complete series DVD"
+    },
+    {
+      "id": "the-odd-couple",
+      "title": "The Odd Couple",
+      "file": "the-odd-couple.json",
+      "amazonQuery": "The Odd Couple complete series DVD"
+    },
+    {
+      "id": "bob-newhart-show",
+      "title": "The Bob Newhart Show",
+      "file": "bob-newhart-show.json",
+      "amazonQuery": "The Bob Newhart Show complete series DVD"
+    },
+    {
+      "id": "little-house-on-the-prairie",
+      "title": "Little House on the Prairie",
+      "file": "little-house-on-the-prairie.json",
+      "amazonQuery": "Little House on the Prairie complete series DVD"
+    },
+    {
+      "id": "wonder-woman",
+      "title": "Wonder Woman",
+      "file": "wonder-woman.json",
+      "amazonQuery": "Wonder Woman 1970s complete series DVD"
+    },
+    {
+      "id": "taxi",
+      "title": "Taxi",
+      "file": "taxi.json",
+      "amazonQuery": "Taxi complete series DVD"
+    },
+    {
+      "id": "welcome-back-kotter",
+      "title": "Welcome Back, Kotter",
+      "file": "welcome-back-kotter.json",
+      "amazonQuery": "Welcome Back Kotter complete series DVD"
+    },
+    {
+      "id": "starsky-and-hutch",
+      "title": "Starsky & Hutch",
+      "file": "starsky-and-hutch.json",
+      "amazonQuery": "Starsky and Hutch complete series DVD"
+    },
+    {
+      "id": "carol-burnett-show",
+      "title": "The Carol Burnett Show",
+      "file": "carol-burnett-show.json",
+      "amazonQuery": "The Carol Burnett Show collector's edition DVD"
+    },
+    {
+      "id": "bionic-woman",
+      "title": "The Bionic Woman",
+      "file": "bionic-woman.json",
+      "amazonQuery": "The Bionic Woman complete series DVD"
+    }
+  ]
+}

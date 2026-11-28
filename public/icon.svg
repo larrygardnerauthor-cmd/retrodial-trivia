@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a1e0d"/>
+      <stop offset="100%" stop-color="#190b04"/>
+    </linearGradient>
+    <linearGradient id="walnut" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7a4522"/>
+      <stop offset="100%" stop-color="#43210c"/>
+    </linearGradient>
+    <linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5dcc9"/>
+      <stop offset="100%" stop-color="#b5aa94"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- Rabbit-ear V antenna -->
+  <line x1="256" y1="118" x2="178" y2="54" stroke="#e5dcc9" stroke-width="12" stroke-linecap="round"/>
+  <line x1="256" y1="118" x2="334" y2="54" stroke="#e5dcc9" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="178" cy="54" r="10" fill="#ffbe42"/>
+  <circle cx="334" cy="54" r="10" fill="#ffbe42"/>
+  <!-- Walnut TV cabinet -->
+  <rect x="64" y="114" width="384" height="294" rx="34" fill="url(#walnut)" stroke="#1b0c04" stroke-width="10"/>
+  <!-- Console legs -->
+  <line x1="116" y1="408" x2="98" y2="450" stroke="#241207" stroke-width="16" stroke-linecap="round"/>
+  <line x1="396" y1="408" x2="414" y2="450" stroke="#241207" stroke-width="16" stroke-linecap="round"/>
+  <!-- Champagne metal bezel -->
+  <rect x="88" y="138" width="256" height="246" rx="24" fill="url(#bezel)" stroke="#5c5244" stroke-width="6"/>
+  <!-- Curved CRT screen -->
+  <rect x="104" y="154" width="224" height="214" rx="20" fill="#f9f2e1" stroke="#261b12" stroke-width="8"/>
+  <!-- Retro tricolor broadcast stripes -->
+  <rect x="112" y="164" width="208" height="12" fill="#c94816"/>
+  <rect x="112" y="176" width="208" height="12" fill="#e59a1a"/>
+  <rect x="112" y="188" width="208" height="12" fill="#3b6e35"/>
+  <!-- KRD-70 Screen Title -->
+  <text x="216" y="274" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="96" fill="#c94816">70</text>
+  <text x="216" y="330" text-anchor="middle" font-family="monospace" font-weight="700" font-size="34" letter-spacing="3" fill="#24140a">KRD-TV</text>
+  <!-- Right control deck -->
+  <rect x="358" y="142" width="66" height="238" rx="14" fill="#1e130b" stroke="#6c5a46" stroke-width="4"/>
+  <!-- Rotary dial 1 (VHF) -->
+  <circle cx="391" cy="202" r="24" fill="#3b3027" stroke="#e5d8bc" stroke-width="4"/>
+  <line x1="391" y1="202" x2="407" y2="188" stroke="#ffbe42" stroke-width="6" stroke-linecap="round"/>
+  <!-- Rotary dial 2 (UHF) -->
+  <circle cx="391" cy="272" r="20" fill="#3b3027" stroke="#d4aa4d" stroke-width="3.5"/>
+  <line x1="391" y1="272" x2="378" y2="262" stroke="#e5d8bc" stroke-width="5" stroke-linecap="round"/>
+  <!-- Speaker grille lines -->
+  <line x1="368" y1="322" x2="414" y2="322" stroke="#8a7459" stroke-width="4" stroke-linecap="round"/>
+  <line x1="368" y1="336" x2="414" y2="336" stroke="#8a7459" stroke-width="4" stroke-linecap="round"/>
+  <line x1="368" y1="350" x2="414" y2="350" stroke="#8a7459" stroke-width="4" stroke-linecap="round"/>
+  <line x1="368" y1="364" x2="414" y2="364" stroke="#8a7459" stroke-width="4" stroke-linecap="round"/>
+</svg>

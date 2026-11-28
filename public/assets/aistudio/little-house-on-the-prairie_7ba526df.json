@@ -1,0 +1,283 @@
+{
+  "id": "little-house-on-the-prairie",
+  "title": "Little House on the Prairie",
+  "years": "1974–1983",
+  "amazonQuery": "Little House on the Prairie Complete Series DVD",
+  "questions": [
+    {
+      "question": "In what fictional Minnesota town is Little House on the Prairie set?",
+      "options": [
+        "Walnut Grove",
+        "Sleepy Eye",
+        "Mankato",
+        "Hero Township"
+      ],
+      "correctIndex": 0,
+      "fact": "While Walnut Grove is a real town in southwestern Minnesota, the show's exterior scenes were actually filmed at Big Sky Movie Ranch in Simi Valley, California."
+    },
+    {
+      "question": "Which actor played patriarch Charles Ingalls and also served as an executive producer and frequent director?",
+      "options": [
+        "Michael Landon",
+        "Victor French",
+        "Richard Bull",
+        "Dabbs Greer"
+      ],
+      "correctIndex": 0,
+      "fact": "Michael Landon directed 87 episodes of the series and wrote or co-wrote 49 of them."
+    },
+    {
+      "question": "What is Charles Ingalls' affectionate nickname for his daughter Laura?",
+      "options": [
+        "Half-Pint",
+        "Little Bit",
+        "Pip",
+        "Cricket"
+      ],
+      "correctIndex": 0,
+      "fact": "Melissa Gilbert was only 9 years old when she was cast as Laura Ingalls out of more than 500 young actresses."
+    },
+    {
+      "question": "Who played the wealthy, sharp-tongued shopkeeper Harriet Oleson?",
+      "options": [
+        "Katherine MacGregor",
+        "Alison Arngrim",
+        "Karen Grassle",
+        "Charlotte Stewart"
+      ],
+      "correctIndex": 0,
+      "fact": "In real life, Katherine MacGregor was warm, deeply spiritual, and very close to the child actors on set—the exact opposite of Harriet Oleson."
+    },
+    {
+      "question": "What caused Mary Ingalls to lose her sight in Season 4?",
+      "options": [
+        "Scarlet fever",
+        "Measles",
+        "A barn fire",
+        "Diphtheria"
+      ],
+      "correctIndex": 0,
+      "fact": "In the two-part Season 4 episode 'I'll Be Waving as You Drive Away,' Mary wakes up blind after recovering from scarlet fever."
+    },
+    {
+      "question": "Who played Charles Ingalls' rugged, loyal best friend Isaiah Edwards?",
+      "options": [
+        "Victor French",
+        "Merlin Olsen",
+        "Dean Butler",
+        "Kevin Hagen"
+      ],
+      "correctIndex": 0,
+      "fact": "Michael Landon and Victor French were close friends off-camera and later teamed up again for Highway to Heaven."
+    },
+    {
+      "question": "What was the name of the schoolteacher who married Mary Ingalls?",
+      "options": [
+        "Adam Kendall",
+        "Almanzo Wilder",
+        "John Sanderson Edwards",
+        "Percival Dalton"
+      ],
+      "correctIndex": 0,
+      "fact": "Linwood Boomer played Adam Kendall, who was also blind when he met Mary at the school in Winoka."
+    },
+    {
+      "question": "What was Nellie Oleson's husband's name?",
+      "options": [
+        "Percival Dalton",
+        "Willie Oleson",
+        "Almanzo Wilder",
+        "Luke Simms"
+      ],
+      "correctIndex": 0,
+      "fact": "Played by Steve Tracy, Percival Dalton was an accountant from New York who softened Nellie's spoiled personality."
+    },
+    {
+      "question": "Who played Walnut Grove's town physician, Dr. Hiram Baker?",
+      "options": [
+        "Kevin Hagen",
+        "Dabbs Greer",
+        "Richard Bull",
+        "Karl Swenson"
+      ],
+      "correctIndex": 0,
+      "fact": "Kevin Hagen appeared in 113 episodes as Doc Baker, the town's compassionate doctor."
+    },
+    {
+      "question": "Which former NFL defensive tackle joined the cast as farmer Jonathan Garvey?",
+      "options": [
+        "Merlin Olsen",
+        "Alex Karras",
+        "Bubba Smith",
+        "Rosey Grier"
+      ],
+      "correctIndex": 0,
+      "fact": "Pro Football Hall of Famer Merlin Olsen played Jonathan Garvey from 1977 to 1981 before starring in Father Murphy."
+    },
+    {
+      "question": "What was the name of the Ingalls family's loyal bulldog in the early seasons?",
+      "options": [
+        "Jack",
+        "Bandit",
+        "Jasper",
+        "Duke"
+      ],
+      "correctIndex": 0,
+      "fact": "Jack passed away in the Season 4 premiere 'Castoffs,' after which Laura adopted a mixed-breed dog named Bandit."
+    },
+    {
+      "question": "Who played Walnut Grove's gentle church minister, Reverend Robert Alden?",
+      "options": [
+        "Dabbs Greer",
+        "Karl Swenson",
+        "Kevin Hagen",
+        "Ketty Lester"
+      ],
+      "correctIndex": 0,
+      "fact": "Character actor Dabbs Greer appeared in 76 episodes of the series across its nine-season run."
+    },
+    {
+      "question": "What was the name of Walnut Grove's original schoolteacher before Mary and Laura grew up?",
+      "options": [
+        "Miss Beadle",
+        "Miss Plum",
+        "Miss Wilder",
+        "Miss Peel"
+      ],
+      "correctIndex": 0,
+      "fact": "Charlotte Stewart played Eva Beadle Simms during the first four seasons of the show."
+    },
+    {
+      "question": "Which actor played Laura Ingalls' husband, Almanzo Wilder?",
+      "options": [
+        "Dean Butler",
+        "Matthew Labyorteaux",
+        "Patrick Labyorteaux",
+        "Jason Bateman"
+      ],
+      "correctIndex": 0,
+      "fact": "Laura famously called Almanzo 'Manly,' a nickname used in Laura Ingalls Wilder's original books."
+    },
+    {
+      "question": "What was the name of the orphaned boy adopted by Charles and Caroline Ingalls in Season 5?",
+      "options": [
+        "Albert Quinn Ingalls",
+        "Andy Garvey",
+        "James Cooper",
+        "Willie Oleson"
+      ],
+      "correctIndex": 0,
+      "fact": "Matthew Labyorteaux played Albert, a character created specifically for the television series."
+    },
+    {
+      "question": "What was the name of Nels and Harriet Oleson's general store?",
+      "options": [
+        "Oleson's Mercantile",
+        "Walnut Grove Dry Goods",
+        "Prairie General Store",
+        "Hanson's Market"
+      ],
+      "correctIndex": 0,
+      "fact": "Oleson's Mercantile served as the central gossip hub of Walnut Grove throughout the series."
+    },
+    {
+      "question": "Which young actor joined the cast in Season 7 as orphan James Cooper?",
+      "options": [
+        "Jason Bateman",
+        "Shannen Doherty",
+        "Kyle Richards",
+        "Todd Bridges"
+      ],
+      "correctIndex": 0,
+      "fact": "Jason Bateman played James Cooper alongside Missy Francis as his sister Cassandra in Seasons 7 and 8."
+    },
+    {
+      "question": "Who played Caroline Ingalls, Charles' wife and mother of the Ingalls girls?",
+      "options": [
+        "Karen Grassle",
+        "Lindsay Greenbush",
+        "Melissa Sue Anderson",
+        "Bonnie Bartlett"
+      ],
+      "correctIndex": 0,
+      "fact": "Karen Grassle was a classically trained stage actress who auditioned under the name Gabriel Tree before landing the role of Caroline."
+    },
+    {
+      "question": "How many actresses shared the role of youngest daughter Carrie Ingalls?",
+      "options": [
+        "Two (identical twins)",
+        "One",
+        "Three",
+        "Four"
+      ],
+      "correctIndex": 0,
+      "fact": "Identical twin sisters Lindsay and Sidney Greenbush alternated playing Carrie Ingalls throughout the show's run."
+    },
+    {
+      "question": "Who played Walnut Grove's lumber mill founder, Lars Hanson?",
+      "options": [
+        "Karl Swenson",
+        "Richard Bull",
+        "Dabbs Greer",
+        "Victor French"
+      ],
+      "correctIndex": 0,
+      "fact": "Lars Hanson founded Walnut Grove and left his estate to the town when he passed away in Season 5."
+    },
+    {
+      "question": "What was the name of the blind school teacher who joined Walnut Grove and later married Joe Kagan?",
+      "options": [
+        "Hester-Sue Terhune",
+        "Grace Snider",
+        "Alice Garvey",
+        "Eliza Jane Wilder"
+      ],
+      "correctIndex": 0,
+      "fact": "Singer and actress Ketty Lester played Hester-Sue Terhune from Season 5 through Season 9."
+    },
+    {
+      "question": "Which actress played Nellie Oleson, Laura's spoiled childhood rival?",
+      "options": [
+        "Alison Arngrim",
+        "Melissa Sue Anderson",
+        "Brenda Turnbaugh",
+        "Allison Balson"
+      ],
+      "correctIndex": 0,
+      "fact": "Alison Arngrim originally auditioned for the roles of Laura and Mary before being cast as Nellie Oleson."
+    },
+    {
+      "question": "In the final TV movie 'The Last Farewell' (1984), what do the townspeople do to Walnut Grove?",
+      "options": [
+        "Blow up the town buildings with dynamite",
+        "Sell it to a railroad baron",
+        "Move the buildings across the river",
+        "Turn it into a state park"
+      ],
+      "correctIndex": 0,
+      "fact": "Because the studio lease on Big Sky Ranch required returning the land to its natural state, Michael Landon wrote the script to blow up the town sets on camera."
+    },
+    {
+      "question": "Who composed the famous, sweeping theme music for Little House on the Prairie?",
+      "options": [
+        "David Rose",
+        "Mike Post",
+        "Quincy Jones",
+        "Henry Mancini"
+      ],
+      "correctIndex": 0,
+      "fact": "David Rose also composed the iconic themes for Bonanza and Highway to Heaven for Michael Landon."
+    },
+    {
+      "question": "What was the name of the adopted Oleson daughter introduced after Nellie moved away?",
+      "options": [
+        "Nancy Oleson",
+        "Jenny Wilder",
+        "Cassandra Cooper",
+        "Alicia Edwards"
+      ],
+      "correctIndex": 0,
+      "fact": "Allison Balson played Nancy Oleson, who famously shouted 'You hate me!' whenever things didn't go her way."
+    }
+  ]
+}

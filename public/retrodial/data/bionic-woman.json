@@ -1,0 +1,157 @@
+{
+  "id": "bionic-woman",
+  "title": "The Bionic Woman",
+  "amazonQuery": "The Bionic Woman complete series DVD",
+  "questions": [
+    {
+      "q": "Who starred as Jaime Sommers, television's original Bionic Woman?",
+      "a": ["Lindsay Wagner", "Lynda Carter", "Farrah Fawcett", "Jaclyn Smith"],
+      "correct": 0,
+      "fact": "Lindsay Wagner won the 1977 Primetime Emmy Award for Outstanding Lead Actress in a Drama Series as Jaime Sommers."
+    },
+    {
+      "q": "The Bionic Woman was a spin-off of which hit 1970s series?",
+      "a": ["The Six Million Dollar Man", "Charlie's Angels", "Wonder Woman", "The Rockford Files"],
+      "correct": 0,
+      "fact": "Jaime Sommers was introduced as Steve Austin's fiancée in a two-part story on The Six Million Dollar Man."
+    },
+    {
+      "q": "What sport was Jaime Sommers a touring champion in before her skydiving accident?",
+      "a": ["Tennis", "Gymnastics", "Swimming", "Track and field"],
+      "correct": 0,
+      "fact": "Jaime was a top-ranked professional tennis player before her parachute malfunctioned."
+    },
+    {
+      "q": "Which of Jaime Sommers's senses was replaced with a super-sensitive bionic implant?",
+      "a": ["Her right ear (bionic hearing)", "Her left eye", "Her sense of smell", "Both eyes"],
+      "correct": 0,
+      "fact": "Instead of a bionic eye like Steve Austin, Jaime received a bionic right ear capable of hearing whispers miles away."
+    },
+    {
+      "q": "Besides her bionic ear, which limbs of Jaime Sommers were replaced with bionics?",
+      "a": ["Her right arm and both legs", "Both arms only", "Her left arm and left leg", "Her spine and shoulders"],
+      "correct": 0,
+      "fact": "Jaime possessed a bionic right arm and two bionic legs, allowing her to sprint over 60 mph."
+    },
+    {
+      "q": "What daytime profession did Jaime Sommers work while secretly undertaking OSI missions?",
+      "a": ["Schoolteacher", "News reporter", "Airline pilot", "Museum curator"],
+      "correct": 0,
+      "fact": "Jaime taught middle-school students at Ventura Air Force Base in Ojai, California."
+    },
+    {
+      "q": "In which picturesque California town did Jaime Sommers live?",
+      "a": ["Ojai", "Carmel", "Monterey", "Santa Cruz"],
+      "correct": 0,
+      "fact": "Jaime lived in a charming apartment above a coach house in Ojai, California."
+    },
+    {
+      "q": "Who played Oscar Goldman, the OSI director who assigned missions to both Jaime and Steve Austin?",
+      "a": ["Richard Anderson", "Martin E. Brooks", "John Houseman", "Lloyd Bridges"],
+      "correct": 0,
+      "fact": "Richard Anderson appeared in both The Six Million Dollar Man and The Bionic Woman—the first actor to play the same regular role simultaneously on two networks' spin-off eras."
+    },
+    {
+      "q": "Who played the brilliant bionic surgeon Dr. Rudy Wells on The Bionic Woman?",
+      "a": ["Martin E. Brooks", "Alan Oppenheimer", "DeForest Kelley", "Jack Klugman"],
+      "correct": 0,
+      "fact": "Martin E. Brooks portrayed Dr. Rudy Wells across both bionic series and the later reunion TV movies."
+    },
+    {
+      "q": "What was the name of the friendly, loyal bionic German Shepherd introduced on the show?",
+      "a": ["Max (Maximillian)", "Rex", "K-9", "Radar"],
+      "correct": 0,
+      "fact": "Maximillian, the 'Bionic Dog,' had bionic jaws and legs and became Jaime's beloved companion in Season 3."
+    },
+    {
+      "q": "How fast could Jaime Sommers run using her bionic legs?",
+      "a": ["Over 60 miles per hour", "25 miles per hour", "150 miles per hour", "Mach 1"],
+      "correct": 0,
+      "fact": "Like Steve Austin, Jaime effortlessly outran speeding cars at over 60 mph."
+    },
+    {
+      "q": "What signature gesture did Jaime make when tuning in her bionic ear to listen from afar?",
+      "a": ["Tilting her head and tucking her hair behind her right ear", "Tapping her watch", "Closing both eyes and snapping", "Putting on silver headphones"],
+      "correct": 0,
+      "fact": "Whenever Jaime tilted her head and tucked her hair back, the signature electronic bionic hum signaled she was eavesdropping."
+    },
+    {
+      "q": "What iconic sound effect played whenever Jaime used her bionic strength or hearing?",
+      "a": ["The metallic spring-reverb bionic hum", "A laser zap", "A booming thunderclap", "A police siren"],
+      "correct": 0,
+      "fact": "Both bionic shows shared the unforgettable synthesized 'ch-ch-ch-ch' electronic sound effect."
+    },
+    {
+      "q": "Who played Steve Austin's parents, Jim and Helen Elgin, who gave Jaime a place to live in Ojai?",
+      "a": ["Ford Rainey and Martha Scott", "Lorne Greene and Michael Learned", "Buddy Ebsen and Irene Ryan", "Robert Young and Jane Wyatt"],
+      "correct": 0,
+      "fact": "Jim and Helen Elgin treated Jaime like family and rented her the apartment over their barn/coach house."
+    },
+    {
+      "q": "What recurring sci-fi villains on the series were realistic android duplicates created by Dr. Franklin?",
+      "a": ["The Fembots", "The Daleks", "The Cylons", "The Stepford Agents"],
+      "correct": 0,
+      "fact": "The creepy Fembots, whose faces peeled away to reveal circuitry, became some of 1970s TV's scariest sci-fi foes."
+    },
+    {
+      "q": "Who played Oscar Goldman's loyal, quick-witted secretary Peggy Callahan?",
+      "a": ["Jennifer Darling", "Julie Kavner", "Marcia Wallace", "Loni Anderson"],
+      "correct": 0,
+      "fact": "Jennifer Darling played Peggy Callahan in nearly two dozen episodes of The Bionic Woman."
+    },
+    {
+      "q": "Why did NBC pick up The Bionic Woman for its third season after ABC canceled it?",
+      "a": ["Fans flooded the networks with letters and it was still a top-15 hit", "A brand-new cast replaced Lindsay Wagner", "It switched to an animated show", "The actors bought the network"],
+      "correct": 0,
+      "fact": "In a rare move, NBC rescued The Bionic Woman for Season 3 (1977–78) while ABC kept The Six Million Dollar Man."
+    },
+    {
+      "q": "What caused Jaime Sommers's temporary amnesia regarding her past romance with Steve Austin?",
+      "a": ["A cerebral clot and bionic rejection crisis", "An alien memory beam", "A hypnosis trick", "A diving accident"],
+      "correct": 0,
+      "fact": "After her bionic rejection crisis, Dr. Wells had to perform emergency brain surgery that left Jaime without her emotional memories of Steve."
+    },
+    {
+      "q": "What year did The Bionic Woman premiere as its own weekly series?",
+      "a": ["1976", "1974", "1978", "1979"],
+      "correct": 0,
+      "fact": "The Bionic Woman debuted in January 1976 and immediately ranked among the top five shows in America."
+    },
+    {
+      "q": "Who created and developed The Bionic Woman for television?",
+      "a": ["Kenneth Johnson", "Glen A. Larson", "Stephen J. Cannell", "Quinn Martin"],
+      "correct": 0,
+      "fact": "Kenneth Johnson created Jaime Sommers and later went on to create The Incredible Hulk and V."
+    },
+    {
+      "q": "Who played Chris Williams, Jaime's fellow OSI agent and love interest in Season 3?",
+      "a": ["Christopher Stone", "Dirk Benedict", "James Brolin", "Monte Markham"],
+      "correct": 0,
+      "fact": "Christopher Stone played OSI agent Chris Williams during the NBC season."
+    },
+    {
+      "q": "Which famous comedian guest-starred as a bumbling pickpocket or crook in 'Jaime's Shield' / Season 2?",
+      "a": ["John Ritter", "Steve Martin", "Robin Williams", "Chevy Chase"],
+      "correct": 0,
+      "fact": "Before Three's Company premiered, John Ritter guest-starred alongside Lindsay Wagner in the episode 'Doomsday Is Tomorrow.'"
+    },
+    {
+      "q": "How much did Jaime Sommers's bionic surgery cost compared to Steve Austin's $6 million?",
+      "a": ["It was never officially priced—it was classified", "One million dollars", "Ten million dollars", "Fifty thousand dollars"],
+      "correct": 0,
+      "fact": "Unlike Steve Austin, Oscar Goldman joked that Jaime's bionic parts cost even more—so the exact dollar figure was never revealed."
+    },
+    {
+      "q": "Which 1987 TV movie finally reunited Steve Austin and Jaime Sommers?",
+      "a": ["The Return of the Six Million Dollar Man and the Bionic Woman", "Bionic Showdown", "Forever Bionic", "The Ojai Reunion"],
+      "correct": 0,
+      "fact": "Lee Majors and Lindsay Wagner reunited in three TV movies between 1987 and 1994, culminating in their characters' wedding."
+    },
+    {
+      "q": "What did Jaime's bionic ear allow her to do when eavesdropping through walls?",
+      "a": ["Filter out background noise to isolate faint whispers", "Shoot ultrasonic beams", "Record music onto cassette tapes", "Translate alien languages"],
+      "correct": 0,
+      "fact": "Jaime's bionic ear could zoom in on specific distant sounds while tuning out surrounding commotion."
+    }
+  ]
+}

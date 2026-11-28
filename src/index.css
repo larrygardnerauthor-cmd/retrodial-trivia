@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    color: #1f140c;
+    background-color: #211208;
+    background-image:
+      radial-gradient(circle at 50% 18%, rgba(255, 198, 112, 0.14) 0%, rgba(22, 11, 5, 0.72) 72%, rgba(12, 6, 3, 0.92) 100%),
+      repeating-linear-gradient(
+        90deg,
+        rgba(84, 44, 18, 0.42) 0px,
+        rgba(84, 44, 18, 0.42) 3px,
+        rgba(38, 19, 7, 0.65) 3px,
+        rgba(38, 19, 7, 0.65) 56px,
+        rgba(64, 33, 13, 0.48) 56px,
+        rgba(64, 33, 13, 0.48) 58px,
+        rgba(48, 24, 9, 0.58) 58px,
+        rgba(48, 24, 9, 0.58) 114px
+      );
+  }
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-mono-retro {
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Multi-layered 1970s American walnut TV console cabinet */
+.tv-walnut-cabinet {
+  background-color: #4d2912;
+  background-image:
+    linear-gradient(155deg, rgba(255, 214, 158, 0.14) 0%, rgba(255, 214, 158, 0) 38%, rgba(0, 0, 0, 0.35) 100%),
+    repeating-linear-gradient(
+      92deg,
+      rgba(122, 69, 32, 0.35) 0px,
+      rgba(92, 50, 21, 0.25) 10px,
+      rgba(56, 28, 10, 0.35) 22px,
+      rgba(104, 58, 26, 0.28) 34px,
+      rgba(44, 21, 7, 0.38) 46px
+    );
+}
+
+/* Brushed anodized aluminum / champagne console bezel */
+.tv-brushed-bezel {
+  background-color: #cfc6b4;
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.52) 0%, rgba(215, 206, 188, 0.35) 48%, rgba(164, 153, 135, 0.45) 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.08) 0px,
+      rgba(255, 255, 255, 0.08) 1px,
+      rgba(0, 0, 0, 0.04) 2px,
+      rgba(0, 0, 0, 0.04) 3px
+    );
+}
+
+/* Dark gunmetal / walnut control deck inset */
+.tv-control-deck {
+  background-color: #20150e;
+  background-image:
+    linear-gradient(180deg, rgba(255, 232, 186, 0.07) 0%, rgba(0, 0, 0, 0.28) 100%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.02) 0px,
+      rgba(255, 255, 255, 0.02) 1px,
+      rgba(0, 0, 0, 0.14) 2px,
+      rgba(0, 0, 0, 0.14) 3px
+    );
+}
+
+/* Acoustic speaker grille louvers */
+.tv-speaker-grille {
+  background-color: #160e09;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #2f2117 0px,
+    #2f2117 3px,
+    #0e0805 3px,
+    #0e0805 7px
+  );
+}
+
+/* Warm 1970s broadcast tricolor stripe (Harvest Orange / Ochre Gold / Avocado Green) */
+.retro-stripes {
+  height: 11px;
+  background: linear-gradient(
+    180deg,
+    #c94816 0%,
+    #c94816 33.33%,
+    #e59a1a 33.33%,
+    #e59a1a 66.66%,
+    #3b6e35 66.66%,
+    #3b6e35 100%
+  );
+}
+
+/* Warm CRT glass surface with subtle curvature vignette, flicker & vertical jitter */
+@keyframes crt-flicker-jitter {
+  0%,
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  12% {
+    opacity: 0.986;
+    transform: translate3d(0, 0, 0);
+  }
+  24% {
+    opacity: 0.996;
+    transform: translate3d(0, 0.35px, 0);
+  }
+  26% {
+    opacity: 0.978;
+    transform: translate3d(0, -0.3px, 0);
+  }
+  28% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  53% {
+    opacity: 0.988;
+    transform: translate3d(0, 0, 0);
+  }
+  67% {
+    opacity: 0.994;
+    transform: translate3d(0, 0.25px, 0);
+  }
+  69% {
+    opacity: 0.98;
+    transform: translate3d(0, -0.25px, 0);
+  }
+  71% {
+    opacity: 0.998;
+    transform: translate3d(0, 0, 0);
+  }
+  88% {
+    opacity: 0.985;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.crt-screen-surface {
+  background-color: #f9f2e1;
+  background-image:
+    radial-gradient(ellipse at center, rgba(255, 252, 244, 0.65) 55%, rgba(212, 194, 160, 0.35) 100%);
+  animation: crt-flicker-jitter 5.5s infinite ease-in-out;
+  will-change: transform, opacity;
+}
+
+.crt-glass-overlay {
+  background:
+    radial-gradient(ellipse at 22% 14%, rgba(255, 255, 255, 0.26) 0%, rgba(255, 255, 255, 0) 42%),
+    radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 68%, rgba(30, 17, 7, 0.18) 100%),
+    repeating-linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0) 0px,
+      rgba(0, 0, 0, 0) 3px,
+      rgba(32, 18, 8, 0.035) 4px
+    );
+}
+
+/* Heavier scanlines reserved for Sign-Off test pattern / snow canvas */
+.krd70-scanlines {
+  background:
+    radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 62%, rgba(0, 0, 0, 0.42) 100%),
+    repeating-linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0) 0px,
+      rgba(0, 0, 0, 0) 2px,
+      rgba(0, 0, 0, 0.28) 3px,
+      rgba(0, 0, 0, 0.28) 4px
+    );
+}
+
+/* Vintage embossed brass plate */
+.brass-plate {
+  background: linear-gradient(135deg, #f5d882 0%, #c98d22 48%, #a16b11 100%);
+}
+
+/* Brief CRT channel-switch snow & horizontal sync flash */
+@keyframes crt-tune-burst {
+  0% {
+    opacity: 0.72;
+    transform: translate3d(0, -3px, 0) scaleY(1.015);
+  }
+  45% {
+    opacity: 0.45;
+    transform: translate3d(0, 2px, 0) scaleY(0.992);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scaleY(1);
+  }
+}
+
+.crt-channel-snow-flash {
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.85) 0px,
+      rgba(255, 255, 255, 0.85) 2px,
+      rgba(26, 17, 10, 0.65) 2px,
+      rgba(26, 17, 10, 0.65) 5px,
+      rgba(220, 205, 175, 0.55) 5px,
+      rgba(220, 205, 175, 0.55) 7px
+    );
+  animation: crt-tune-burst 190ms steps(4, end) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe-dial {
+    transition: none !important;
+  }
+
+  .crt-screen-surface {
+    animation: none;
+    transform: none;
+    opacity: 1;
+  }
+
+  .crt-channel-snow-flash {
+    animation: none;
+    opacity: 0;
+  }
+}

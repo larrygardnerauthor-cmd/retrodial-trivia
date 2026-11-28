@@ -1,0 +1,282 @@
+{
+  "id": "happy-days",
+  "title": "Happy Days",
+  "amazonQuery": "Happy Days complete series DVD",
+  "questions": [
+    {
+      "q": "What is the name of the drive-in diner where the gang hangs out on Happy Days?",
+      "a": [
+        "Arnold's Drive-In",
+        "Al's Burger Barn",
+        "Fonzie's Pit Stop",
+        "Milwaukee Malt Shop"
+      ],
+      "correct": 0,
+      "fact": "The diner was originally called Arnold's Drive-In (owned by Matsuo 'Arnold' Takahashi) before Al Delvecchio took over and later renamed it Al's."
+    },
+    {
+      "q": "In which city is Happy Days set?",
+      "a": [
+        "Milwaukee, Wisconsin",
+        "Chicago, Illinois",
+        "Detroit, Michigan",
+        "Cleveland, Ohio"
+      ],
+      "correct": 0,
+      "fact": "The series is set in 1950s and early 1960s Milwaukee, Wisconsin, where a bronze statue of the Fonz now stands on the RiverWalk."
+    },
+    {
+      "q": "What is Fonzie's full legal name?",
+      "a": [
+        "Arthur Herbert Fonzarelli",
+        "Anthony Henry Fonzarelli",
+        "Albert Howard Fonzarelli",
+        "Angelo Hector Fonzarelli"
+      ],
+      "correct": 0,
+      "fact": "Henry Winkler played Arthur Herbert Fonzarelli, who famously kept his 'office' inside the men's restroom at Arnold's."
+    },
+    {
+      "q": "What is the name of Richie Cunningham's older brother who appeared in Season 1 and then disappeared?",
+      "a": [
+        "Chuck Cunningham",
+        "Bobby Cunningham",
+        "Tommy Cunningham",
+        "Eddie Cunningham"
+      ],
+      "correct": 0,
+      "fact": "Chuck Cunningham went upstairs with a basketball in Season 2 and was never seen again, inspiring the TV trope 'Chuck Cunningham Syndrome.'"
+    },
+    {
+      "q": "What was the name of the rock band formed by Richie, Potsie, Ralph, and Fonzie?",
+      "a": [
+        "The Happy Days",
+        "The Milwaukee Five",
+        "The Silver Shadows",
+        "The Cool Cats"
+      ],
+      "correct": 0,
+      "fact": "Richie played saxophone, Potsie sang lead vocals, Ralph played keyboard, and Fonzie played drums in their band, The Happy Days."
+    },
+    {
+      "q": "What hardware store did Howard Cunningham own and operate?",
+      "a": [
+        "Cunningham Hardware",
+        "Milwaukee Hardware & Supply",
+        "Howard's Fix-It Shop",
+        "Badger State Hardware"
+      ],
+      "correct": 0,
+      "fact": "Tom Bosley played Howard Cunningham, who ran Cunningham Hardware and was a proud member of the Leopard Lodge."
+    },
+    {
+      "q": "What is Fonzie's famous catchphrase when everything goes right?",
+      "a": [
+        "Ayyy!",
+        "Dyn-o-mite!",
+        "Up your nose!",
+        "Bazinga!"
+      ],
+      "correct": 0,
+      "fact": "Henry Winkler invented the signature double-thumbs-up and 'Ayyy!' gesture during auditions."
+    },
+    {
+      "q": "What fraternal lodge did Howard Cunningham belong to?",
+      "a": [
+        "The Leopard Lodge",
+        "The Loyal Order of Water Buffaloes",
+        "The Raccoon Lodge",
+        "The Elkhorn Club"
+      ],
+      "correct": 0,
+      "fact": "Howard Cunningham was Grand Poobah of the Leopard Lodge, wearing a spotted fez hat at meetings."
+    },
+    {
+      "q": "Which alien character first appeared on Happy Days in a 1978 episode before getting his own spin-off?",
+      "a": [
+        "Mork from Ork",
+        "ALF",
+        "Uncle Martin",
+        "Gort"
+      ],
+      "correct": 0,
+      "fact": "Robin Williams debuted as Mork in the Season 5 episode 'My Favorite Orkan,' which was so popular it launched Mork & Mindy."
+    },
+    {
+      "q": "What was Potsie Weber's actual first name?",
+      "a": [
+        "Warren",
+        "Walter",
+        "William",
+        "Wesley"
+      ],
+      "correct": 0,
+      "fact": "Anson Williams played Warren 'Potsie' Weber, Richie Cunningham's gullible best friend."
+    },
+    {
+      "q": "What kind of business did Ralph Malph's father own?",
+      "a": [
+        "Optometrist / Eye Doctor",
+        "Used Car Lot",
+        "Bowling Alley",
+        "Barber Shop"
+      ],
+      "correct": 0,
+      "fact": "Ralph Malph (played by Don Most) was the son of an optometrist, though he dreamed of becoming a stand-up comedian."
+    },
+    {
+      "q": "What was Ralph Malph's signature catchphrase after telling a bad joke?",
+      "a": [
+        "I still got it!",
+        "Ba-dum-tss!",
+        "Thank you, drive through!",
+        "Ain't I a stinker?"
+      ],
+      "correct": 0,
+      "fact": "Whenever Ralph delivered a corny punchline to silence, he would laugh and declare, 'I still got it!'"
+    },
+    {
+      "q": "Which school did Richie, Potsie, and Ralph attend in the early seasons?",
+      "a": [
+        "Jefferson High School",
+        "Rydell High School",
+        "Bayside High School",
+        "James Buchanan High"
+      ],
+      "correct": 0,
+      "fact": "Before moving on to the University of Wisconsin-Milwaukee, the boys attended Jefferson High School."
+    },
+    {
+      "q": "What was Joanie Cunningham's nickname given to her by Fonzie?",
+      "a": [
+        "Shortcake",
+        "Squirt",
+        "Kiddo",
+        "Button"
+      ],
+      "correct": 0,
+      "fact": "Fonzie affectionately called Richie's younger sister Joanie (Erin Moran) 'Shortcake.'"
+    },
+    {
+      "q": "Who played Al Delvecchio, the second owner of Arnold's Drive-In?",
+      "a": [
+        "Al Molinaro",
+        "Pat Morita",
+        "Tom Bosley",
+        "Scott Baio"
+      ],
+      "correct": 0,
+      "fact": "Al Molinaro took over as diner owner Al Delvecchio in Season 4 after Pat Morita left the series."
+    },
+    {
+      "q": "What was Al Delvecchio's famous catchphrase whenever something unfortunate happened?",
+      "a": [
+        "Yep, yep, yep, yep, yep...",
+        "No, no, no, no, no...",
+        "Mama mia!",
+        "Oh boy, oh boy!"
+      ],
+      "correct": 0,
+      "fact": "Al Molinaro delivered his trademark sigh followed by 'Yep, yep, yep, yep, yep...' whenever plans fell apart."
+    },
+    {
+      "q": "What was the name of Fonzie's younger cousin who moved to Milwaukee from Chicago?",
+      "a": [
+        "Chachi Arcola",
+        "Vinnie Barbarino",
+        "Sal Barone",
+        "Joey Tribbiani"
+      ],
+      "correct": 0,
+      "fact": "Scott Baio joined the cast in Season 5 as Fonzie's cousin Chachi Arcola, who later starred in Joanie Loves Chachi."
+    },
+    {
+      "q": "What was Chachi Arcola's signature catchphrase?",
+      "a": [
+        "Wa-wa-wa!",
+        "Sit on it!",
+        "Correctamundo!",
+        "Exactamundo!"
+      ],
+      "correct": 0,
+      "fact": "Chachi frequently exclaimed 'Wa-wa-wa!' whenever he got excited or nervous around Joanie."
+    },
+    {
+      "q": "What insult did Richie, Potsie, and Ralph commonly say to tell someone to back off?",
+      "a": [
+        "Sit on it!",
+        "Take a hike!",
+        "Up your nose!",
+        "Eat my shorts!"
+      ],
+      "correct": 0,
+      "fact": "'Sit on it!' became one of the most popular playground catchphrases of the 1970s."
+    },
+    {
+      "q": "How did Fonzie usually turn on the jukebox at Arnold's?",
+      "a": [
+        "By hitting it with his fist",
+        "By snapping his fingers",
+        "By kicking the side",
+        "By dropping a nickel from across the room"
+      ],
+      "correct": 0,
+      "fact": "A single punch from Fonzie's fist reliably started the jukebox—and also got the girls' attention with a snap of his fingers."
+    },
+    {
+      "q": "In which famous Season 5 three-part episode did Fonzie jump over a shark on water skis?",
+      "a": [
+        "Hollywood",
+        "Hawaii",
+        "California Dreamin'",
+        "Beach Blanket Fonz"
+      ],
+      "correct": 0,
+      "fact": "Aired in September 1977, the 'Hollywood' episode coined the phrase 'jumping the shark' for a show's turning point."
+    },
+    {
+      "q": "What was the name of the demolition derby driver twins who were Fonzie's rivals?",
+      "a": [
+        "The Malachi Brothers",
+        "The Duke Brothers",
+        "The Bash Brothers",
+        "The Hanson Brothers"
+      ],
+      "correct": 0,
+      "fact": "Count and Pinky Malachi invented the 'Malachi Crunch' to trap Fonzie's car during the demolition derby."
+    },
+    {
+      "q": "Who sang the iconic rock-and-roll theme song 'Happy Days' starting in Season 3?",
+      "a": [
+        "Pratt & McClain",
+        "Bill Haley & His Comets",
+        "Sha Na Na",
+        "The Righteous Brothers"
+      ],
+      "correct": 0,
+      "fact": "Seasons 1 and 2 used Bill Haley & His Comets' 'Rock Around the Clock' before switching to Pratt & McClain's 'Happy Days' in Season 3."
+    },
+    {
+      "q": "Where did Fonzie live after moving into the Cunningham family's property?",
+      "a": [
+        "The apartment above the garage",
+        "The finished basement",
+        "A trailer in the backyard",
+        "The attic bedroom"
+      ],
+      "correct": 0,
+      "fact": "Fonzie rented the apartment above the Cunninghams' garage, bringing him even closer to the family."
+    },
+    {
+      "q": "What was Marion Cunningham's unique distinction regarding Fonzie?",
+      "a": [
+        "She was the only person allowed to call him 'Arthur'",
+        "She taught him how to ride a motorcycle",
+        "She owned half of Arnold's Drive-In",
+        "She was his high school English teacher"
+      ],
+      "correct": 0,
+      "fact": "Marion Ross played Marion Cunningham, the only character Fonzie ever allowed to call him by his first name, Arthur."
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": "the-odd-couple",
+  "title": "The Odd Couple",
+  "amazonQuery": "The Odd Couple TV series DVD",
+  "questions": [
+    {
+      "q": "What are the first names of the two mismatched roommates on The Odd Couple?",
+      "a": [
+        "Felix and Oscar",
+        "Ralph and Ed",
+        "Lenny and Squiggy",
+        "Sam and Diane"
+      ],
+      "correct": 0,
+      "fact": "Tony Randall played neat-freak Felix Unger and Jack Klugman played sloppy sportswriter Oscar Madison."
+    },
+    {
+      "q": "What is Oscar Madison's profession on The Odd Couple?",
+      "a": [
+        "Sportswriter",
+        "Photographer",
+        "Accountant",
+        "High school teacher"
+      ],
+      "correct": 0,
+      "fact": "Oscar worked as a sportswriter for the New York Herald."
+    },
+    {
+      "q": "What is Felix Unger's primary profession on The Odd Couple?",
+      "a": [
+        "Commercial photographer",
+        "Chef",
+        "Architect",
+        "Orchestra conductor"
+      ],
+      "correct": 0,
+      "fact": "Felix ran his own commercial photography studio in Manhattan."
+    },
+    {
+      "q": "In what city do Felix and Oscar share an apartment?",
+      "a": [
+        "New York City",
+        "Chicago",
+        "Boston",
+        "Philadelphia"
+      ],
+      "correct": 0,
+      "fact": "Their apartment was located at 1049 Park Avenue in Manhattan."
+    },
+    {
+      "q": "Who created the original Broadway play on which The Odd Couple TV series was based?",
+      "a": [
+        "Neil Simon",
+        "Norman Lear",
+        "Garry Marshall",
+        "Larry Gelbart"
+      ],
+      "correct": 0,
+      "fact": "Neil Simon's 1965 play inspired both the 1968 movie and the 1970–1975 ABC sitcom."
+    },
+    {
+      "q": "What is the name of Oscar Madison's long-suffering secretary?",
+      "a": [
+        "Myrna Turner",
+        "Rhoda Morgenstern",
+        "Marcia Brady",
+        "Florence Johnston"
+      ],
+      "correct": 0,
+      "fact": "Penny Marshall played Myrna Turner, who later married Sheldon Stimler."
+    },
+    {
+      "q": "What is the name of Felix Unger's ex-wife?",
+      "a": [
+        "Gloria",
+        "Blanche",
+        "Miriam",
+        "Nancy"
+      ],
+      "correct": 0,
+      "fact": "Janis Hansen played Gloria Unger, whom Felix remarried in the series finale."
+    },
+    {
+      "q": "What is the name of Oscar Madison's ex-wife?",
+      "a": [
+        "Blanche",
+        "Gloria",
+        "Ethel",
+        "Marge"
+      ],
+      "correct": 0,
+      "fact": "Oscar's ex-wife Blanche was played by Brett Somers, Jack Klugman's real-life wife at the time."
+    },
+    {
+      "q": "Who played Murray Greshler, the NYPD officer in Oscar's regular poker group?",
+      "a": [
+        "Al Molinaro",
+        "Abe Vigoda",
+        "Hal Linden",
+        "Jack Soo"
+      ],
+      "correct": 0,
+      "fact": "Al Molinaro played Officer Murray Greshler before going on to play Al Delvecchio on Happy Days."
+    },
+    {
+      "q": "What are the names of the two British sisters who lived upstairs from Felix and Oscar?",
+      "a": [
+        "Cecily and Gwendolyn Pigeon",
+        "Edith and Gloria Bunker",
+        "Laverne and Shirley",
+        "Chrissy and Janet"
+      ],
+      "correct": 0,
+      "fact": "Monica Evans and Carole Shelley reprised their Broadway and film roles as the Pigeon sisters."
+    },
+    {
+      "q": "Which sport did Oscar Madison play professionally in the minor leagues before becoming a writer?",
+      "a": [
+        "Baseball",
+        "Basketball",
+        "Football",
+        "Hockey"
+      ],
+      "correct": 0,
+      "fact": "Oscar frequently boasted about his brief days as a minor-league baseball player."
+    },
+    {
+      "q": "What chronic sinus habit made Felix Unger infamous among his friends?",
+      "a": [
+        "Loud honking noises to clear his sinuses",
+        "Constant sneezing in threes",
+        "Carrying a portable humidifier everywhere",
+        "Whistling through his nose"
+      ],
+      "correct": 0,
+      "fact": "Tony Randall's signature sinus-clearing honk became one of the show's best-known running gags."
+    },
+    {
+      "q": "Who composed the famous instrumental theme music for The Odd Couple?",
+      "a": [
+        "Neal Hefti",
+        "Henry Mancini",
+        "Lalo Schifrin",
+        "Mike Post"
+      ],
+      "correct": 0,
+      "fact": "Jazz trumpeter and composer Neal Hefti originally wrote the theme for the 1968 film."
+    },
+    {
+      "q": "What date is mentioned in the opening narration when Felix was asked to remove himself from his place of residence?",
+      "a": [
+        "November 13",
+        "October 31",
+        "January 1",
+        "April 15"
+      ],
+      "correct": 0,
+      "fact": "The opening narration states: 'On November 13, Felix Unger was asked to remove himself from his place of residence...'"
+    },
+    {
+      "q": "What type of hobby orchestra did Felix play the French horn in?",
+      "a": [
+        "An amateur community symphony",
+        "A police marching band",
+        "A late-night jazz club",
+        "A Broadway pit orchestra"
+      ],
+      "correct": 0,
+      "fact": "Felix was an enthusiastic amateur musician who played French horn and loved opera."
+    },
+    {
+      "q": "Which real-life sportscaster made multiple guest appearances on The Odd Couple?",
+      "a": [
+        "Howard Cosell",
+        "Vin Scully",
+        "Al Michaels",
+        "John Madden"
+      ],
+      "correct": 0,
+      "fact": "Howard Cosell appeared as himself in several episodes sparring verbally with Oscar."
+    },
+    {
+      "q": "What were the names of Oscar's poker buddies besides Murray?",
+      "a": [
+        "Speed, Vinnie, and Roy",
+        "Norm, Cliff, and Frasier",
+        "Lenny, Squiggy, and Carmine",
+        "Archie, Meathead, and Barney"
+      ],
+      "correct": 0,
+      "fact": "Garry Walberg played Speed, Larry Gelman played Vinnie, and Ryan MacDonald played Roy."
+    },
+    {
+      "q": "Who served as the primary executive producer and developer of The Odd Couple TV series?",
+      "a": [
+        "Garry Marshall",
+        "Aaron Spelling",
+        "Quinn Martin",
+        "Grant Tinker"
+      ],
+      "correct": 0,
+      "fact": "Garry Marshall developed the series for television alongside Jerry Belson."
+    },
+    {
+      "q": "What happened to Felix and Gloria in the final episode of The Odd Couple?",
+      "a": [
+        "They remarried and Felix moved out",
+        "They moved to London",
+        "They opened a restaurant together",
+        "They adopted twins"
+      ],
+      "correct": 0,
+      "fact": "In 'Felix Remarries' (1975), Felix and Gloria wed again in Oscar's apartment."
+    },
+    {
+      "q": "Which television network aired The Odd Couple from 1970 to 1975?",
+      "a": [
+        "ABC",
+        "CBS",
+        "NBC",
+        "PBS"
+      ],
+      "correct": 0,
+      "fact": "The series ran for five seasons and 114 episodes on ABC."
+    },
+    {
+      "q": "What were the names of Felix and Gloria's two children?",
+      "a": [
+        "Leonard and Edna",
+        "Greg and Marcia",
+        "Bobby and Cindy",
+        "Richie and Joanie"
+      ],
+      "correct": 0,
+      "fact": "Felix's kids were named Leonard and Edna, with Pamelyn Ferdin playing Edna in several episodes."
+    },
+    {
+      "q": "What unusual food item did Felix once insist on cooking for Oscar's poker game?",
+      "a": [
+        "Quiche and finger sandwiches",
+        "Deep-fried Twinkies",
+        "Alligator stew",
+        "Cold pizza"
+      ],
+      "correct": 0,
+      "fact": "Felix routinely replaced Oscar's messy poker snacks with gourmet hors d'oeuvres and coasters."
+    },
+    {
+      "q": "Which tennis star appeared as himself in an episode where Felix entered a celebrity match?",
+      "a": [
+        "Bobby Riggs",
+        "Arthur Ashe",
+        "Bjorn Borg",
+        "Jimmy Connors"
+      ],
+      "correct": 0,
+      "fact": "Bobby Riggs guest-starred in the Season 4 episode 'The Pig Who Came to Dinner.'"
+    },
+    {
+      "q": "What allergy caused Felix to break out in hives whenever he got stressed or encountered certain triggers?",
+      "a": [
+        "Emotional stress and dust/perfume",
+        "Chocolate",
+        "Sunlight",
+        "Wool sweaters"
+      ],
+      "correct": 0,
+      "fact": "Felix suffered from a long list of psychosomatic allergies, including hives and asthma attacks."
+    },
+    {
+      "q": "How many Emmy Awards did Jack Klugman and Tony Randall win combined for The Odd Couple?",
+      "a": [
+        "Three (two for Klugman, one for Randall)",
+        "Zero",
+        "Six",
+        "One"
+      ],
+      "correct": 0,
+      "fact": "Jack Klugman won Best Lead Actor in a Comedy in 1971 and 1973, and Tony Randall won in 1975."
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": "columbo",
+  "title": "Columbo",
+  "amazonQuery": "Columbo Complete Series DVD",
+  "questions": [
+    {
+      "q": "Who starred as the rumpled LAPD homicide detective Lieutenant Columbo?",
+      "a": [
+        "Peter Falk",
+        "Telly Savalas",
+        "James Garner",
+        "Jack Klugman"
+      ],
+      "correct": 0,
+      "fact": "Peter Falk won four Primetime Emmy Awards for playing Lieutenant Columbo."
+    },
+    {
+      "q": "What kind of battered convertible did Lieutenant Columbo famously drive?",
+      "a": [
+        "1959 Peugeot 403",
+        "1968 Pontiac Firebird",
+        "1972 Ford Pinto",
+        "1964 Volkswagen Beetle"
+      ],
+      "correct": 0,
+      "fact": "Peter Falk personally picked the 1959 Peugeot 403 Cabriolet from the Universal Studios lot."
+    },
+    {
+      "q": "What was the name of Lieutenant Columbo's droopy-eared Basset Hound?",
+      "a": [
+        "Dog",
+        "Flash",
+        "Duke",
+        "Barnaby"
+      ],
+      "correct": 0,
+      "fact": "Columbo simply named his Basset Hound 'Dog' because he could never settle on another name."
+    },
+    {
+      "q": "What famous catchphrase did Columbo use right before asking one final, incriminating question?",
+      "a": [
+        "Just one more thing...",
+        "Hold everything...",
+        "Wait a second...",
+        "By the way..."
+      ],
+      "correct": 0,
+      "fact": "The 'Just one more thing...' line originated accidentally when writers forgot a question and had Falk walk back into the room."
+    },
+    {
+      "q": "Who directed the 1971 first-season Columbo episode 'Murder by the Book'?",
+      "a": [
+        "Steven Spielberg",
+        "Martin Scorsese",
+        "Francis Ford Coppola",
+        "Brian De Palma"
+      ],
+      "correct": 0,
+      "fact": "A 24-year-old Steven Spielberg directed 'Murder by the Book,' which was written by Steven Bochco."
+    },
+    {
+      "q": "What structural format made Columbo famous instead of a traditional 'whodunit'?",
+      "a": [
+        "Howcatchem (inverted detective story)",
+        "Courtroom drama",
+        "Mockumentary",
+        "Anthology"
+      ],
+      "correct": 0,
+      "fact": "The audience sees the murder at the very start and watches how Columbo catches the culprit."
+    },
+    {
+      "q": "Which rotating NBC umbrella series featured Columbo in the 1970s?",
+      "a": [
+        "The NBC Mystery Movie",
+        "ABC Movie of the Week",
+        "CBS Playhouse",
+        "Masterpiece Theatre"
+      ],
+      "correct": 0,
+      "fact": "Columbo rotated on Sunday nights with McCloud, McMillan & Wife, and Hec Ramsey."
+    },
+    {
+      "q": "Who created the character of Lieutenant Columbo?",
+      "a": [
+        "Richard Levinson and William Link",
+        "Aaron Spelling and Leonard Goldberg",
+        "Norman Lear and Bud Yorkin",
+        "Roy Huggins and Stephen J. Cannell"
+      ],
+      "correct": 0,
+      "fact": "Levinson and Link first introduced Columbo in a 1960 episode of The Chevy Mystery Show."
+    },
+    {
+      "q": "What signature garment did Lieutenant Columbo always wear regardless of the Los Angeles weather?",
+      "a": [
+        "A wrinkled beige raincoat",
+        "A tweed trench coat",
+        "A navy pea coat",
+        "A leather bomber jacket"
+      ],
+      "correct": 0,
+      "fact": "Peter Falk bought the original raincoat himself on 57th Street in New York City."
+    },
+    {
+      "q": "What was Columbo's favorite meal to order at Barney's Beanery?",
+      "a": [
+        "Chili with crackers",
+        "Meatloaf and gravy",
+        "Chicken pot pie",
+        "Clam chowder"
+      ],
+      "correct": 0,
+      "fact": "Columbo frequently ate chili at Barney's Beanery, often adding ketchup or crackers."
+    },
+    {
+      "q": "Who played the villainous chess grandmaster Emmett Clayton in 'The Most Dangerous Match'?",
+      "a": [
+        "Laurence Harvey",
+        "Leonard Nimoy",
+        "Robert Culp",
+        "Patrick McGoohan"
+      ],
+      "correct": 0,
+      "fact": "Laurence Harvey's character murdered his rival after losing an informal chess game."
+    },
+    {
+      "q": "Which actor played three different murderers on Columbo in the 1970s?",
+      "a": [
+        "Robert Culp",
+        "Jack Cassidy",
+        "William Shatner",
+        "Johnny Cash"
+      ],
+      "correct": 0,
+      "fact": "Robert Culp starred as the killer in 'Death Lends a Hand,' 'The Most Crucial Game,' and 'Double Exposure' (and Jack Cassidy also played three)."
+    },
+    {
+      "q": "Which Star Trek actor played killer surgeon Dr. Barry Mayfield in 'A Stitch in Crime'?",
+      "a": [
+        "Leonard Nimoy",
+        "William Shatner",
+        "DeForest Kelley",
+        "George Takei"
+      ],
+      "correct": 0,
+      "fact": "In that episode, Columbo famously lost his temper and slammed a metal pitcher onto a desk."
+    },
+    {
+      "q": "Which country music legend played killer gospel singer Tommy Brown in 'Swan Song'?",
+      "a": [
+        "Johnny Cash",
+        "Willie Nelson",
+        "Waylon Jennings",
+        "Glen Campbell"
+      ],
+      "correct": 0,
+      "fact": "Johnny Cash performed 'I Saw the Light' in the 1974 episode 'Swan Song.'"
+    },
+    {
+      "q": "Which actor played four different murderers across the Columbo series and also directed episodes?",
+      "a": [
+        "Patrick McGoohan",
+        "Dick Van Dyke",
+        "Ray Milland",
+        "Donald Pleasence"
+      ],
+      "correct": 0,
+      "fact": "Patrick McGoohan won two Emmys for his guest appearances as killers on Columbo."
+    },
+    {
+      "q": "In 'Any Old Port in a Storm,' what prized possession did killer Adrian Carsini (Donald Pleasence) ruin to keep it from his brother?",
+      "a": [
+        "Rare vintage wine",
+        "Classic sports cars",
+        "Antique paintings",
+        "Championship racehorses"
+      ],
+      "correct": 0,
+      "fact": "Adrian Carsini turned off the air conditioning in his wine cellar, overheating his priceless collection."
+    },
+    {
+      "q": "Who played the pompous food critic Paul Gerard in 'Murder Under Glass'?",
+      "a": [
+        "Louis Jourdan",
+        "Ricardo Montalban",
+        "Vincent Price",
+        "Hector Elizondo"
+      ],
+      "correct": 0,
+      "fact": "Paul Gerard poisoned his victims using fugu (pufferfish) toxin."
+    },
+    {
+      "q": "What happened to Columbo's unseen wife throughout the entire series?",
+      "a": [
+        "She was frequently mentioned by Columbo but never appeared on screen",
+        "She appeared in the season finale",
+        "She was his police partner",
+        "She divorced him in Season 3"
+      ],
+      "correct": 0,
+      "fact": "Columbo constantly talked about 'Mrs. Columbo' and her many relatives, though she remained completely unseen."
+    },
+    {
+      "q": "Which future Star Trek captain played killer Ward Fowler in 'Fade in to Murder'?",
+      "a": [
+        "William Shatner",
+        "Patrick Stewart",
+        "Avery Brooks",
+        "Scott Bakula"
+      ],
+      "correct": 0,
+      "fact": "William Shatner played an egotistical TV detective star named Ward Fowler."
+    },
+    {
+      "q": "What was the title of the 1968 made-for-TV movie that served as the first pilot for Columbo?",
+      "a": [
+        "Prescription: Murder",
+        "Ransom for a Dead Man",
+        "Death Lends a Hand",
+        "Suitable for Framing"
+      ],
+      "correct": 0,
+      "fact": "Gene Barry played psychiatrist Dr. Ray Flemming in 'Prescription: Murder.'"
+    },
+    {
+      "q": "In 'Negative Reaction,' who played photographer Paul Galesko, tricked by Columbo into grabbing the wrong camera?",
+      "a": [
+        "Dick Van Dyke",
+        "Carl Reiner",
+        "Bob Newhart",
+        "Harvey Korman"
+      ],
+      "correct": 0,
+      "fact": "Dick Van Dyke gave a rare dramatic performance as the calculating murderer."
+    },
+    {
+      "q": "What tune did Lieutenant Columbo frequently whistle while thinking over clues?",
+      "a": [
+        "This Old Man",
+        "Three Blind Mice",
+        "Pop Goes the Weasel",
+        "Yankee Doodle"
+      ],
+      "correct": 0,
+      "fact": "Peter Falk naturally whistled 'This Old Man' on set, and it became part of the character."
+    },
+    {
+      "q": "Who composed the official NBC Mystery Movie theme heard before Columbo?",
+      "a": [
+        "Henry Mancini",
+        "Mike Post",
+        "Lalo Schifrin",
+        "Quincy Jones"
+      ],
+      "correct": 0,
+      "fact": "Henry Mancini won an Emmy nomination for his haunting 'Mystery Movie Theme.'"
+    },
+    {
+      "q": "In 'Etude in Black,' what instrument did maestro Alex Benedict (John Cassavetes) conduct?",
+      "a": [
+        "The Hollywood Bowl Symphony Orchestra",
+        "A jazz big band",
+        "A high school marching band",
+        "A church choir"
+      ],
+      "correct": 0,
+      "fact": "John Cassavetes and Peter Falk were close real-life friends who improvised several scenes together."
+    },
+    {
+      "q": "Which actress played killer Leslie Williams in the 1971 second pilot 'Ransom for a Dead Man'?",
+      "a": [
+        "Lee Grant",
+        "Faye Dunaway",
+        "Anne Baxter",
+        "Janet Leigh"
+      ],
+      "correct": 0,
+      "fact": "Lee Grant was nominated for an Emmy for her portrayal of brilliant lawyer Leslie Williams."
+    }
+  ]
+}

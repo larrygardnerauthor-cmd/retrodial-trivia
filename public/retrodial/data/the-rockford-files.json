@@ -1,0 +1,282 @@
+{
+  "id": "the-rockford-files",
+  "title": "The Rockford Files",
+  "amazonQuery": "The Rockford Files Complete Series DVD",
+  "questions": [
+    {
+      "q": "Who played private investigator Jim Rockford on The Rockford Files?",
+      "a": [
+        "James Garner",
+        "Burt Reynolds",
+        "Tom Selleck",
+        "Lee Majors"
+      ],
+      "correct": 0,
+      "fact": "James Garner won a Primetime Emmy Award for playing Jim Rockford in 1977."
+    },
+    {
+      "q": "Where did Jim Rockford live and keep his office?",
+      "a": [
+        "A mobile home parked at Paradise Cove in Malibu",
+        "A penthouse in downtown Los Angeles",
+        "A houseboat in Marina del Rey",
+        "A ranch in Burbank"
+      ],
+      "correct": 0,
+      "fact": "Rockford's weathered trailer was parked right by the beach at Paradise Cove in Malibu, California."
+    },
+    {
+      "q": "What iconic device opened every episode of The Rockford Files with a humorous message?",
+      "a": [
+        "Jim Rockford's telephone answering machine",
+        "A police scanner",
+        "A CB radio",
+        "A reel-to-reel tape deck"
+      ],
+      "correct": 0,
+      "fact": "Every episode began with a different funny message left on Jim's answering machine after the beep."
+    },
+    {
+      "q": "What was Jim Rockford's standard daily rate for private investigation work?",
+      "a": [
+        "$200 a day plus expenses",
+        "$50 a day plus expenses",
+        "$500 a day flat",
+        "$100 a day plus mileage"
+      ],
+      "correct": 0,
+      "fact": "Rockford quoted '$200 a day plus expenses' on his business cards—though clients rarely paid on time."
+    },
+    {
+      "q": "Who played Jim's retired truck-driver father, Joseph 'Rocky' Rockford?",
+      "a": [
+        "Noah Beery Jr.",
+        "Denver Pyle",
+        "Jack Albertson",
+        "Barnard Hughes"
+      ],
+      "correct": 0,
+      "fact": "Noah Beery Jr. played Rocky from the second episode onward after Robert Donley played him in the pilot."
+    },
+    {
+      "q": "What kind of car did Jim Rockford famously drive?",
+      "a": [
+        "A gold Pontiac Firebird Esprit",
+        "A red Ferrari 308 GTS",
+        "A black Dodge Charger",
+        "A green Ford Mustang"
+      ],
+      "correct": 0,
+      "fact": "James Garner performed many of his own driving stunts in the gold Firebird."
+    },
+    {
+      "q": "What signature high-speed reverse driving maneuver became named after Jim Rockford?",
+      "a": [
+        "The Rockford Turn (J-turn)",
+        "The Malibu Spin",
+        "The Pelican Slide",
+        "The Freeway Flip"
+      ],
+      "correct": 0,
+      "fact": "The 'Rockford' or J-turn involves reversing rapidly and spinning the car 180 degrees into forward gear."
+    },
+    {
+      "q": "Who played Jim's anxious, scheme-prone prison buddy Evelyn 'Angel' Martin?",
+      "a": [
+        "Stuart Margolin",
+        "Joe Santos",
+        "Gretchen Corbett",
+        "Bo Hopkins"
+      ],
+      "correct": 0,
+      "fact": "Stuart Margolin won two Primetime Emmy Awards for playing the lovable con artist Angel Martin."
+    },
+    {
+      "q": "Why had Jim Rockford spent five years in San Quentin State Prison prior to the series?",
+      "a": [
+        "He was wrongfully convicted of armed robbery and later pardoned",
+        "He refused to testify against a client",
+        "He was framed for tax evasion",
+        "He was caught counterfeiting"
+      ],
+      "correct": 0,
+      "fact": "Because he received a full pardon, Rockford kept his private investigator's license."
+    },
+    {
+      "q": "Who played Jim's LAPD contact, Sergeant Dennis Becker?",
+      "a": [
+        "Joe Santos",
+        "Abe Vigoda",
+        "Ron Glass",
+        "Dennis Franz"
+      ],
+      "correct": 0,
+      "fact": "Dennis Becker frequently complained that Rockford's cases ruined his chances for a lieutenant promotion."
+    },
+    {
+      "q": "Who played Jim's loyal attorney and close friend Beth Davenport?",
+      "a": [
+        "Gretchen Corbett",
+        "Lindsay Wagner",
+        "Stefanie Powers",
+        "Angie Dickinson"
+      ],
+      "correct": 0,
+      "fact": "Gretchen Corbett played Beth Davenport during the first four seasons of the show."
+    },
+    {
+      "q": "Who co-composed the Grammy-winning instrumental theme song for The Rockford Files?",
+      "a": [
+        "Mike Post and Pete Carpenter",
+        "Henry Mancini",
+        "Lalo Schifrin",
+        "Pat Williams"
+      ],
+      "correct": 0,
+      "fact": "The theme reached #10 on the Billboard Hot 100 in 1975 and won a Grammy Award."
+    },
+    {
+      "q": "Which future Magnum, P.I. star played rival private eye Lance White on The Rockford Files?",
+      "a": [
+        "Tom Selleck",
+        "Larry Manetti",
+        "Roger E. Mosley",
+        "John Hillerman"
+      ],
+      "correct": 0,
+      "fact": "Tom Selleck played Lance White, a handsome, endlessly lucky detective who irritated Jim."
+    },
+    {
+      "q": "Where did Jim Rockford hide his revolver instead of carrying it in a holster?",
+      "a": [
+        "Inside his kitchen cookie jar",
+        "Under his car seat",
+        "Inside a hollowed-out dictionary",
+        "Behind a loose floorboard"
+      ],
+      "correct": 0,
+      "fact": "Rockford disliked carrying a gun and usually kept his Colt Detective Special in a cookie jar."
+    },
+    {
+      "q": "How did Jim Rockford quickly print fake business cards on the spot when going undercover?",
+      "a": [
+        "Using a portable mini printing press in his car",
+        "Writing them with a calligraphy pen",
+        "Using a typewriter in his trunk",
+        "Buying them from Angel"
+      ],
+      "correct": 0,
+      "fact": "Rockford kept a small hand-cranked printing press in his Firebird to print instant aliases."
+    },
+    {
+      "q": "Who co-created The Rockford Files alongside Roy Huggins?",
+      "a": [
+        "Stephen J. Cannell",
+        "Glen A. Larson",
+        "Quinn Martin",
+        "Aaron Spelling"
+      ],
+      "correct": 0,
+      "fact": "Stephen J. Cannell also wrote and produced dozens of episodes of the series."
+    },
+    {
+      "q": "What kind of cases did Jim Rockford strictly refuse to take?",
+      "a": [
+        "Open police cases",
+        "Missing person cases",
+        "Insurance fraud cases",
+        "Divorce cases"
+      ],
+      "correct": 0,
+      "fact": "To protect his hard-won private investigator's license, Rockford avoided interfering with active police investigations."
+    },
+    {
+      "q": "Which future Cheers star played mobster Richie Brockelman in two Rockford Files episodes?",
+      "a": [
+        "Dennis Dugan",
+        "Ted Danson",
+        "George Wendt",
+        "John Ratzenberger"
+      ],
+      "correct": 0,
+      "fact": "Dennis Dugan starred as young private eye Richie Brockelman, leading to a short-lived spin-off."
+    },
+    {
+      "q": "What military service had Jim Rockford served in during the Korean War?",
+      "a": [
+        "U.S. Army",
+        "U.S. Navy",
+        "U.S. Coast Guard",
+        "U.S. Air Force"
+      ],
+      "correct": 0,
+      "fact": "Just like James Garner in real life, Jim Rockford was a Korean War Army veteran."
+    },
+    {
+      "q": "Which rock star guest-starred as troubled musician John Cooper in the episode 'The House on Willis Avenue'?",
+      "a": [
+        "Jackie Cooper",
+        "Rick Springfield",
+        "Meat Loaf",
+        "Kris Kristofferson"
+      ],
+      "correct": 1,
+      "fact": "Rick Springfield played British rock singer Keith in 'The Queen of Peru' and appeared in classic 70s TV."
+    },
+    {
+      "q": "Who played private detective Gandolph Fitch, an old cellmate who constantly called Jim 'Rockfish'?",
+      "a": [
+        "Isaac Hayes",
+        "Lou Gossett Jr.",
+        "Yaphet Kotto",
+        "Scatman Crothers"
+      ],
+      "correct": 0,
+      "fact": "Soul legend Isaac Hayes played Gandolph 'Gandy' Fitch in three memorable episodes."
+    },
+    {
+      "q": "What was the title of the 1974 pilot movie for The Rockford Files?",
+      "a": [
+        "Backlash of the Hunter",
+        "The Kirkoff Case",
+        "The Dark and Bloody Ground",
+        "Exit Prentiss Carr"
+      ],
+      "correct": 0,
+      "fact": "Lindsay Wagner guest-starred as Sara Butler in the 90-minute pilot 'Backlash of the Hunter.'"
+    },
+    {
+      "q": "Which network aired The Rockford Files from 1974 to 1980?",
+      "a": [
+        "NBC",
+        "CBS",
+        "ABC",
+        "PBS"
+      ],
+      "correct": 0,
+      "fact": "The Rockford Files aired on Friday nights on NBC for six seasons."
+    },
+    {
+      "q": "What restaurant did Jim and Rocky frequently visit for tacos and burgers?",
+      "a": [
+        "The Sandcastle / Malibu beach stands",
+        "Arnold's Drive-In",
+        "Mel's Diner",
+        "Al's Diner"
+      ],
+      "correct": 0,
+      "fact": "Jim and Rocky often ate at Malibu beachside taco stands near Paradise Cove."
+    },
+    {
+      "q": "Why did production of The Rockford Files end abruptly during Season 6 in 1980?",
+      "a": [
+        "James Garner suffered severe knee and back injuries from doing his own stunts",
+        "The network canceled it due to low ratings",
+        "The Malibu trailer burned down",
+        "Stephen J. Cannell left for ABC"
+      ],
+      "correct": 0,
+      "fact": "Years of doing his own fights and car stunts took a physical toll on James Garner, ending the original run."
+    }
+  ]
+}

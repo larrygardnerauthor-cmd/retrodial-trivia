@@ -1,0 +1,157 @@
+{
+  "id": "taxi",
+  "title": "Taxi",
+  "amazonQuery": "Taxi complete series DVD",
+  "questions": [
+    {
+      "q": "In what city was the Sunshine Cab Company located on Taxi?",
+      "a": ["New York City", "Chicago", "Boston", "Philadelphia"],
+      "correct": 0,
+      "fact": "Taxi was set in Manhattan at the fictional Sunshine Cab Company garage."
+    },
+    {
+      "q": "Who played the level-headed cabbie and reluctant leader Alex Reiger?",
+      "a": ["Judd Hirsch", "Danny DeVito", "Tony Danza", "Jeff Conaway"],
+      "correct": 0,
+      "fact": "Judd Hirsch won two Primetime Emmy Awards for playing Alex Reiger."
+    },
+    {
+      "q": "Which diminutive, mean-spirited dispatcher ran the Sunshine Cab Company from a wire cage?",
+      "a": ["Louie De Palma", "Jim Ignatowski", "Latka Gravas", "Bobby Wheeler"],
+      "correct": 0,
+      "fact": "Danny DeVito's portrayal of Louie De Palma became one of 1970s television's sharpest comic performances."
+    },
+    {
+      "q": "Which dreamy, spacey former Harvard student turned cabbie was played by Christopher Lloyd?",
+      "a": ["Reverend Jim Ignatowski", "Tony Banta", "John Burns", "Jeff Bennett"],
+      "correct": 0,
+      "fact": "Christopher Lloyd originally appeared in just one episode as Jim before becoming a regular cast member."
+    },
+    {
+      "q": "What was the name of Andy Kaufman's eccentric foreign-born garage mechanic?",
+      "a": ["Latka Gravas", "Simka Dahblitz", "Victor Nardo", "Balki Bartokomous"],
+      "correct": 0,
+      "fact": "Andy Kaufman's Latka spoke a whimsical invented language inspired by his 'Foreign Man' stand-up routine."
+    },
+    {
+      "q": "What sport did Tony Danza's character Tony Banta pursue outside of driving a cab?",
+      "a": ["Boxing", "Baseball", "Bowling", "Wrestling"],
+      "correct": 0,
+      "fact": "Tony Danza actually fought as a professional middleweight boxer before being cast on Taxi."
+    },
+    {
+      "q": "Who played the classy art-gallery receptionist and single mom Elaine Nardo?",
+      "a": ["Marilu Henner", "Carol Kane", "Rhea Perlman", "Shelley Long"],
+      "correct": 0,
+      "fact": "Marilu Henner received five Golden Globe nominations for playing Elaine Nardo."
+    },
+    {
+      "q": "Which struggling actor cabbie was played by Jeff Conaway?",
+      "a": ["Bobby Wheeler", "Alex Reiger", "Tony Banta", "Tommy Jeffries"],
+      "correct": 0,
+      "fact": "Jeff Conaway appeared as Bobby Wheeler during the first three seasons alongside his Grease fame."
+    },
+    {
+      "q": "What was the name of the Taxi theme song composed by Bob James?",
+      "a": ["Angela", "Nadia's Theme", "Manhattan Skyline", "Night Shift"],
+      "correct": 0,
+      "fact": "'Angela' was originally recorded for Bob James's 1978 album Touchdown before becoming the iconic opening theme."
+    },
+    {
+      "q": "What iconic scene opens every episode of Taxi?",
+      "a": ["A yellow cab crossing the Queensboro Bridge", "Louie yelling from his cage", "A subway pulling into Times Square", "Alex hailing a cab in the rain"],
+      "correct": 0,
+      "fact": "The opening credits show a lone Checker cab driving east across Manhattan's Queensboro (59th Street) Bridge."
+    },
+    {
+      "q": "Which actress played Latka's eventual wife Simka Dahblitz?",
+      "a": ["Carol Kane", "Gilda Radner", "Madeline Kahn", "Andrea Martin"],
+      "correct": 0,
+      "fact": "Carol Kane won two Emmy Awards for her guest and supporting performances as Simka."
+    },
+    {
+      "q": "What does a yellow light mean during Reverend Jim's famous driver's license test?",
+      "a": ["Slow down", "Floor it", "Turn left", "Honk twice"],
+      "correct": 0,
+      "fact": "The 'What does a yellow light mean?' exchange between Jim and Bobby is widely ranked among the funniest sitcom scenes ever."
+    },
+    {
+      "q": "Which real-life actress played Louie De Palma's sweet girlfriend Zena Sherman?",
+      "a": ["Rhea Perlman", "Julia Louis-Dreyfus", "Bebe Neuwirth", "Penny Marshall"],
+      "correct": 0,
+      "fact": "Rhea Perlman was married to Danny DeVito in real life, and their on-screen chemistry charmed viewers."
+    },
+    {
+      "q": "What brand of classic heavy-duty taxicab was featured in the Taxi garage?",
+      "a": ["Checker Cab", "Ford Crown Victoria", "Dodge Dart", "Plymouth Fury"],
+      "correct": 0,
+      "fact": "The boxy Checker Marathon A11 taxicab was the unmistakable symbol of New York streets in the 1970s."
+    },
+    {
+      "q": "What year did Taxi premiere on ABC?",
+      "a": ["1978", "1976", "1979", "1975"],
+      "correct": 0,
+      "fact": "Taxi premiered on September 12, 1978, and moved to NBC for its fifth and final season."
+    },
+    {
+      "q": "What was the suave, womanizing alter ego that Latka Gravas sometimes turned into?",
+      "a": ["Vic Ferrari", "Don Juan", "Rico Suave", "Johnny Cab"],
+      "correct": 0,
+      "fact": "Andy Kaufman introduced 'Vic Ferrari' as a flashy, disco-era split personality for Latka."
+    },
+    {
+      "q": "Which famous magazine inspired Taxi's creation after writer James L. Brooks read an article?",
+      "a": ["New York Magazine", "Time", "Esquire", "The New Yorker"],
+      "correct": 0,
+      "fact": "Mark Jacobson's 1975 New York Magazine article 'Night-Shifting for the Hip Fleet' inspired the series."
+    },
+    {
+      "q": "What was Latka Gravas's customary greeting or expression of thanks?",
+      "a": ["Tank you veddy much", "Live long and prosper", "Good evening, comrades", "Howdy partner"],
+      "correct": 0,
+      "fact": "Kaufman's signature 'Tank you veddy much' became an instant late-1970s catchphrase."
+    },
+    {
+      "q": "Which young cabbie appeared only in Taxi's first season, played by Randall Carver?",
+      "a": ["John Burns", "Tommy Jeffries", "Eddie O'Brien", "Sammy Davis"],
+      "correct": 0,
+      "fact": "Randall Carver's earnest newlywed cabbie John Burns departed after season one as Jim's role expanded."
+    },
+    {
+      "q": "Which neighborhood diner or hangout did the cabbies frequently visit after shifts?",
+      "a": ["Mario's", "Arnold's", "Mel's Diner", "Monk's"],
+      "correct": 0,
+      "fact": "Mario's Italian restaurant across from the garage served as the crew's regular after-hours gathering spot."
+    },
+    {
+      "q": "Which famous actor played Alex Reiger's estranged father Joe in a poignant episode?",
+      "a": ["Jack Gilford", "Burgess Meredith", "Art Carney", "George Burns"],
+      "correct": 0,
+      "fact": "Veteran stage and screen actor Jack Gilford earned acclaim for playing Alex's difficult father."
+    },
+    {
+      "q": "What surprising musical instrument did Reverend Jim play brilliantly from memory?",
+      "a": ["Piano", "Saxophone", "Violin", "Trumpet"],
+      "correct": 0,
+      "fact": "Jim stunned the garage crew by sitting down and playing classical piano pieces flawlessly."
+    },
+    {
+      "q": "Which Broadway legend co-created Taxi alongside James L. Brooks, Stan Daniels, and Ed. Weinberger?",
+      "a": ["David Davis", "Norman Lear", "Garry Marshall", "Larry Gelbart"],
+      "correct": 0,
+      "fact": "The four co-creators had previously worked together on The Mary Tyler Moore Show."
+    },
+    {
+      "q": "How many consecutive Primetime Emmy Awards did Taxi win for Outstanding Comedy Series in its first three seasons?",
+      "a": ["Three", "One", "Two", "Five"],
+      "correct": 0,
+      "fact": "Taxi swept Outstanding Comedy Series in 1979, 1980, and 1981."
+    },
+    {
+      "q": "In the opening credits, what name appeared on the side door of the moving yellow cab?",
+      "a": ["Sunshine Cab Co.", "Big Apple Transit", "Gotham Fleet", "Metro Checker"],
+      "correct": 0,
+      "fact": "The Sunshine Cab Company emblem was stenciled on the doors of its fleet."
+    }
+  ]
+}

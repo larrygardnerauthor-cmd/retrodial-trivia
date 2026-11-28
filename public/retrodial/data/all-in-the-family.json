@@ -1,0 +1,282 @@
+{
+  "id": "all-in-the-family",
+  "title": "All in the Family",
+  "amazonQuery": "All in the Family complete series DVD",
+  "questions": [
+    {
+      "q": "What neighborhood in Queens, New York did Archie and Edith Bunker live in?",
+      "a": [
+        "Astoria",
+        "Flushing",
+        "Bayside",
+        "Corona"
+      ],
+      "correct": 0,
+      "fact": "The famous house seen in the opening credits is actually located on Cooper Avenue in Glendale, Queens, even though the show was set in Astoria."
+    },
+    {
+      "q": "What was Archie Bunker's longtime nickname for his son-in-law, Mike Stivic?",
+      "a": [
+        "Meathead",
+        "Blockhead",
+        "Dingbat",
+        "Knucklehead"
+      ],
+      "correct": 0,
+      "fact": "Archie famously explained the insult by telling Mike he was 'dead from the neck up.'"
+    },
+    {
+      "q": "Which iconic theme song did Archie and Edith Bunker sing at the piano at the start of every episode?",
+      "a": [
+        "Those Were the Days",
+        "Remembering You",
+        "Good Times",
+        "Movin' On Up"
+      ],
+      "correct": 0,
+      "fact": "The song was written by Lee Adams and Charles Strouse, and Carroll O'Connor and Jean Stapleton sang it live in front of the studio audience."
+    },
+    {
+      "q": "What was the name of the neighborhood tavern Archie Bunker eventually bought and renamed Archie Bunker's Place?",
+      "a": [
+        "Kelcy's Bar",
+        "McSorley's",
+        "Regal Beagle",
+        "Cheers"
+      ],
+      "correct": 0,
+      "fact": "Archie bought Kelcy's Bar in Season 8 without consulting Edith, setting up the spin-off series Archie Bunker's Place in 1979."
+    },
+    {
+      "q": "Which British sitcom inspired Norman Lear to create All in the Family?",
+      "a": [
+        "Till Death Us Do Part",
+        "Steptoe and Son",
+        "Man About the House",
+        "Fawlty Towers"
+      ],
+      "correct": 0,
+      "fact": "Norman Lear adapted the BBC comedy Till Death Us Do Part after reading about it in Variety."
+    },
+    {
+      "q": "What was Edith Bunker's maiden name?",
+      "a": [
+        "Baines",
+        "Lorenzo",
+        "Jefferson",
+        "Pendergast"
+      ],
+      "correct": 0,
+      "fact": "Edith Baines married Archie Bunker in 1948, and her cousin Maude Findlay spun off into her own hit series in 1972."
+    },
+    {
+      "q": "What was the name of Archie Bunker's employer on the loading dock?",
+      "a": [
+        "Prendergast Tool and Die Company",
+        "Gotham Freight Lines",
+        "Queens Shipping Co.",
+        "Bunker Logistics"
+      ],
+      "correct": 0,
+      "fact": "Archie worked as a loading dock foreman at Prendergast Tool and Die Company before buying Kelcy's Bar."
+    },
+    {
+      "q": "What was the name of Mike and Gloria Stivic's baby boy?",
+      "a": [
+        "Joey",
+        "Tommy",
+        "Billy",
+        "Ricky"
+      ],
+      "correct": 0,
+      "fact": "Joseph 'Joey' Bunker Stivic was born in December 1975 during Season 6."
+    },
+    {
+      "q": "Which actor played Archie Bunker's Black neighbor George Jefferson before spinning off into The Jeffersons?",
+      "a": [
+        "Sherman Hemsley",
+        "Redd Foxx",
+        "John Amos",
+        "Hal Williams"
+      ],
+      "correct": 0,
+      "fact": "Although Louise Jefferson appeared in Season 1, Sherman Hemsley didn't debut as George until Season 4 in 1973."
+    },
+    {
+      "q": "What street address did the Bunker family live at?",
+      "a": [
+        "704 Hauser Street",
+        "1313 Mockingbird Lane",
+        "4222 Clinton Way",
+        "112 Ocean Avenue"
+      ],
+      "correct": 0,
+      "fact": "704 Hauser Street was a fictional address in Astoria, Queens."
+    },
+    {
+      "q": "Who played the Bunker's daughter, Gloria Bunker Stivic?",
+      "a": [
+        "Sally Struthers",
+        "Penny Marshall",
+        "Valerie Bertinelli",
+        "Mackenzie Phillips"
+      ],
+      "correct": 0,
+      "fact": "Sally Struthers won two Primetime Emmy Awards for her portrayal of Gloria."
+    },
+    {
+      "q": "What was Archie Bunker's favorite nickname for his wife, Edith?",
+      "a": [
+        "Dingbat",
+        "Sweetpea",
+        "Toots",
+        "Angel"
+      ],
+      "correct": 0,
+      "fact": "Despite calling her 'Dingbat' and telling her to 'stifle yourself,' Archie deeply loved Edith."
+    },
+    {
+      "q": "What subject did Mike Stivic study in college?",
+      "a": [
+        "Sociology",
+        "Psychology",
+        "Political Science",
+        "History"
+      ],
+      "correct": 0,
+      "fact": "Mike's sociology studies frequently sparked heated political and social debates with Archie in the living room."
+    },
+    {
+      "q": "Which famous actor had his original 1970s armchair placed in the Smithsonian National Museum of American History?",
+      "a": [
+        "Carroll O'Connor",
+        "Rob Reiner",
+        "Sherman Hemsley",
+        "Alan Alda"
+      ],
+      "correct": 0,
+      "fact": "Archie Bunker's worn-out armchair was donated to the Smithsonian in 1978, with an exact replica built for the rest of the series."
+    },
+    {
+      "q": "What was the name of the Bunkers' liberal cousin who got her own spin-off series in 1972?",
+      "a": [
+        "Maude Findlay",
+        "Ann Romano",
+        "Mary Richards",
+        "Rhoda Morgenstern"
+      ],
+      "correct": 0,
+      "fact": "Bea Arthur played Edith's outspoken cousin Maude, whose spin-off later produced Good Times."
+    },
+    {
+      "q": "What was the name of the Bunker family's next-door neighbors after the Jeffersons moved to Manhattan?",
+      "a": [
+        "Frank and Irene Lorenzo",
+        "Fred and Ethel Mertz",
+        "Ralph and Alice Kramden",
+        "Howard and Marion Cunningham"
+      ],
+      "correct": 0,
+      "fact": "Vincent Gardenia and Betty Garrett played Frank and Irene Lorenzo, who reversed traditional gender roles—much to Archie's annoyance."
+    },
+    {
+      "q": "What was the closing theme song played over the end credits of All in the Family?",
+      "a": [
+        "Remembering You",
+        "Those Were the Days",
+        "You and Me Against the World",
+        "The Way We Were"
+      ],
+      "correct": 0,
+      "fact": "Roger Kellaway composed the instrumental piano piece 'Remembering You,' with lyrics written by Carroll O'Connor."
+    },
+    {
+      "q": "Which lodge or fraternal organization did Archie Bunker proudly belong to?",
+      "a": [
+        "The Kings of Queens",
+        "The Water Buffaloes",
+        "The Raccoon Lodge",
+        "The Leopard Lodge"
+      ],
+      "correct": 0,
+      "fact": "Archie was a devoted member of the Kings of Queens lodge."
+    },
+    {
+      "q": "Where did Mike and Gloria move when they left the Bunker household at the end of Season 8?",
+      "a": [
+        "Santa Barbara, California",
+        "Chicago, Illinois",
+        "Boston, Massachusetts",
+        "Seattle, Washington"
+      ],
+      "correct": 0,
+      "fact": "Mike took a teaching job in Santa Barbara, California, leading to a tearful farewell scene at the end of Season 8."
+    },
+    {
+      "q": "What was the name of the young Jewish girl Stephanie Mills's father, who left her with the Bunkers in Season 9?",
+      "a": [
+        "Floyd",
+        "Murray",
+        "Arthur",
+        "Barney"
+      ],
+      "correct": 0,
+      "fact": "Danielle Brisebois joined the cast as 9-year-old Stephanie Mills, Edith's cousin's daughter, whom Archie and Edith took in."
+    },
+    {
+      "q": "Which network aired All in the Family throughout its entire 9-season run?",
+      "a": [
+        "CBS",
+        "NBC",
+        "ABC",
+        "PBS"
+      ],
+      "correct": 0,
+      "fact": "ABC actually passed on the show after filming two pilots before CBS picked it up and turned it into the #1 show in America for five straight years."
+    },
+    {
+      "q": "What was the name of Archie Bunker's loyal coworker and friend at the loading dock?",
+      "a": [
+        "Stretch Cunningham",
+        "Barney Hefner",
+        "Hank Pivnik",
+        "Munson"
+      ],
+      "correct": 0,
+      "fact": "James Cromwell played Archie's tall coworker Stretch Cunningham, who famously passed away in Season 8."
+    },
+    {
+      "q": "What instrument did Irene Lorenzo play in the house next door, driving Archie crazy?",
+      "a": [
+        "Accordion",
+        "Trombone",
+        "Bagpipes",
+        "Drums"
+      ],
+      "correct": 0,
+      "fact": "Betty Garrett's character Irene Lorenzo played the accordion and fixed appliances while her husband Frank did the cooking."
+    },
+    {
+      "q": "What was Mike Stivic's ethnic heritage, which Archie frequently brought up?",
+      "a": [
+        "Polish",
+        "Italian",
+        "Irish",
+        "German"
+      ],
+      "correct": 0,
+      "fact": "Mike was proud of his Polish-American heritage from Chicago."
+    },
+    {
+      "q": "Who played Archie's close friend and neighbor Barney Hefner?",
+      "a": [
+        "Allan Melvin",
+        "Jack Albertson",
+        "Dom DeLuise",
+        "Art Carney"
+      ],
+      "correct": 0,
+      "fact": "Allan Melvin, who also voiced Magilla Gorilla and played Sam the Butcher on The Brady Bunch, played Barney Hefner across All in the Family and Archie Bunker's Place."
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": "brady-bunch",
+  "show": "The Brady Bunch",
+  "amazonQuery": "The Brady Bunch complete series DVD",
+  "questions": [
+    {
+      "question": "What was Mike Brady's profession on The Brady Bunch?",
+      "options": [
+        "Architect",
+        "Civil Engineer",
+        "High School Principal",
+        "Advertising Executive"
+      ],
+      "correctIndex": 0,
+      "fact": "Robert Reed played Mike Brady, who designed the Brady family's split-level home in Los Angeles."
+    },
+    {
+      "question": "What was the name of the Brady family's live-in housekeeper?",
+      "options": [
+        "Alice Nelson",
+        "Florence Johnston",
+        "Mrs. Garrett",
+        "Hazel Burke"
+      ],
+      "correctIndex": 0,
+      "fact": "Ann B. Davis won two Emmy Awards earlier in her career and became beloved as housekeeper Alice Nelson."
+    },
+    {
+      "question": "Who was Alice Nelson's longtime boyfriend on the show?",
+      "options": [
+        "Sam Franklin",
+        "Mr. Ditmeyer",
+        "Mr. Phillips",
+        " Cousin Oliver"
+      ],
+      "correctIndex": 0,
+      "fact": "Allan Melvin played Sam Franklin, the local butcher who dated Alice throughout the series and eventually married her."
+    },
+    {
+      "question": "What was the name of the Brady family's sheepdog?",
+      "options": [
+        "Tiger",
+        "Bandit",
+        "Benji",
+        "Buck"
+      ],
+      "correctIndex": 0,
+      "fact": "Tiger appeared in the early seasons, though a replacement dog had to be used after the original dog passed away."
+    },
+    {
+      "question": "In the famous episode 'The Subject Was Noses,' what hits Marcia in the nose right before her big date?",
+      "options": [
+        "A football",
+        "A basketball",
+        "A baseball",
+        "A tennis ball"
+      ],
+      "correctIndex": 0,
+      "fact": "Peter threw the football that hit Marcia in the nose, prompting her classic line: 'Oh, my nose!'"
+    },
+    {
+      "question": "What famous complaint did Jan Brady frequently utter about her older sister?",
+      "options": [
+        "Marcia, Marcia, Marcia!",
+        "It's not fair, Marcia!",
+        "Always Marcia!",
+        "Why Marcia?"
+      ],
+      "correctIndex": 0,
+      "fact": "Eve Plumb delivered the iconic line 'Marcia, Marcia, Marcia!' in the Season 3 episode 'Her Sister's Shadow.'"
+    },
+    {
+      "question": "What was the name of Jan Brady's imaginary boyfriend?",
+      "options": [
+        "George Glass",
+        "Charlie Brown",
+        "Harvey Wallbanger",
+        "Clark Kent"
+      ],
+      "correctIndex": 0,
+      "fact": "Jan invented 'George Glass' when she didn't have a real date to brag about to her sisters."
+    },
+    {
+      "question": "What was Cindy Brady's favorite doll called?",
+      "options": [
+        "Kitty Carry-All",
+        "Chatty Cathy",
+        "Mrs. Beasley",
+        "Raggedy Ann"
+      ],
+      "correctIndex": 0,
+      "fact": "Susan Olsen played Cindy Brady, who was rarely seen without her doll Kitty Carry-All in the early seasons."
+    },
+    {
+      "question": "Which teen idol guest-starred as himself when Marcia promised he would perform at her school prom?",
+      "options": [
+        "Davy Jones",
+        "David Cassidy",
+        "Bobby Sherman",
+        "Donny Osmond"
+      ],
+      "correctIndex": 0,
+      "fact": "Monkees singer Davy Jones appeared in the Season 3 episode 'Getting Davy Jones' and sang 'Girl.'"
+    },
+    {
+      "question": "What unlucky tiki idol did Bobby find during the Brady family's vacation in Hawaii?",
+      "options": [
+        "A taboo tiki idol",
+        "A golden pineapple",
+        "A shark-tooth necklace",
+        "A volcanic stone"
+      ],
+      "correctIndex": 0,
+      "fact": "In the three-part Hawaii special, the ancient tiki idol brought bad luck until the boys returned it to a burial cave."
+    },
+    {
+      "question": "What happened to Greg Brady's hair when he used a hair tonic recommended by Bobby?",
+      "options": [
+        "It turned bright orange",
+        "It fell out in clumps",
+        "It turned bright green",
+        "It stood straight up"
+      ],
+      "correctIndex": 0,
+      "fact": "Greg's hair turned bright orange right before his high school graduation in 'The Hair-Brained Scheme.'"
+    },
+    {
+      "question": "What pop song did the Brady kids record together on a tape recorder to win a silver platter?",
+      "options": [
+        "Keep On",
+        "Sunshine Day",
+        "Time to Change",
+        "It's a Sunshine Day"
+      ],
+      "correctIndex": 0,
+      "fact": "They recorded 'Keep On' to raise money to buy Mike and Carol a silver platter for their anniversary."
+    },
+    {
+      "question": "What was the name of the Brady kids' singing group?",
+      "options": [
+        "The Silver Platters",
+        "The Brady Six",
+        "The Sunshine Kids",
+        "The Westdale Singers"
+      ],
+      "correctIndex": 0,
+      "fact": "The kids named their group The Silver Platters after the anniversary gift they were trying to buy."
+    },
+    {
+      "question": "Which famous NFL quarterback guest-starred on The Brady Bunch and threw a football through a tire swing for Bobby?",
+      "options": [
+        "Joe Namath",
+        "Terry Bradshaw",
+        "Roger Staubach",
+        "Johnny Unitas"
+      ],
+      "correctIndex": 0,
+      "fact": "New York Jets quarterback Joe Namath appeared in 'Mail Order Hero' after Bobby claimed Namath was his friend."
+    },
+    {
+      "question": "What was the name of the young cousin who moved in with the Bradys during Season 5?",
+      "options": [
+        "Cousin Oliver",
+        "Cousin Eddie",
+        "Cousin Billy",
+        "Cousin Richie"
+      ],
+      "correctIndex": 0,
+      "fact": "Robbie Rist joined the cast in the final six episodes as Carol's nephew, Cousin Oliver."
+    },
+    {
+      "question": "Which famous dry-cleaning commercial pitchman guest-starred as himself when Alice won a prize?",
+      "options": [
+        "Don Drysdale",
+        "Deacon Jones",
+        "Wes Parker",
+        "Vincent Price"
+      ],
+      "correctIndex": 0,
+      "fact": "Los Angeles Dodgers pitcher Don Drysdale guest-starred in 'The Dropout' to encourage Greg about baseball."
+    },
+    {
+      "question": "Who played Professor Hubert Whitehead, the archaeologist who trapped the Bradys in a cave in Hawaii?",
+      "options": [
+        "Vincent Price",
+        "Boris Karloff",
+        "Burgess Meredith",
+        "John Astin"
+      ],
+      "correctIndex": 0,
+      "fact": "Horror legend Vincent Price played eccentric archaeologist Hubert Whitehead in the Hawaii trilogy."
+    },
+    {
+      "question": "What rule did Carol Brady famously tell the kids inside the house?",
+      "options": [
+        "Mom always says, 'Don't play ball in the house.'",
+        "No running up the stairs!",
+        "Keep your voices down!",
+        "No roller skates in the kitchen!"
+      ],
+      "correctIndex": 0,
+      "fact": "Bobby quoted 'Mom always says, don't play ball in the house' right before breaking Carol's favorite vase."
+    },
+    {
+      "question": "What was Greg Brady's rock-star stage name when he recorded a demo song?",
+      "options": [
+        "Johnny Bravo",
+        "Eddie Haskell",
+        "Ricky Rock",
+        "Bobby Vee"
+      ],
+      "correctIndex": 0,
+      "fact": "Record producers wanted Greg to perform as 'Johnny Bravo' because he fit the suit\u2014not for his singing voice."
+    },
+    {
+      "question": "How many bedrooms did the six Brady kids share in the house?",
+      "options": [
+        "Two (one for the boys, one for the girls)",
+        "Three",
+        "Four",
+        "Six"
+      ],
+      "correctIndex": 0,
+      "fact": "All three boys shared one bedroom and all three girls shared the other, connected by a Jack-and-Jill bathroom with no toilet shown on TV."
+    },
+    {
+      "question": "Which historic national park did the Brady family visit in a Season 3 three-part vacation?",
+      "options": [
+        "The Grand Canyon",
+        "Yellowstone National Park",
+        "Yosemite National Park",
+        "Mount Rushmore"
+      ],
+      "correctIndex": 0,
+      "fact": "The Bradys visited the Grand Canyon in Season 3, where Bobby and Cindy got lost in a ghost town."
+    },
+    {
+      "question": "What was the name of the Brady family's cat in the pilot episode?",
+      "options": [
+        "Fluffy",
+        "Whiskers",
+        "Mittens",
+        "Socks"
+      ],
+      "correctIndex": 0,
+      "fact": "Carol's girls brought a cat named Fluffy in the pilot episode, though the cat disappeared from the series immediately afterward."
+    },
+    {
+      "question": "Which classic amusement park did the Bradys visit in Season 5 where Mike's architectural plans got mixed up?",
+      "options": [
+        "Kings Island",
+        "Disneyland",
+        "Knott's Berry Farm",
+        "Six Flags Magic Mountain"
+      ],
+      "correctIndex": 0,
+      "fact": "The Season 5 episode 'The Cincinnati Kids' was filmed on location at Kings Island in Mason, Ohio."
+    },
+    {
+      "question": "What did Peter Brady imitate when he impressed everyone with his vocal impression?",
+      "options": [
+        "Humphrey Bogart",
+        "John Wayne",
+        "Elvis Presley",
+        "Richard Nixon"
+      ],
+      "correctIndex": 0,
+      "fact": "Christopher Knight's character Peter famously practiced his Humphrey Bogart impression ('Pork chops and applesauce')."
+    },
+    {
+      "question": "What was Carol Brady's maiden name?",
+      "options": [
+        "Tyler",
+        "Martin",
+        "Nelson",
+        "Reed"
+      ],
+      "correctIndex": 0,
+      "fact": "Florence Henderson played Carol Tyler Martin Brady\u2014though the show never officially explained what happened to her first husband."
+    }
+  ]
+}

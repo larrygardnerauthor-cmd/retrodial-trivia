@@ -1,0 +1,157 @@
+{
+  "id": "carol-burnett-show",
+  "title": "The Carol Burnett Show",
+  "amazonQuery": "The Carol Burnett Show complete collection DVD",
+  "questions": [
+    {
+      "q": "What secret gesture did Carol Burnett make at the end of every episode as a message to her grandmother?",
+      "a": ["Tugging her left earlobe", "Winking twice", "Crossing her fingers", "Tipping a top hat"],
+      "correct": 0,
+      "fact": "Carol Burnett tugged her left earlobe at sign-off so her grandmother knew she was thinking of her."
+    },
+    {
+      "q": "What wild, signature sound did Carol Burnett perform whenever an audience member asked her during the Q&A?",
+      "a": ["The Tarzan yell", "A foghorn whistle", "A rooster crow", "An opera trill"],
+      "correct": 0,
+      "fact": "Carol Burnett's booming Tarzan yell remained a crowd favorite throughout all 11 seasons."
+    },
+    {
+      "q": "In the famous 'Went with the Wind!' parody of Gone with the Wind, what was Starlett O'Hara's green dress made from?",
+      "a": ["Living-room curtains—still on the curtain rod!", "Pool table felt", "A green tablecloth", "Astroturf"],
+      "correct": 0,
+      "fact": "Bob Mackie designed the iconic curtain-rod dress, which now resides in the Smithsonian Institution."
+    },
+    {
+      "q": "Who played the deadpan, often-pranked recurring comedy partner opposite Tim Conway?",
+      "a": ["Harvey Korman", "Lyle Waggoner", "Dick Van Dyke", "Steve Lawrence"],
+      "correct": 0,
+      "fact": "Tim Conway famously tried to make Harvey Korman break character and laugh during live-to-tape sketches."
+    },
+    {
+      "q": "Which cast member played Mama's loud, combative daughter Eunice Higgins in 'The Family' sketches?",
+      "a": ["Carol Burnett", "Vicki Lawrence", "Betty White", "Rue McClanahan"],
+      "correct": 0,
+      "fact": "Carol Burnett played Eunice, while young Vicki Lawrence played the elderly Mama—later inspiring the sitcom Mama's Family."
+    },
+    {
+      "q": "Which young cast member was discovered by Carol Burnett after writing her a fan letter noting their resemblance?",
+      "a": ["Vicki Lawrence", "Lucie Arnaz", "Gilda Radner", "Bernadette Peters"],
+      "correct": 0,
+      "fact": "Teenager Vicki Lawrence wrote to Carol Burnett in 1967 and stayed with the show for all 11 seasons."
+    },
+    {
+      "q": "What was the name of Tim Conway's ultra-slow, shuffling elderly character?",
+      "a": ["The Oldest Man", "Mr. Tudball", "Professor Higgins", "Grandpa Swenson"],
+      "correct": 0,
+      "fact": "Tim Conway's 'Oldest Man' shuffled in tiny half-inch steps while Harvey Korman struggled to keep a straight face."
+    },
+    {
+      "q": "In the 'Mr. Tudball and Mrs. Wiggins' office sketches, who played the ditzy, slow-moving secretary Mrs. Wiggins?",
+      "a": ["Carol Burnett", "Vicki Lawrence", "Madeline Kahn", "Lily Tomlin"],
+      "correct": 0,
+      "fact": "Carol Burnett wore a tight skirt and walked in tiny stiff steps while pushing the intercom button for Tim Conway's Mr. Tudball."
+    },
+    {
+      "q": "Which handsome announcer and straight man served in the cast from 1967 to 1974?",
+      "a": ["Lyle Waggoner", "Peter Marshall", "Ed McMahon", "Monty Hall"],
+      "correct": 0,
+      "fact": "Lyle Waggoner introduced guests, played romantic foils in sketches, and later co-starred on Wonder Woman."
+    },
+    {
+      "q": "What famous Bob Mackie costume detail made Carol's Starlett O'Hara line 'I saw it in the window and I couldn't resist it' unforgettable?",
+      "a": ["The brass curtain rod across her shoulders", "A crystal chandelier hat", "Roller skates under the hoop skirt", "A giant feather boa"],
+      "correct": 0,
+      "fact": "The audience laughed for nearly a full minute when Carol walked down the staircase wearing the curtain rod."
+    },
+    {
+      "q": "Which sketch featured Tim Conway telling an improvised, absurd story about a Siamese elephant while Vicki Lawrence cracked up everyone?",
+      "a": ["The Family (Mama's Family)", "Mrs. Wiggins", "As the Stomach Turns", "The Oldest Man"],
+      "correct": 0,
+      "fact": "Conway's unscripted 'elephant story' during a Family sketch left Korman and Burnett crying with laughter before Vicki delivered the final punchline."
+    },
+    {
+      "q": "What was the title of the show's recurring soap-opera parody?",
+      "a": ["As the Stomach Turns", "All My Troubles", "Days of Our Laughs", "General Hospitalities"],
+      "correct": 0,
+      "fact": "'As the Stomach Turns' featured Carol as Marian Clayton in melodramatic black-and-white or color soap spoofs."
+    },
+    {
+      "q": "Who created the dazzling gowns and hilarious parody costumes for The Carol Burnett Show?",
+      "a": ["Bob Mackie", "Edith Head", "Halston", "Nolan Miller"],
+      "correct": 0,
+      "fact": "Costume designer Bob Mackie designed dozens of elaborate costumes every single week for the series."
+    },
+    {
+      "q": "What did Carol Burnett sing at the end of every broadcast?",
+      "a": ["I'm So Glad We Had This Time Together", "Thanks for the Memory", "Happy Trails", "Goodnight, Sweetheart"],
+      "correct": 0,
+      "fact": "Written by Joe Hamilton, 'I'm So Glad We Had This Time Together' closed all 279 episodes."
+    },
+    {
+      "q": "In the legendary 'Dentist' sketch, what did Tim Conway accidentally inject into himself?",
+      "a": ["Novocaine", "Laughing gas", "Glue", "Hot sauce"],
+      "correct": 0,
+      "fact": "As a bumbling dentist, Tim Conway numbed his own hand and leg with Novocaine while patient Harvey Korman wept with laughter."
+    },
+    {
+      "q": "Where was The Carol Burnett Show taped in front of a live studio audience?",
+      "a": ["CBS Television City, Stage 33", "30 Rockefeller Plaza", "Burbank Studios", "Ed Sullivan Theater"],
+      "correct": 0,
+      "fact": "CBS Television City in Hollywood officially named Studio 33 'The Carol Burnett Stage' in her honor."
+    },
+    {
+      "q": "How did every episode of The Carol Burnett Show open?",
+      "a": ["Carol answering audience questions from the seats", "A tap dance monologue", "A marching band entrance", "A news desk parody"],
+      "correct": 0,
+      "fact": "Carol opened each show with unscripted Q&A with the studio audience before launching into comedy sketches."
+    },
+    {
+      "q": "Which Broadway and film icon appeared in a famous comedy duet medley with Carol Burnett on the show?",
+      "a": ["Julie Andrews", "Meryl Streep", "Bette Davis", "Barbra Streisand"],
+      "correct": 0,
+      "fact": "Close friends Carol Burnett and Julie Andrews teamed up for beloved musical variety specials and guest spots."
+    },
+    {
+      "q": "Which legendary character actress portrayed Carol's movie-fan character Nora Desmond in 'Sunset Boulevard' spoofs?",
+      "a": ["Carol Burnett herself", "Betty White", "Phyllis Diller", "Cloris Leachman"],
+      "correct": 0,
+      "fact": "Carol's silent-film parody as 'Nora Desmond' opposite Harvey Korman as Max was one of her personal favorite sketches."
+    },
+    {
+      "q": "Which comedy star joined the regular cast in Season 11 after Harvey Korman left?",
+      "a": ["Dick Van Dyke", "Carl Reiner", "Don Knotts", "Flip Wilson"],
+      "correct": 0,
+      "fact": "Dick Van Dyke joined the final season alongside Ken Berry and Steve Lawrence guests."
+    },
+    {
+      "q": "Which iconic charwoman character did Carol Burnett bring to life in mop-and-bucket skits?",
+      "a": ["The Charwoman", "Rosie the Maid", "Hazel", "Alice"],
+      "correct": 0,
+      "fact": "The animated and live-action Charwoman character served as the official mascot of Carol Burnett's show."
+    },
+    {
+      "q": "On which television network did The Carol Burnett Show air for its entire 11-year run?",
+      "a": ["CBS", "NBC", "ABC", "PBS"],
+      "correct": 0,
+      "fact": "The Carol Burnett Show aired on CBS from September 1967 through March 1978."
+    },
+    {
+      "q": "Which frequent guest star appeared on the show more than 30 times, often in musical duets?",
+      "a": ["Steve Lawrence", "Frank Sinatra", "Dean Martin", "Tony Bennett"],
+      "correct": 0,
+      "fact": "Steve Lawrence (along with Eydie Gormé) and Jim Nabors were among Carol's most frequent recurring guests."
+    },
+    {
+      "q": "Who was the longtime producer and Carol's husband during the series' run?",
+      "a": ["Joe Hamilton", "Sid Caesar", "Garry Moore", "Norman Lear"],
+      "correct": 0,
+      "fact": "Executive producer Joe Hamilton oversaw the show and wrote its closing theme song."
+    },
+    {
+      "q": "In 1970, how many Primetime Emmy Awards did The Carol Burnett Show win across its run?",
+      "a": ["25 Emmy Awards", "3 Emmy Awards", "7 Emmy Awards", "11 Emmy Awards"],
+      "correct": 0,
+      "fact": "The Carol Burnett Show won 25 Primetime Emmy Awards and was nominated 70 times."
+    }
+  ]
+}

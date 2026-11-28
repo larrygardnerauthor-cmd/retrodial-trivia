@@ -1,0 +1,282 @@
+{
+  "id": "six-million-dollar-man",
+  "title": "The Six Million Dollar Man",
+  "amazonQuery": "The Six Million Dollar Man complete series DVD",
+  "questions": [
+    {
+      "q": "Who starred as former astronaut Colonel Steve Austin on 'The Six Million Dollar Man'?",
+      "a": [
+        "Lee Majors",
+        "Lindsay Wagner",
+        "Richard Anderson",
+        "Martin E. Brooks"
+      ],
+      "correct": 0,
+      "fact": "Lee Majors played Steve Austin from 1973 to 1978 after previously starring on 'The Big Valley'."
+    },
+    {
+      "q": "Which of Steve Austin's body parts were replaced with bionic implants after his plane crash?",
+      "a": [
+        "Both legs, right arm, and left eye",
+        "Both arms, left leg, and right eye",
+        "Right leg, both arms, and left eye",
+        "Both legs, left arm, and right eye"
+      ],
+      "correct": 0,
+      "fact": "As stated in the iconic opening narration, Steve Austin received bionic replacements for both legs, his right arm, and his left eye."
+    },
+    {
+      "q": "What is the name of the government intelligence agency Steve Austin works for?",
+      "a": [
+        "OSI (Office of Scientific Intelligence)",
+        "IMF (Impossible Missions Force)",
+        "U.N.C.L.E.",
+        "CONTROL"
+      ],
+      "correct": 0,
+      "fact": "Steve Austin carried out top-secret missions for the Office of Scientific Intelligence (OSI)."
+    },
+    {
+      "q": "Who played Oscar Goldman, Steve Austin's boss and director of the OSI?",
+      "a": [
+        "Richard Anderson",
+        "Darren McGavin",
+        "Lloyd Bridges",
+        "Peter Graves"
+      ],
+      "correct": 0,
+      "fact": "Richard Anderson played Oscar Goldman on both 'The Six Million Dollar Man' and its spin-off 'The Bionic Woman'."
+    },
+    {
+      "q": "Who played Dr. Rudy Wells, the scientist who developed Steve Austin's bionic implants?",
+      "a": [
+        "Martin E. Brooks",
+        "Leonard Nimoy",
+        "DeForest Kelley",
+        "Jack Klugman"
+      ],
+      "correct": 0,
+      "fact": "Martin E. Brooks played Dr. Rudy Wells in most episodes (after Martin Balsam and Alan Oppenheimer played the role in early TV movies)."
+    },
+    {
+      "q": "Which novel by Martin Caidin inspired 'The Six Million Dollar Man'?",
+      "a": [
+        "Cyborg",
+        "The Bionic Astronaut",
+        "Project Bionic",
+        "Man of Steel"
+      ],
+      "correct": 0,
+      "fact": "Martin Caidin's 1972 science-fiction novel 'Cyborg' was adapted into the 1973 TV movie that launched the series."
+    },
+    {
+      "q": "What zoom magnification did Steve Austin's bionic left eye possess?",
+      "a": [
+        "20.2:1",
+        "10:1",
+        "50:1",
+        "100:1"
+      ],
+      "correct": 0,
+      "fact": "Steve's bionic left eye featured a 20.2:1 zoom lens along with infrared night-vision capabilities."
+    },
+    {
+      "q": "Approximately how fast could Steve Austin run using his bionic legs?",
+      "a": [
+        "60 miles per hour",
+        "100 miles per hour",
+        "45 miles per hour",
+        "120 miles per hour"
+      ],
+      "correct": 0,
+      "fact": "Steve Austin's bionic legs allowed him to run at highway speeds exceeding 60 mph, famously shown in slow motion on screen."
+    },
+    {
+      "q": "What iconic phrase precedes 'We can rebuild him. We have the technology' in the show's opening sequence?",
+      "a": [
+        "Gentlemen, we can rebuild him.",
+        "Doctors, we can rebuild him.",
+        "Oscar, we can rebuild him.",
+        "Scientists, we can rebuild him."
+      ],
+      "correct": 0,
+      "fact": "Oscar Goldman's voiceover began: 'Steve Austin, astronaut. A man barely alive. Gentlemen, we can rebuild him. We have the technology.'"
+    },
+    {
+      "q": "Which actress played Jaime Sommers, Steve Austin's former fiancée who became 'The Bionic Woman'?",
+      "a": [
+        "Lindsay Wagner",
+        "Farrah Fawcett",
+        "Lynda Carter",
+        "Jaclyn Smith"
+      ],
+      "correct": 0,
+      "fact": "Lindsay Wagner debuted as Jaime Sommers in a two-part 1975 episode before spinning off into her own hit series in 1976."
+    },
+    {
+      "q": "What sport was Jaime Sommers a professional player in before her skydiving accident?",
+      "a": [
+        "Tennis",
+        "Golf",
+        "Gymnastics",
+        "Swimming"
+      ],
+      "correct": 0,
+      "fact": "Jaime Sommers was a world-class professional tennis player before a near-fatal skydiving accident led to her bionic surgery."
+    },
+    {
+      "q": "What famous cryptid did Steve Austin battle in a memorable two-part Season 3 episode?",
+      "a": [
+        "Bigfoot",
+        "The Loch Ness Monster",
+        "The Yeti",
+        "Chupacabra"
+      ],
+      "correct": 0,
+      "fact": "Former wrestler André the Giant played Bigfoot—revealed to be an alien-created robot—in the two-part episode 'The Secret of Bigfoot'."
+    },
+    {
+      "q": "Which famous wrestler played Bigfoot in the original 1976 two-part episode?",
+      "a": [
+        "André the Giant",
+        "Hulk Hogan",
+        "Lou Ferrigno",
+        "Jesse Ventura"
+      ],
+      "correct": 0,
+      "fact": "Standing 7'4\", André the Giant portrayed Bigfoot in 1976 before Ted Cassidy took over the role in later episodes."
+    },
+    {
+      "q": "What real-life NASA aircraft crash footage was used in the show's opening credits?",
+      "a": [
+        "Northrop M2-F2 lifting body",
+        "X-15 rocket plane",
+        "Space Shuttle Enterprise",
+        "SR-71 Blackbird"
+      ],
+      "correct": 0,
+      "fact": "The dramatic crash footage in the opening title sequence was actual film of test pilot Bruce Peterson crashing the Northrop M2-F2 in 1967 (which Peterson survived)."
+    },
+    {
+      "q": "What was the name of the bionic dog introduced in 'The Six Million Dollar Man' and 'The Bionic Woman'?",
+      "a": [
+        "Maximillian",
+        "Astro",
+        "Bandit",
+        "Rex"
+      ],
+      "correct": 0,
+      "fact": "Maximillian (Max) was a bionic German Shepherd with bionic legs and jaws."
+    },
+    {
+      "q": "Which actress, who was married to Lee Majors at the time, made four guest appearances on the show?",
+      "a": [
+        "Farrah Fawcett",
+        "Kate Jackson",
+        "Cheryl Ladd",
+        "Heather Locklear"
+      ],
+      "correct": 0,
+      "fact": "Farrah Fawcett (credited as Farrah Fawcett-Majors) appeared in four episodes between 1974 and 1976 before starring on 'Charlie's Angels'."
+    },
+    {
+      "q": "What was the name of the Seven Million Dollar Man, Steve Austin's bionic rival?",
+      "a": [
+        "Barney Hiller",
+        "John Perry",
+        "Julian Peck",
+        "Lyle Cannon"
+      ],
+      "correct": 0,
+      "fact": "Monte Markham played Barney Hiller, a race-car driver given bionic limbs costing seven million dollars who struggled psychologically with his powers."
+    },
+    {
+      "q": "Who composed the iconic theme music for 'The Six Million Dollar Man'?",
+      "a": [
+        "Oliver Nelson",
+        "Lalo Schifrin",
+        "Mike Post",
+        "Quincy Jones"
+      ],
+      "correct": 0,
+      "fact": "Jazz saxophonist and arranger Oliver Nelson composed the main theme and score for the series."
+    },
+    {
+      "q": "What sound effect played whenever Steve Austin used his bionic strength, speed, or eye?",
+      "a": [
+        "A metallic electronic warble",
+        "A laser zap",
+        "A sonar ping",
+        "A thunderclap"
+      ],
+      "correct": 0,
+      "fact": "The signature 'bionic sound effect' was created using an electronic echoplex audio delay unit."
+    },
+    {
+      "q": "What was Steve Austin's hometown, which he occasionally visited on the series?",
+      "a": [
+        "Ojai, California",
+        "Smallville, Kansas",
+        "Mayberry, North Carolina",
+        "Burbank, California"
+      ],
+      "correct": 0,
+      "fact": "Both Steve Austin and Jaime Sommers hailed from Ojai, California."
+    },
+    {
+      "q": "What were the humanoid android villains that Steve Austin frequently battled called?",
+      "a": [
+        "Fembots",
+        "Cylons",
+        "Cybermen",
+        "Replicants"
+      ],
+      "correct": 0,
+      "fact": "Created by Dr. Franklin, the Fembots were lifelike female androids with removable faceplates that appeared across both bionic series."
+    },
+    {
+      "q": "Which Apollo moon mission did Steve Austin famously walk on in his fictional backstory?",
+      "a": [
+        "Apollo 17",
+        "Apollo 11",
+        "Apollo 13",
+        "Apollo 8"
+      ],
+      "correct": 0,
+      "fact": "In the show's lore, Colonel Steve Austin was one of the twelve astronauts to walk on the moon as part of Apollo 17."
+    },
+    {
+      "q": "What was the title of the first 1987 reunion TV movie featuring both Lee Majors and Lindsay Wagner?",
+      "a": [
+        "The Return of the Six Million Dollar Man and the Bionic Woman",
+        "Bionic Showdown",
+        "Bionic Ever After?",
+        "The Bionic Reunion"
+      ],
+      "correct": 0,
+      "fact": "NBC aired three reunion TV movies between 1987 and 1994, culminating in Steve and Jaime finally getting married in 'Bionic Ever After?'."
+    },
+    {
+      "q": "Why did the producers show Steve Austin running in slow motion rather than fast motion?",
+      "a": [
+        "Fast motion looked comical on camera",
+        "The camera film couldn't run faster",
+        "Lee Majors had a knee injury",
+        "Slow motion saved money on sets"
+      ],
+      "correct": 0,
+      "fact": "Speeding up the film made Lee Majors look like a silent-comedy character, so director Richard Irving used slow motion to convey superhuman power."
+    },
+    {
+      "q": "What was the title of the 1973 pilot TV movie that introduced 'The Six Million Dollar Man'?",
+      "a": [
+        "The Moon and the Desert",
+        "Wine, Women and War",
+        "The Solid Gold Kidnapping",
+        "Day of the Robot"
+      ],
+      "correct": 0,
+      "fact": "The original March 1973 pilot movie was titled 'The Moon and the Desert' (later syndicated under the series title)."
+    }
+  ]
+}

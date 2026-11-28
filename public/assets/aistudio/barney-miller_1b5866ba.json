@@ -1,0 +1,282 @@
+{
+  "id": "barney-miller",
+  "title": "Barney Miller",
+  "amazonQuery": "Barney Miller Complete Series DVD",
+  "questions": [
+    {
+      "question": "Which New York City police precinct was the setting for 'Barney Miller'?",
+      "options": [
+        "12th Precinct",
+        "15th Precinct",
+        "87th Precinct",
+        "21st Precinct"
+      ],
+      "correctIndex": 0,
+      "fact": "The series took place almost entirely inside the squad room of Manhattan's 12th Precinct in Greenwich Village."
+    },
+    {
+      "question": "Who starred as Captain Barney Miller?",
+      "options": [
+        "Hal Linden",
+        "Abe Vigoda",
+        "Max Gail",
+        "Ron Glass"
+      ],
+      "correctIndex": 0,
+      "fact": "Hal Linden earned seven consecutive Emmy nominations for his portrayal of the calm, philosophical Captain Barney Miller."
+    },
+    {
+      "question": "Which 'Barney Miller' detective received his own spinoff series in 1977?",
+      "options": [
+        "Phil Fish",
+        "Stan Wojciehowicz",
+        "Ron Harris",
+        "Nick Yemana"
+      ],
+      "correctIndex": 0,
+      "fact": "Abe Vigoda's deadpan Detective Phil Fish starred in the spinoff 'Fish', which ran for two seasons on ABC."
+    },
+    {
+      "question": "What was Detective Nick Yemana's notorious habit in the squad room?",
+      "options": [
+        "Making terrible coffee",
+        "Doing magic tricks",
+        "Practicing karate",
+        "Eating sardines"
+      ],
+      "correctIndex": 0,
+      "fact": "Jack Soo played Detective Nick Yemana, whose coffee was universally feared by everyone in the 12th Precinct."
+    },
+    {
+      "question": "Which detective on 'Barney Miller' was also a published author who wrote 'Blood on the Badge'?",
+      "options": [
+        "Ron Harris",
+        "Arthur Dietrich",
+        "Stan Wojciehowicz",
+        "Chano Amenguale"
+      ],
+      "correctIndex": 0,
+      "fact": "Ron Glass played fashion-conscious Detective Ron Harris, whose novel 'Blood on the Badge' caused ongoing headaches at the precinct."
+    },
+    {
+      "question": "Which detective was known for his encyclopedic knowledge and dry, deadpan intellectualism?",
+      "options": [
+        "Arthur Dietrich",
+        "Phil Fish",
+        "Carl Levitt",
+        "Chano Amenguale"
+      ],
+      "correctIndex": 0,
+      "fact": "Steve Landesberg joined in Season 3 as Detective Arthur Dietrich, famous for knowing obscure facts on virtually every subject."
+    },
+    {
+      "question": "What was Detective Stan Wojciehowicz's common nickname in the squad room?",
+      "options": [
+        "Wojo",
+        "Ski",
+        "Stan the Man",
+        "Wally"
+      ],
+      "correctIndex": 0,
+      "fact": "Max Gail played the warm-hearted, earnest Detective Stanley 'Wojo' Wojciehowicz."
+    },
+    {
+      "question": "Who played the diminutive uniformed officer Carl Levitt, who desperately wanted to become a detective?",
+      "options": [
+        "Ron Carey",
+        "Gregory Sierra",
+        "George Murdock",
+        "James Gregory"
+      ],
+      "correctIndex": 0,
+      "fact": "Ron Carey played Officer Carl Levitt, who finally earned his gold detective shield in the final season."
+    },
+    {
+      "question": "Who played Barney Miller's gruff superior, Inspector Frank Luger?",
+      "options": [
+        "James Gregory",
+        "George Murdock",
+        "Jack Soo",
+        "Abe Vigoda"
+      ],
+      "correctIndex": 0,
+      "fact": "Veteran character actor James Gregory played Inspector Frank Luger, who constantly reminisced about his old partner Kleiner."
+    },
+    {
+      "question": "What was the name of Barney Miller's wife in the earlier seasons?",
+      "options": [
+        "Elizabeth",
+        "Bernice",
+        "Helen",
+        "Dorothy"
+      ],
+      "correctIndex": 0,
+      "fact": "Barbara Barrie played Barney's wife Elizabeth Miller, earning an Emmy nomination for the role."
+    },
+    {
+      "question": "What was the name of Detective Phil Fish's wife?",
+      "options": [
+        "Bernice",
+        "Ethel",
+        "Sylvia",
+        "Miriam"
+      ],
+      "correctIndex": 0,
+      "fact": "Florence Stanley played Bernice Fish on both 'Barney Miller' and the spinoff 'Fish'."
+    },
+    {
+      "question": "Which Puerto Rican detective appeared in the first two seasons before leaving the show?",
+      "options": [
+        "Chano Amenguale",
+        "Miguel Santana",
+        "Carlos Ramirez",
+        "Rico Morales"
+      ],
+      "correctIndex": 0,
+      "fact": "Gregory Sierra played the passionate Detective Chano Amenguale during Seasons 1 and 2."
+    },
+    {
+      "question": "In the famous Season 3 episode 'Hash', what happens to the squad room?",
+      "options": [
+        "The detectives accidentally eat hashish brownies",
+        "A blizzard traps everyone inside",
+        "The power goes out during a heatwave",
+        "A suspect handcuffs himself to Barney's desk"
+      ],
+      "correctIndex": 0,
+      "fact": "In 'Hash', Wojo brings brownies to work that his girlfriend unknowingly baked with hashish, getting the entire squad high."
+    },
+    {
+      "question": "What instrument is prominently featured in the iconic 'Barney Miller' theme song?",
+      "options": [
+        "Electric bass guitar",
+        "Alto saxophone",
+        "Harmonica",
+        "Trumpet"
+      ],
+      "correctIndex": 0,
+      "fact": "The 'Barney Miller' theme, composed by Jack Elliott and Allyn Ferguson, features one of TV's most famous slap-bass lines."
+    },
+    {
+      "question": "What was the name of the Internal Affairs investigator who frequently clashed with Barney's squad?",
+      "options": [
+        "Lieutenant Ben Scanlon",
+        "Captain Ed Dolan",
+        "Inspector Meyers",
+        "Sergeant Wilson"
+      ],
+      "correctIndex": 0,
+      "fact": "George Murdock played the smug, antagonizing Internal Affairs officer Lieutenant Ben Scanlon."
+    },
+    {
+      "question": "Which 'Barney Miller' actor passed away from cancer in 1979, leading to a touching cast tribute episode?",
+      "options": [
+        "Jack Soo",
+        "Abe Vigoda",
+        "James Gregory",
+        "Ron Carey"
+      ],
+      "correctIndex": 0,
+      "fact": "Following Jack Soo's death in January 1979, the cast aired a special tribute episode where they toasted him with cups of coffee."
+    },
+    {
+      "question": "What was Detective Nick Yemana's favorite pastime between cases?",
+      "options": [
+        "Horse racing and betting",
+        "Crossword puzzles",
+        "Chess",
+        "Sketching suspects"
+      ],
+      "correctIndex": 0,
+      "fact": "Yemana was an avid horse-race bettor who constantly tracked race results from his desk."
+    },
+    {
+      "question": "In what year did 'Barney Miller' win the Primetime Emmy Award for Outstanding Comedy Series?",
+      "options": [
+        "1982",
+        "1975",
+        "1978",
+        "1980"
+      ],
+      "correctIndex": 0,
+      "fact": "'Barney Miller' won Outstanding Comedy Series in 1982 for its eighth and final season."
+    },
+    {
+      "question": "Who co-created 'Barney Miller' with Danny Arnold?",
+      "options": [
+        "Theodore J. Flicker",
+        "Garry Marshall",
+        "Norman Lear",
+        "Larry Gelbart"
+      ],
+      "correctIndex": 0,
+      "fact": "Danny Arnold and Theodore J. Flicker created the series, with Arnold serving as its perfectionist showrunner."
+    },
+    {
+      "question": "What military branch did Detective Stan Wojciehowicz proudly serve in before joining the NYPD?",
+      "options": [
+        "U.S. Marine Corps",
+        "U.S. Navy",
+        "U.S. Army",
+        "U.S. Air Force"
+      ],
+      "correctIndex": 0,
+      "fact": "Wojo was a proud former U.S. Marine."
+    },
+    {
+      "question": "What physical ailment did Detective Phil Fish constantly complain about?",
+      "options": [
+        "Kidney and bladder problems",
+        "Bad knees",
+        "Migraines",
+        "Tennis elbow"
+      ],
+      "correctIndex": 0,
+      "fact": "Phil Fish's frequent trips to the precinct restroom and complaints about his health were a recurring running gag."
+    },
+    {
+      "question": "What network broadcast 'Barney Miller' from 1975 to 1982?",
+      "options": [
+        "ABC",
+        "CBS",
+        "NBC",
+        "FOX"
+      ],
+      "correctIndex": 0,
+      "fact": "'Barney Miller' aired on ABC for eight seasons and 170 episodes."
+    },
+    {
+      "question": "Where were the recurring scenes outside the squad room set?",
+      "options": [
+        "Inside the holding cell",
+        "At a local diner",
+        "In Barney's apartment",
+        "On a patrol boat"
+      ],
+      "correctIndex": 0,
+      "fact": "Nearly every scene took place in either the squad room, Barney's office, or the adjacent holding cell."
+    },
+    {
+      "question": "What career did Barney Miller originally train for before becoming a police officer?",
+      "options": [
+        "Accountant",
+        "High school teacher",
+        "Lawyer",
+        "Pharmacist"
+      ],
+      "correctIndex": 0,
+      "fact": "Barney had an accounting background, which made him uniquely suited to handling the precinct's endless paperwork."
+    },
+    {
+      "question": "What happens to the 12th Precinct in the 1982 series finale?",
+      "options": [
+        "The building is designated a historic landmark and closed",
+        "It burns down in a fire",
+        "It merges with the 1st Precinct",
+        "It is turned into a private detective agency"
+      ],
+      "correctIndex": 0,
+      "fact": "In the finale 'Landmark', the 12th Precinct building is declared a historical landmark, dispersing the detectives to new assignments."
+    }
+  ]
+}

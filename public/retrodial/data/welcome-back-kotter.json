@@ -1,0 +1,157 @@
+{
+  "id": "welcome-back-kotter",
+  "title": "Welcome Back, Kotter",
+  "amazonQuery": "Welcome Back Kotter complete series DVD",
+  "questions": [
+    {
+      "q": "Who starred as high school history teacher Gabe Kotter?",
+      "a": ["Gabe Kaplan", "John Travolta", "Freddie Prinze", "Henry Winkler"],
+      "correct": 0,
+      "fact": "Comedian Gabe Kaplan drew directly on his own Brooklyn high school experiences for the role."
+    },
+    {
+      "q": "What was the nickname of Gabe Kotter's remedial class at James Buchanan High?",
+      "a": ["The Sweathogs", "The Sharks", "The Wildcats", "The Roughnecks"],
+      "correct": 0,
+      "fact": "Gabe Kotter himself had been an original Sweathog ten years earlier at the same school."
+    },
+    {
+      "q": "In which New York City borough was Welcome Back, Kotter set?",
+      "a": ["Brooklyn", "Queens", "The Bronx", "Staten Island"],
+      "correct": 0,
+      "fact": "The show's Bensonhurst, Brooklyn setting gave it authentic New York street flavor and slang."
+    },
+    {
+      "q": "Which future movie superstar played charismatic Sweathog Vinnie Barbarino?",
+      "a": ["John Travolta", "Sylvester Stallone", "Richard Gere", "Al Pacino"],
+      "correct": 0,
+      "fact": "John Travolta's breakout as Vinnie Barbarino launched him to global stardom in Saturday Night Fever and Grease."
+    },
+    {
+      "q": "What was Vinnie Barbarino's famous confused catchphrase?",
+      "a": ["What? Where?", "Hey now!", "No way, Jose!", "Who's there?"],
+      "correct": 0,
+      "fact": "Travolta's bewildered 'What? Where?' paired with 'Up your nose with a rubber hose!' swept schoolyards nationwide."
+    },
+    {
+      "q": "Who played the perpetually excused Sweathog Juan Epstein?",
+      "a": ["Robert Hegyes", "Lawrence Hilton-Jacobs", "Ron Palillo", "Stephen Shortridge"],
+      "correct": 0,
+      "fact": "Juan Epstein regularly handed Kotter outlandish excuse notes signed 'Epstein's Mother.'"
+    },
+    {
+      "q": "Which Sweathog was famous for his high-pitched 'Ooh! Ooh!' while waving his hand to answer?",
+      "a": ["Arnold Horshack", "Freddie Boom Boom Washington", "Vinnie Barbarino", "Beau De Labarre"],
+      "correct": 0,
+      "fact": "Ron Palillo created Arnold Horshack's unforgettable 'Ooh! Ooh!' vocal tic and wide-eyed grin."
+    },
+    {
+      "q": "What was Freddie Washington's cool nickname, played by Lawrence Hilton-Jacobs?",
+      "a": ["Boom Boom", "Flash", "Smooth", "Iceman"],
+      "correct": 0,
+      "fact": "Freddie 'Boom Boom' Washington was the basketball star and smooth-talking anchor of the Sweathogs."
+    },
+    {
+      "q": "What was the name of Gabe Kotter's patient, supportive wife?",
+      "a": ["Julie Kotter", "Gloria Kotter", "Shirley Kotter", "Lorraine Kotter"],
+      "correct": 0,
+      "fact": "Marcia Strassman played Julie Kotter, who lived with Gabe right in the middle of the Brooklyn neighborhood."
+    },
+    {
+      "q": "Who played the stern, perpetually exasperated Vice Principal Michael Woodman?",
+      "a": ["John Sylvester White", "Gale Gordon", "Richard Vernon", "Norman Fell"],
+      "correct": 0,
+      "fact": "John Sylvester White's Mr. Woodman constantly clashed with Kotter while secretly caring about the students."
+    },
+    {
+      "q": "Who sang the chart-topping theme song 'Welcome Back'?",
+      "a": ["John Sebastian", "Jim Croce", "Harry Chapin", "Billy Joel"],
+      "correct": 0,
+      "fact": "Former Lovin' Spoonful frontman John Sebastian took 'Welcome Back' all the way to #1 on the Billboard Hot 100 in 1976."
+    },
+    {
+      "q": "What did Gabe Kotter tell his class at the end of nearly every episode while sitting at his desk with Julie?",
+      "a": ["An absurd joke about his Uncle", "A historical trivia riddle", "A poem from his old yearbook", "A basketball play"],
+      "correct": 0,
+      "fact": "Gabe's shaggy-dog jokes about his eccentric relatives—like Uncle Mort or Uncle Louie—always ended with Julie groaning."
+    },
+    {
+      "q": "What room number was the Sweathogs' classroom?",
+      "a": ["Room 211", "Room 104", "Room 308", "Room 404"],
+      "correct": 0,
+      "fact": "Most of the series' comedy unfolded inside Room 211 at James Buchanan High School."
+    },
+    {
+      "q": "Which Sweathog proudly boasted about his 'Puerto Rican Jew' heritage?",
+      "a": ["Juan Epstein", "Vinnie Barbarino", "Arnold Horshack", "Freddie Washington"],
+      "correct": 0,
+      "fact": "Juan Luis Pedro Phillipo de Huevos Epstein often cited both parts of his mixed heritage."
+    },
+    {
+      "q": "What was Arnold Horshack's signature greeting when someone asked how he was doing?",
+      "a": ["Hello, how are ya!", "Up your nose!", "Hi there, Mr. Kot-tare!", "Right on!"],
+      "correct": 0,
+      "fact": "Horshack's nasal 'Hi there, Mr. Kot-tare!' and 'Hello, how are ya!' became iconic impressions."
+    },
+    {
+      "q": "What year did Welcome Back, Kotter debut on ABC?",
+      "a": ["1975", "1973", "1977", "1978"],
+      "correct": 0,
+      "fact": "Welcome Back, Kotter premiered in September 1975 and was an immediate top-20 hit."
+    },
+    {
+      "q": "What popular Sweathog insult ended with '...with a rubber hose!'?",
+      "a": ["Up your nose", "In your ear", "Off your chair", "Out the door"],
+      "correct": 0,
+      "fact": "'Up your nose with a rubber hose!' became one of the most repeated catchphrases of the mid-1970s."
+    },
+    {
+      "q": "Who played southern transfer student Beau De Labarre in the fourth season?",
+      "a": ["Stephen Shortridge", "Ted McGinley", "Scott Baio", "Robbie Rist"],
+      "correct": 0,
+      "fact": "Stephen Shortridge joined as Beau De Labarre when John Travolta's film schedule reduced Vinnie's appearances."
+    },
+    {
+      "q": "How did Gabe and Julie Kotter expand their family in a later season?",
+      "a": ["They had twin girls", "They adopted Arnold", "They moved to Manhattan", "They bought a diner"],
+      "correct": 0,
+      "fact": "Julie gave birth to twin daughters, Robin and Rachel, during the show's run."
+    },
+    {
+      "q": "What real-life Brooklyn high school inspired Gabe Kaplan's fictional James Buchanan High?",
+      "a": ["New Utrecht High School", "Erasmus Hall", "Brooklyn Tech", "Midwood High"],
+      "correct": 0,
+      "fact": "Gabe Kaplan attended New Utrecht High School in Bensonhurst, Brooklyn, where he was in a remedial track."
+    },
+    {
+      "q": "Which young actress played recurring female Sweathog Rosalie 'Hotsy' Totsy?",
+      "a": ["Debralee Scott", "Mackenzie Phillips", "Kristy McNichol", "Valerie Bertinelli"],
+      "correct": 0,
+      "fact": "Debralee Scott also starred in Mary Hartman, Mary Hartman and Angie."
+    },
+    {
+      "q": "Who co-created Welcome Back, Kotter with Gabe Kaplan and Alan Sacks?",
+      "a": ["Peter Meyerson", "Garry Marshall", "James Komack", "Danny Arnold"],
+      "correct": 0,
+      "fact": "Executive producer James Komack also oversaw hits like Chico and the Man and The Courtship of Eddie's Father."
+    },
+    {
+      "q": "What nickname did Vinnie Barbarino's female fans call his hair and style?",
+      "a": ["The Barbarino look", "The Fonz flip", "The Disco wave", "The Kotter curl"],
+      "correct": 0,
+      "fact": "Travolta's feathered dark hair and leather jacket look made Vinnie a teen magazine pin-up."
+    },
+    {
+      "q": "What subject did Gabe Kotter officially teach at James Buchanan High?",
+      "a": ["Social studies / History", "Shop class", "Algebra", "Biology"],
+      "correct": 0,
+      "fact": "Kotter taught remedial social studies and history using unconventional humor to keep the Sweathogs engaged."
+    },
+    {
+      "q": "What subway sign is visible in the opening montage of Welcome Back, Kotter?",
+      "a": ["Brooklyn / New Utrecht Ave", "Times Square", "Coney Island", "Grand Central"],
+      "correct": 0,
+      "fact": "The opening credits were filmed on location in Brooklyn, including the elevated D-train subway station."
+    }
+  ]
+}

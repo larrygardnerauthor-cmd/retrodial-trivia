@@ -1,0 +1,157 @@
+{
+  "id": "starsky-and-hutch",
+  "title": "Starsky & Hutch",
+  "amazonQuery": "Starsky and Hutch complete series DVD",
+  "questions": [
+    {
+      "q": "Who played the streetwise, curly-haired detective David Starsky?",
+      "a": ["Paul Michael Glaser", "David Soul", "Antonio Fargas", "Bernie Hamilton"],
+      "correct": 0,
+      "fact": "Paul Michael Glaser played Starsky, famous for his chunky knit cardigan sweaters and Adidas sneakers."
+    },
+    {
+      "q": "Who played Starsky's calmer, blonde partner Kenneth 'Hutch' Hutchinson?",
+      "a": ["David Soul", "Paul Michael Glaser", "Lee Majors", "James Brolin"],
+      "correct": 0,
+      "fact": "David Soul also launched a chart-topping singing career while starring on the series, hitting #1 with 'Don't Give Up on Us.'"
+    },
+    {
+      "q": "What iconic red-and-white muscle car did Starsky famously drive?",
+      "a": ["1975–76 Ford Gran Torino", "1977 Pontiac Firebird", "1969 Dodge Charger", "1974 Chevrolet Camaro"],
+      "correct": 0,
+      "fact": "Starsky's bright red Ford Gran Torino with a bold white vector stripe became one of TV's most recognizable cars."
+    },
+    {
+      "q": "What was the nickname of their flamboyant street informant played by Antonio Fargas?",
+      "a": ["Huggy Bear", "Rooster", "Slick", "Toby"],
+      "correct": 0,
+      "fact": "Huggy Bear Brown ran a neighborhood bar called The Pits and always had the latest street intel."
+    },
+    {
+      "q": "Who played their tough but loyal police superior, Captain Harold Dobey?",
+      "a": ["Bernie Hamilton", "Jack Soo", "Hal Linden", "Robert Conrad"],
+      "correct": 0,
+      "fact": "Bernie Hamilton brought gravitas and booming humor to Captain Dobey across all four seasons."
+    },
+    {
+      "q": "In what fictional California city did Starsky & Hutch work?",
+      "a": ["Bay City", "San Francisco", "Palm Springs", "Santa Barbara"],
+      "correct": 0,
+      "fact": "Although filmed around Los Angeles and San Pedro, the detectives patrolled the fictional 'Bay City.'"
+    },
+    {
+      "q": "What was Hutch's beat-up, often-mocked personal car?",
+      "a": ["1973 Ford Galaxie 500", "1965 VW Beetle", "1971 AMC Gremlin", "1968 Ford Mustang"],
+      "correct": 0,
+      "fact": "Hutch's battered beige Ford Galaxie 500 frequently broke down or needed a push from Starsky's Torino."
+    },
+    {
+      "q": "What was Starsky's affectionate nickname for his Gran Torino?",
+      "a": ["The Striped Tomato", "Red Lightning", "The Red Rocket", "Big Red"],
+      "correct": 0,
+      "fact": "Starsky playfully called his prized Gran Torino 'The Striped Tomato'—even though he hated anyone scratching it."
+    },
+    {
+      "q": "What was Starsky's signature casual sweater style that sparked a 1970s fashion craze?",
+      "a": ["A chunky shawl-collar cardigan", "A black turtleneck", "A suede fringe vest", "A letterman jacket"],
+      "correct": 0,
+      "fact": "Paul Michael Glaser's thick patterned cardigan sweaters became a trademark of Starsky's wardrobe."
+    },
+    {
+      "q": "What radio call sign did Starsky and Hutch use in their police car?",
+      "a": ["Zebra 3", "Adam-12", "One-Adam-Four", "Sierra 7"],
+      "correct": 0,
+      "fact": "'Zebra 3' was Starsky and Hutch's signature police radio call sign."
+    },
+    {
+      "q": "What year did Starsky & Hutch premiere on ABC?",
+      "a": ["1975", "1973", "1977", "1979"],
+      "correct": 0,
+      "fact": "Following its April 1975 pilot movie, Starsky & Hutch began weekly broadcasts in September 1975."
+    },
+    {
+      "q": "Who produced Starsky & Hutch alongside Leonard Goldberg?",
+      "a": ["Aaron Spelling", "Quinn Martin", "Stephen J. Cannell", "Glen A. Larson"],
+      "correct": 0,
+      "fact": "Aaron Spelling and Leonard Goldberg turned Starsky & Hutch into a cornerstone of 1970s ABC action TV."
+    },
+    {
+      "q": "What brand of blue suede athletic shoes did Starsky regularly wear on duty?",
+      "a": ["Adidas", "Converse", "Keds", "Puma"],
+      "correct": 0,
+      "fact": "Starsky's blue Adidas SL-72 sneakers with white stripes added to his laid-back street look."
+    },
+    {
+      "q": "Which funk-jazz composer wrote the iconic season-two-through-four theme 'Gotcha'?",
+      "a": ["Tom Scott", "Lalo Schifrin", "Mike Post", "Quincy Jones"],
+      "correct": 0,
+      "fact": "Saxophonist Tom Scott's brassy 'Gotcha' theme replaced Lalo Schifrin's original season-one score."
+    },
+    {
+      "q": "What kind of food was David Starsky famously obsessed with eating on stakeouts?",
+      "a": ["Junk food and hamburgers", "Health-food sprouts", "Sushi", "French pastries"],
+      "correct": 0,
+      "fact": "While Hutch preferred health food and vitamins, Starsky loved greasy burgers, fries, and sugary snacks."
+    },
+    {
+      "q": "What did Hutch play on screen in several episodes, reflecting actor David Soul's real talent?",
+      "a": ["Acoustic guitar", "Trumpet", "Harmonica", "Drums"],
+      "correct": 0,
+      "fact": "David Soul sang and played guitar in episodes like 'Death in a Different Place' and 'The Vampire.'"
+    },
+    {
+      "q": "What was the name of Huggy Bear's neighborhood hangout bar?",
+      "a": ["The Pits", "The Blue Note", "Al's Place", "Huggy's Lounge"],
+      "correct": 0,
+      "fact": "Huggy Bear operated 'The Pits,' where he traded jokes and tips with Starsky and Hutch."
+    },
+    {
+      "q": "What kind of dog did Hutch adopt in a memorable episode?",
+      "a": ["A stray mutt named Zack", "A Doberman named Fang", "A Basset Hound", "A German Shepherd"],
+      "correct": 0,
+      "fact": "Hutch's gentle nature shone through in episodes featuring animals and neighborhood kids."
+    },
+    {
+      "q": "How did Paul Michael Glaser and David Soul perform many of their car chases and jumps?",
+      "a": ["They did many of their own stunts and slides", "Only green screens were used", "Remote-controlled miniatures", "Cartoon overlays"],
+      "correct": 0,
+      "fact": "Both leads learned precision stunt driving and frequently slid across the Gran Torino's hood themselves."
+    },
+    {
+      "q": "In the 2004 feature film adaptation of Starsky & Hutch, who played Starsky?",
+      "a": ["Ben Stiller", "Owen Wilson", "Vince Vaughn", "Will Ferrell"],
+      "correct": 0,
+      "fact": "Ben Stiller played Starsky opposite Owen Wilson as Hutch, with cameo appearances by Glaser and Soul."
+    },
+    {
+      "q": "How many Ford Gran Torinos did Ford Motor Company produce in 1976 as special 'Starsky & Hutch' limited editions?",
+      "a": ["1,000", "50", "5,000", "250"],
+      "correct": 0,
+      "fact": "Due to fan demand, Ford released 1,000 factory-painted red-and-white Gran Torino replicas in 1976."
+    },
+    {
+      "q": "Which creator conceived the original buddy-cop premise of Starsky & Hutch?",
+      "a": ["William Blinn", "Gene Roddenberry", "Roy Huggins", "Norman Lear"],
+      "correct": 0,
+      "fact": "Emmy-winning writer William Blinn created the series to spotlight authentic friendship between two opposite cops."
+    },
+    {
+      "q": "Which classic Hollywood detective icon was NOT a villain or guest star on Starsky & Hutch, whereas Danny DeVito's future co-star Joan Collins did guest?",
+      "a": ["Joan Collins appeared as a villainess", "John Wayne starred as Dobey", "Clint Eastwood directed the finale", "Humphrey Bogart narrated"],
+      "correct": 0,
+      "fact": "Joan Collins, Jeff Goldblum, Suzanne Somers, and Danny Glover all made notable 1970s guest appearances on the show."
+    },
+    {
+      "q": "What trademark action did Starsky and Hutch often perform before entering a suspect's building?",
+      "a": ["Sliding across the hood of the car", "Tossing a silver coin", "Whistling a signal", "Adjusting their sunglasses"],
+      "correct": 0,
+      "fact": "The dramatic hood slide over the Gran Torino became an enduring action-TV cliché."
+    },
+    {
+      "q": "How many seasons did Starsky & Hutch air on ABC?",
+      "a": ["Four seasons (1975–1979)", "Two seasons", "Six seasons", "Eight seasons"],
+      "correct": 0,
+      "fact": "Starsky & Hutch ran for 92 episodes across four seasons from 1975 to 1979."
+    }
+  ]
+}

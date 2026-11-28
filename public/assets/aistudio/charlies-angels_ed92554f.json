@@ -1,0 +1,282 @@
+{
+  "id": "charlies-angels",
+  "title": "Charlie's Angels",
+  "amazonQuery": "Charlies Angels complete series DVD",
+  "questions": [
+    {
+      "q": "Who provided the iconic voice of the unseen boss Charlie Townsend?",
+      "options": [
+        "John Forsythe",
+        "David Doyle",
+        "Aaron Spelling",
+        "Ricardo Montalban"
+      ],
+      "correct": 0,
+      "fact": "John Forsythe voiced Charlie Townsend throughout all five seasons without ever showing his face on camera."
+    },
+    {
+      "q": "What was the name of Charlie's loyal on-site liaison who worked directly with the Angels?",
+      "options": [
+        "John Bosley",
+        "Charlie Townsend",
+        "Scott Woodville",
+        "Oscar Goldman"
+      ],
+      "correct": 0,
+      "fact": "David Doyle played John Bosley in every single episode of the series."
+    },
+    {
+      "q": "Which three actresses played the original trio of Angels in Season 1?",
+      "options": [
+        "Kate Jackson, Farrah Fawcett, and Jaclyn Smith",
+        "Cheryl Ladd, Shelley Hack, and Tanya Roberts",
+        "Kate Jackson, Cheryl Ladd, and Jaclyn Smith",
+        "Farrah Fawcett, Tanya Roberts, and Jaclyn Smith"
+      ],
+      "correct": 0,
+      "fact": "Kate Jackson (Sabrina Duncan), Farrah Fawcett (Jill Munroe), and Jaclyn Smith (Kelly Garrett) debuted in 1976."
+    },
+    {
+      "q": "Which Angel was the only one to appear in all five seasons of the original series?",
+      "options": [
+        "Jaclyn Smith (Kelly Garrett)",
+        "Kate Jackson (Sabrina Duncan)",
+        "Farrah Fawcett (Jill Munroe)",
+        "Cheryl Ladd (Kris Munroe)"
+      ],
+      "correct": 0,
+      "fact": "Jaclyn Smith played Kelly Garrett from the 1976 pilot through the 1981 series finale."
+    },
+    {
+      "q": "Who joined the cast in Season 2 to replace Farrah Fawcett's character Jill Munroe?",
+      "options": [
+        "Cheryl Ladd as Kris Munroe",
+        "Shelley Hack as Tiffany Welles",
+        "Tanya Roberts as Julie Rogers",
+        "Heather Locklear as Stacy Sheridan"
+      ],
+      "correct": 0,
+      "fact": "Cheryl Ladd joined as Kris Munroe, the younger sister of Farrah Fawcett's character Jill."
+    },
+    {
+      "q": "What law enforcement job did the Angels hold before Charlie recruited them?",
+      "options": [
+        "Police officers",
+        "FBI agents",
+        "Secret Service agents",
+        "Private investigators"
+      ],
+      "correct": 0,
+      "fact": "As the opening narration stated, they were 'assigned to very hazardous duties' at the police academy before Charlie took them away from all that."
+    },
+    {
+      "q": "How did Charlie communicate with the Angels and Bosley at the agency office?",
+      "options": [
+        "Through a speakerphone",
+        "Via closed-circuit TV",
+        "By telegram",
+        "Through a two-way mirror"
+      ],
+      "correct": 0,
+      "fact": "The Angels and Bosley always gathered around a Western Electric speakerphone box on Charlie's desk."
+    },
+    {
+      "q": "What was the name of Charlie's detective agency?",
+      "options": [
+        "Charles Townsend Investigations",
+        "Townsend & Bosley Detective Agency",
+        "Angels Private Eye",
+        "Sunset Investigations"
+      ],
+      "correct": 0,
+      "fact": "The agency was formally named Charles Townsend Investigations, located in Los Angeles."
+    },
+    {
+      "q": "Which actress replaced Kate Jackson in Season 4 as Tiffany Welles?",
+      "options": [
+        "Shelley Hack",
+        "Tanya Roberts",
+        "Cheryl Ladd",
+        "Lynda Carter"
+      ],
+      "correct": 0,
+      "fact": "Model and actress Shelley Hack played Boston police graduate Tiffany Welles during Season 4."
+    },
+    {
+      "q": "Which actress joined the cast in Season 5 as Julie Rogers?",
+      "options": [
+        "Tanya Roberts",
+        "Shelley Hack",
+        "Farrah Fawcett",
+        "Donna Mills"
+      ],
+      "correct": 0,
+      "fact": "Tanya Roberts played former model and streetwise investigator Julie Rogers in the fifth and final season."
+    },
+    {
+      "q": "Who was the famous television producer behind 'Charlie's Angels'?",
+      "options": [
+        "Aaron Spelling",
+        "Norman Lear",
+        "Garry Marshall",
+        "Quinn Martin"
+      ],
+      "correct": 0,
+      "fact": "Aaron Spelling and Leonard Goldberg produced the hit ABC series."
+    },
+    {
+      "q": "What white sports car did Jill Munroe (and later Kris) famously drive in the series?",
+      "options": [
+        "Ford Mustang II Cobra II",
+        "Chevrolet Corvette",
+        "Pontiac Firebird Trans Am",
+        "Dodge Charger"
+      ],
+      "correct": 0,
+      "fact": "Ford supplied vehicles for the show, including Jill's white and blue Mustang II Cobra II."
+    },
+    {
+      "q": "What was Kate Jackson's character's name?",
+      "options": [
+        "Sabrina Duncan",
+        "Kelly Garrett",
+        "Jill Munroe",
+        "Kris Munroe"
+      ],
+      "correct": 0,
+      "fact": "Kate Jackson played Sabrina Duncan, often considered the analytical leader of the original trio."
+    },
+    {
+      "q": "What sport did Farrah Fawcett's character Jill Munroe leave the agency to pursue professionally?",
+      "options": [
+        "Auto racing",
+        "Professional tennis",
+        "Golf",
+        "Skiing"
+      ],
+      "correct": 0,
+      "fact": "In the storyline, Jill left the agency to race cars in Europe, though Farrah Fawcett returned for six guest appearances."
+    },
+    {
+      "q": "In which city was Charles Townsend Investigations headquartered?",
+      "options": [
+        "Los Angeles",
+        "San Francisco",
+        "New York City",
+        "Miami"
+      ],
+      "correct": 0,
+      "fact": "The agency was based in Los Angeles, California."
+    },
+    {
+      "q": "How does the famous opening narration begin?",
+      "options": [
+        "Once upon a time, there were three little girls who went to the police academy...",
+        "Three women, one mission...",
+        "In the heart of Los Angeles...",
+        "Charlie had a vision..."
+      ],
+      "correct": 0,
+      "fact": "John Forsythe delivered the opening monologue over animated silhouettes of the Angels."
+    },
+    {
+      "q": "Which Angel was raised in a Texas orphanage in her character's backstory?",
+      "options": [
+        "Kelly Garrett",
+        "Sabrina Duncan",
+        "Jill Munroe",
+        "Tiffany Welles"
+      ],
+      "correct": 0,
+      "fact": "Jaclyn Smith's character Kelly Garrett grew up in an orphanage in Texas."
+    },
+    {
+      "q": "What was the title of the show's upbeat instrumental theme song?",
+      "options": [
+        "Charlie's Angels Theme",
+        "Angel's Flight",
+        "Townsend's Trio",
+        "Sunset Chase"
+      ],
+      "correct": 0,
+      "fact": "The funk-influenced instrumental theme was composed by Jack Elliott and Allyn Ferguson."
+    },
+    {
+      "q": "How many seasons did the original 'Charlie's Angels' air on ABC?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "correct": 0,
+      "fact": "The series ran for 5 seasons and 115 episodes from September 1976 to June 1981."
+    },
+    {
+      "q": "What was the working title of 'Charlie's Angels' before Kate Jackson suggested changing it?",
+      "options": [
+        "The Alley Cats",
+        "Harry's Angels",
+        "The Detective Girls",
+        "Sunset Trio"
+      ],
+      "correct": 0,
+      "fact": "Originally titled 'The Alley Cats,' the show was renamed after Kate Jackson noticed a picture of three angels in Aaron Spelling's office."
+    },
+    {
+      "q": "Which popular 1970s poster featuring Farrah Fawcett became the best-selling poster in history?",
+      "options": [
+        "Her red swimsuit poster",
+        "Her Mustang poster",
+        "Her tennis court poster",
+        "Her evening gown poster"
+      ],
+      "correct": 0,
+      "fact": "Farrah Fawcett's 1976 red one-piece swimsuit poster sold over 12 million copies."
+    },
+    {
+      "q": "Where did Tiffany Welles attend the police academy before joining Charlie's agency?",
+      "options": [
+        "Boston",
+        "Chicago",
+        "New York",
+        "Seattle"
+      ],
+      "correct": 0,
+      "fact": "Tiffany Welles was a graduate of the Boston Police Academy whose father was an old friend of Charlie."
+    },
+    {
+      "q": "Which famous actor guest-starred as a detective in the Season 1 episode 'Target: Angels'?",
+      "options": [
+        "Tom Selleck",
+        "Burt Reynolds",
+        "Harrison Ford",
+        "Bruce Willis"
+      ],
+      "correct": 0,
+      "fact": "Before Magnum, P.I., Tom Selleck guest-starred as Dr. Alan Samuelson in Season 1."
+    },
+    {
+      "q": "What disguise did Sabrina Duncan famously wear in the episode 'Angels in Chains'?",
+      "options": [
+        "A prison inmate",
+        "A nun",
+        "A roller derby skater",
+        "A flight attendant"
+      ],
+      "correct": 0,
+      "fact": "All three Angels went undercover as inmates in a corrupt women's prison in 'Angels in Chains.'"
+    },
+    {
+      "q": "In the series finale 'Let Our Angel Live,' where is Kelly Garrett shot?",
+      "options": [
+        "In the head (grazed, landing her in the hospital)",
+        "In the shoulder",
+        "In the leg",
+        "In the arm"
+      ],
+      "correct": 0,
+      "fact": "In the June 1981 finale, Kelly is wounded and hospitalized while Charlie nearly visits her in person."
+    }
+  ]
+}

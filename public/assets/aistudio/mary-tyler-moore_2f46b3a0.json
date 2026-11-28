@@ -1,0 +1,282 @@
+{
+  "id": "mary-tyler-moore",
+  "title": "The Mary Tyler Moore Show",
+  "amazonQuery": "The Mary Tyler Moore Show complete series DVD",
+  "questions": [
+    {
+      "q": "What TV station did Mary Richards work at in Minneapolis?",
+      "a": [
+        "WJM-TV",
+        "WKRP",
+        "WGN-TV",
+        "KXLA"
+      ],
+      "correct": 0,
+      "fact": "Mary worked as an associate producer (and later producer) for the Six O'Clock News at the fictional Minneapolis station WJM-TV."
+    },
+    {
+      "q": "Who played Mary's gruff newsroom boss, Lou Grant?",
+      "a": [
+        "Ed Asner",
+        "Ted Knight",
+        "Gavin MacLeod",
+        "John Amos"
+      ],
+      "correct": 0,
+      "fact": "Ed Asner won five Emmy Awards playing Lou Grant on The Mary Tyler Moore Show and two more on the dramatic spin-off Lou Grant."
+    },
+    {
+      "q": "What was the name of WJM-TV's pompous, dim-witted anchorman?",
+      "a": [
+        "Ted Baxter",
+        "Murray Slaughter",
+        "Gordy Howard",
+        "Chuckie Lee"
+      ],
+      "correct": 0,
+      "fact": "Ted Knight played Ted Baxter, whose booming voice masked the fact that he rarely understood the news stories he read."
+    },
+    {
+      "q": "Who played Mary's best friend and upstairs neighbor, Rhoda Morgenstern?",
+      "a": [
+        "Valerie Harper",
+        "Cloris Leachman",
+        "Betty White",
+        "Georgia Engel"
+      ],
+      "correct": 0,
+      "fact": "Valerie Harper played Rhoda Morgenstern for four seasons before starring in her own hit spin-off, Rhoda, in 1974."
+    },
+    {
+      "q": "What did Mary Tyler Moore famously toss into the air in the opening credits?",
+      "a": [
+        "Her tam-o'-shanter hat",
+        "A stack of scripts",
+        "A bouquet of roses",
+        "Her briefcase"
+      ],
+      "correct": 0,
+      "fact": "The iconic hat-toss scene was filmed on Nicollet Mall in downtown Minneapolis, where a bronze statue of Mary now stands."
+    },
+    {
+      "q": "Who played the cheerful but man-hungry 'Happy Homemaker' host Sue Ann Nivens?",
+      "a": [
+        "Betty White",
+        "Cloris Leachman",
+        "Georgia Engel",
+        "Nanette Fabray"
+      ],
+      "correct": 0,
+      "fact": "Betty White joined the cast in Season 4 as Sue Ann Nivens, winning two Emmy Awards for the role."
+    },
+    {
+      "q": "What was the name of Mary's self-absorbed landlady played by Cloris Leachman?",
+      "a": [
+        "Phyllis Lindstrom",
+        "Georgette Franklin",
+        "Ida Morgenstern",
+        "Dottie Richards"
+      ],
+      "correct": 0,
+      "fact": "Cloris Leachman played Phyllis Lindstrom, who later received her own spin-off series, Phyllis, in 1975."
+    },
+    {
+      "q": "Who played WJM-TV's head news writer Murray Slaughter?",
+      "a": [
+        "Gavin MacLeod",
+        "Ted Knight",
+        "John Amos",
+        "Richard Schaal"
+      ],
+      "correct": 0,
+      "fact": "Gavin MacLeod played Murray Slaughter for all seven seasons before going on to star as Captain Stubing on The Love Boat."
+    },
+    {
+      "q": "What position did Mary originally apply for at WJM-TV before being hired as associate producer?",
+      "a": [
+        "Secretary",
+        "Weather girl",
+        "Co-anchor",
+        "Camera operator"
+      ],
+      "correct": 0,
+      "fact": "In the pilot episode, the secretarial job had already been filled, so Lou Grant hired Mary as associate producer instead."
+    },
+    {
+      "q": "How many years did Lou Grant famously tell Mary he had been in the news business during her job interview?",
+      "a": [
+        "30 years",
+        "15 years",
+        "20 years",
+        "40 years"
+      ],
+      "correct": 0,
+      "fact": "Lou barked 'You've got spunk... I hate spunk!' during that classic Season 1 interview scene."
+    },
+    {
+      "q": "What was the name of the soft-spoken woman Ted Baxter married on the show?",
+      "a": [
+        "Georgette Franklin",
+        "Phyllis Lindstrom",
+        "Rhoda Morgenstern",
+        "Bess Lindstrom"
+      ],
+      "correct": 0,
+      "fact": "Georgia Engel played Georgette Franklin, who married Ted Baxter in Lou Grant's apartment in Season 6."
+    },
+    {
+      "q": "Who sang the show's theme song, 'Love Is All Around'?",
+      "a": [
+        "Sonny Curtis",
+        "Paul Williams",
+        "John Sebastian",
+        "Art Garfunkel"
+      ],
+      "correct": 0,
+      "fact": "Sonny Curtis, a former member of Buddy Holly's band The Crickets, wrote and sang 'Love Is All Around.'"
+    },
+    {
+      "q": "What changed in the lyrics of 'Love Is All Around' after Season 1?",
+      "a": [
+        "'How will you make it on your own?' became 'You're gonna make it after all'",
+        "'Minneapolis' became 'Minnesota'",
+        "'Smile' became 'Laugh'",
+        "The song became purely instrumental"
+      ],
+      "correct": 0,
+      "fact": "The lyrics were updated in Season 2 to reflect Mary's growing confidence and independence."
+    },
+    {
+      "q": "What was the name of WJM-TV's weatherman played by John Amos?",
+      "a": [
+        "Gordy Howard",
+        "Chuckie Lee",
+        "Walter Coleman",
+        "Lars Lindstrom"
+      ],
+      "correct": 0,
+      "fact": "John Amos appeared in 13 episodes as weatherman Gordy Howard before leaving to star as James Evans on Good Times."
+    },
+    {
+      "q": "Why did Mary Richards move to Minneapolis in the series premiere?",
+      "a": [
+        "She broke off a two-year engagement",
+        "She inherited a house from her aunt",
+        "She graduated from college there",
+        "She followed her sister"
+      ],
+      "correct": 0,
+      "fact": "Mary moved to Minneapolis at age 30 after ending a two-year relationship with a doctor named Bill."
+    },
+    {
+      "q": "What was the name of Phyllis Lindstrom's unseen husband?",
+      "a": [
+        "Lars",
+        "Sven",
+        "Nils",
+        "Carl"
+      ],
+      "correct": 0,
+      "fact": "Lars Lindstrom, a dermatologist, was frequently mentioned by Phyllis throughout the series but never appeared on camera."
+    },
+    {
+      "q": "What happened to the infamous clown Chuckles in the classic Season 6 episode 'Chuckles Bites the Dust'?",
+      "a": [
+        "He was killed by a rogue elephant at a parade",
+        "He choked on a giant peanut",
+        "He fell out of a circus cannon",
+        "He was hit by a pie truck"
+      ],
+      "correct": 0,
+      "fact": "Chuckles was dressed as a giant peanut when a rogue elephant tried to shell him\u2014an episode widely ranked among the greatest in TV history."
+    },
+    {
+      "q": "What happened to nearly the entire WJM-TV news staff in the 1977 series finale?",
+      "a": [
+        "They were all fired except Ted Baxter",
+        "They won a national journalism award",
+        "The station burned down",
+        "They all quit together"
+      ],
+      "correct": 0,
+      "fact": "New station management fired everyone on the news team to boost ratings\u2014keeping only the incompetent Ted Baxter."
+    },
+    {
+      "q": "What was the name of the production company co-founded by Mary Tyler Moore and Grant Tinker that produced the show?",
+      "a": [
+        "MTM Enterprises",
+        "Tandem Productions",
+        "Lorimar Television",
+        "Desilu Productions"
+      ],
+      "correct": 0,
+      "fact": "MTM Enterprises featured Mimsie the cat meowing at the end of every episode in a parody of the MGM lion."
+    },
+    {
+      "q": "How many Primetime Emmy Awards did The Mary Tyler Moore Show win during its seven-season run?",
+      "a": [
+        "29",
+        "14",
+        "21",
+        "35"
+      ],
+      "correct": 0,
+      "fact": "The series won 29 Emmy Awards, including Outstanding Comedy Series three years in a row (1975\u20131977)."
+    },
+    {
+      "q": "What was Rhoda Morgenstern's profession while living in Minneapolis?",
+      "a": [
+        "Window dresser",
+        "Fashion designer",
+        "Florist",
+        "Librarian"
+      ],
+      "correct": 0,
+      "fact": "Rhoda worked as a department store window dresser at Hempel's before moving back to New York City."
+    },
+    {
+      "q": "What was the name of Phyllis and Lars Lindstrom's daughter?",
+      "a": [
+        "Bess",
+        "Jenny",
+        "Lisa",
+        "Amy"
+      ],
+      "correct": 0,
+      "fact": "Lisa Gerritsen played Phyllis's bright and pragmatic daughter, Bess Lindstrom."
+    },
+    {
+      "q": "What kind of pet did Mary keep in her apartment?",
+      "a": [
+        "A goldfish",
+        "A tabby cat",
+        "A poodle",
+        "A parakeet"
+      ],
+      "correct": 0,
+      "fact": "Mary kept a goldfish bowl in her apartment, which played into several comedic moments across the series."
+    },
+    {
+      "q": "What was the name of the restaurant where Lou Grant and the newsroom staff frequently had drinks?",
+      "a": [
+        "The Happy Hour Bar",
+        "Charlie's",
+        "Mel's Diner",
+        "Arnold's"
+      ],
+      "correct": 0,
+      "fact": "The news team regularly gathered at the local lounge after broadcasts to unwind and complain about Ted."
+    },
+    {
+      "q": "How many spin-off television series were created directly from The Mary Tyler Moore Show?",
+      "a": [
+        "Three",
+        "One",
+        "Two",
+        "Four"
+      ],
+      "correct": 0,
+      "fact": "The show spawned three spin-offs: Rhoda (1974), Phyllis (1975), and the hour-long drama Lou Grant (1977)."
+    }
+  ]
+}

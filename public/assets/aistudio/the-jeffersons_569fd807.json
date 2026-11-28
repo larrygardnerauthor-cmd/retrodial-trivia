@@ -1,0 +1,282 @@
+{
+  "id": "the-jeffersons",
+  "title": "The Jeffersons",
+  "amazonQuery": "The Jeffersons complete series DVD",
+  "questions": [
+    {
+      "q": "In which New York City borough did George and Louise Jefferson move into their deluxe apartment?",
+      "options": [
+        "Manhattan",
+        "Queens",
+        "Brooklyn",
+        "The Bronx"
+      ],
+      "correct": 0,
+      "fact": "The Jeffersons moved from Queens (where they lived next door to Archie Bunker) to Manhattan's Upper East Side."
+    },
+    {
+      "q": "What was the name of George Jefferson's chain of dry cleaning stores?",
+      "options": [
+        "Jefferson Cleaners",
+        "Deluxe Dry Cleaning",
+        "George's Garment Care",
+        "Movin' On Up Cleaners"
+      ],
+      "correct": 0,
+      "fact": "George built Jefferson Cleaners from a single shop into a successful seven-store chain."
+    },
+    {
+      "q": "Who sang the iconic theme song 'Movin' On Up'?",
+      "options": [
+        "Ja'Net DuBois",
+        "Isabel Sanford",
+        "Marla Gibbs",
+        "Gladys Knight"
+      ],
+      "correct": 0,
+      "fact": "Ja'Net DuBois—who played Willona Woods on Good Times—co-wrote and sang 'Movin' On Up' with a gospel choir."
+    },
+    {
+      "q": "What was the name of the Jeffersons' sharp-tongued maid?",
+      "options": [
+        "Florence Johnston",
+        "Louise Jefferson",
+        "Helen Willis",
+        "Jenny Willis"
+      ],
+      "correct": 0,
+      "fact": "Marla Gibbs played Florence Johnston and earned five Emmy nominations for the role."
+    },
+    {
+      "q": "What were the names of the Jeffersons' interracial neighbors?",
+      "options": [
+        "Tom and Helen Willis",
+        "Harry and Betty Bentley",
+        "Archie and Edith Bunker",
+        "Ralph and Alice Kramden"
+      ],
+      "correct": 0,
+      "fact": "Tom and Helen Willis, played by Franklin Cover and Roxie Roker, were the first interracial married couple featured regularly on prime-time network TV."
+    },
+    {
+      "q": "What was the name of the Jeffersons' quirky English neighbor who lived down the hall?",
+      "options": [
+        "Harry Bentley",
+        "Mr. Whittendale",
+        "Charlie",
+        "Marcus"
+      ],
+      "correct": 0,
+      "fact": "Paul Benedict played Harry Bentley, who worked as a translator at the United Nations."
+    },
+    {
+      "q": "What was George and Louise Jefferson's son's name?",
+      "options": [
+        "Lionel",
+        "Michael",
+        "Lamont",
+        "J.J."
+      ],
+      "correct": 0,
+      "fact": "Lionel Jefferson was played by Mike Evans in seasons 1 and 6–8, and by Damon Evans in seasons 2–4."
+    },
+    {
+      "q": "Which character did Lionel Jefferson marry?",
+      "options": [
+        "Jenny Willis",
+        "Florence Johnston",
+        "Gloria Stivic",
+        "Thelma Evans"
+      ],
+      "correct": 0,
+      "fact": "Lionel married Tom and Helen Willis's daughter Jenny on December 24, 1976."
+    },
+    {
+      "q": "What was the name of Lionel and Jenny's daughter?",
+      "options": [
+        "Jessica",
+        "Olivia",
+        "Stephanie",
+        "Brenda"
+      ],
+      "correct": 0,
+      "fact": "Their daughter Jessica was born in Season 6."
+    },
+    {
+      "q": "What nickname did George Jefferson affectionately use for Louise?",
+      "options": [
+        "Weezie",
+        "Lou",
+        "Sweet Pea",
+        "Honeybun"
+      ],
+      "correct": 0,
+      "fact": "Isabel Sanford's character Louise was almost always called 'Weezie' by George."
+    },
+    {
+      "q": "Which TV show was 'The Jeffersons' a spin-off of?",
+      "options": [
+        "All in the Family",
+        "Maude",
+        "Good Times",
+        "Sanford and Son"
+      ],
+      "correct": 0,
+      "fact": "The Jeffersons debuted on All in the Family before launching their own series in January 1975."
+    },
+    {
+      "q": "What was the name of George Jefferson's overbearing mother?",
+      "options": [
+        "Olivia Jefferson",
+        "Clara Jefferson",
+        "Ruby Jefferson",
+        "Esther Jefferson"
+      ],
+      "correct": 0,
+      "fact": "Zara Cully played Mother Olivia Jefferson during the show's first four seasons."
+    },
+    {
+      "q": "How many seasons did 'The Jeffersons' air on CBS?",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "12"
+      ],
+      "correct": 0,
+      "fact": "The Jeffersons ran for 11 seasons and 253 episodes from 1975 to 1985."
+    },
+    {
+      "q": "What was the name of the neighborhood bar George frequently visited?",
+      "options": [
+        "Charlie's Bar",
+        "Kelcy's Bar",
+        "The Regal Beagle",
+        "Archie's Place"
+      ],
+      "correct": 0,
+      "fact": "Charlie's Bar, run by bartender Charlie (Danny Wells), was George's favorite local hangout."
+    },
+    {
+      "q": "What insult did George Jefferson frequently use for Tom Willis?",
+      "options": [
+        "Zebra",
+        "Honky",
+        "Meathead",
+        "Dingbat"
+      ],
+      "correct": 0,
+      "fact": "George routinely teased Tom and Helen Willis by calling them 'zebras.'"
+    },
+    {
+      "q": "What physical ailment did Harry Bentley often ask George to help him with?",
+      "options": [
+        "Walking on his back",
+        "Popping his ears",
+        "Stretching his neck",
+        "Massaging his shoulders"
+      ],
+      "correct": 0,
+      "fact": "Bentley frequently lay face-down on the floor so George could walk across his back to relieve his back pain."
+    },
+    {
+      "q": "Which actor played George Jefferson?",
+      "options": [
+        "Sherman Hemsley",
+        "Redd Foxx",
+        "John Amos",
+        "Cleavon Little"
+      ],
+      "correct": 0,
+      "fact": "Norman Lear wrote the role of George Jefferson specifically with Sherman Hemsley in mind."
+    },
+    {
+      "q": "What prestigious award did Isabel Sanford win in 1981 for playing Louise Jefferson?",
+      "options": [
+        "Primetime Emmy Award for Lead Actress in a Comedy",
+        "Golden Globe for Best Drama Actress",
+        "Tony Award",
+        "Grammy Award"
+      ],
+      "correct": 0,
+      "fact": "Isabel Sanford became the first Black woman to win a Primetime Emmy Award for Outstanding Lead Actress in a Comedy Series."
+    },
+    {
+      "q": "What was the name of Tom and Helen Willis's son?",
+      "options": [
+        "Allan",
+        "Marcus",
+        "kevin",
+        "David"
+      ],
+      "correct": 0,
+      "fact": "Tom and Helen's son Allan was played by Andrew Rubin and later Jay Hammer."
+    },
+    {
+      "q": "What street address was the Jeffersons' luxury apartment building located on?",
+      "options": [
+        "185 East 85th Street",
+        "704 Hauser Street",
+        "11630 Chalon Road",
+        "4222 Clinton Way"
+      ],
+      "correct": 0,
+      "fact": "The exterior shots of the Jeffersons' apartment building were filmed at 185 East 85th Street in Manhattan."
+    },
+    {
+      "q": "Which real-life rock star was Roxie Roker (Helen Willis) the mother of?",
+      "options": [
+        "Lenny Kravitz",
+        "Prince",
+        "Slash",
+        "Terence Trent D'Arby"
+      ],
+      "correct": 0,
+      "fact": "Roxie Roker was the mother of Grammy-winning musician Lenny Kravitz."
+    },
+    {
+      "q": "What was the name of the doorman at the Jeffersons' apartment building?",
+      "options": [
+        "Ralph Hart",
+        "Schneider",
+        "Benson",
+        "Mr. Belvedere"
+      ],
+      "correct": 0,
+      "fact": "Ned Wertimer played Ralph Hart, the tip-loving doorman."
+    },
+    {
+      "q": "What branch of the U.S. military did George Jefferson serve in?",
+      "options": [
+        "U.S. Navy",
+        "U.S. Army",
+        "U.S. Air Force",
+        "U.S. Marines"
+      ],
+      "correct": 0,
+      "fact": "George served as a cook in the U.S. Navy during the Korean War."
+    },
+    {
+      "q": "Which short-lived 1981 spin-off starred Marla Gibbs as Florence Johnston working at a hotel?",
+      "options": [
+        "Checking In",
+        "227",
+        "Benson",
+        "Flo"
+      ],
+      "correct": 0,
+      "fact": "Checking In aired for four episodes in 1981 before Florence returned to the Jeffersons' apartment."
+    },
+    {
+      "q": "What item did George Jefferson keep in his bedroom closet to practice his golf swing or relax?",
+      "options": [
+        "A punching bag",
+        "A putting green",
+        "A rowing machine",
+        "A pool table"
+      ],
+      "correct": 0,
+      "fact": "George famously kept a speed punching bag mounted in his closet to blow off steam."
+    }
+  ]
+}

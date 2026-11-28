@@ -1,0 +1,282 @@
+{
+  "id": "bob-newhart-show",
+  "title": "The Bob Newhart Show",
+  "amazonQuery": "The Bob Newhart Show complete series DVD",
+  "questions": [
+    {
+      "q": "What is Dr. Bob Hartley's profession on The Bob Newhart Show?",
+      "a": [
+        "Psychologist",
+        "Dentist",
+        "Pediatrician",
+        "High school principal"
+      ],
+      "correct": 0,
+      "fact": "Bob Hartley ran a private psychology practice in downtown Chicago."
+    },
+    {
+      "q": "Who played Bob Hartley's witty, supportive wife Emily?",
+      "a": [
+        "Suzanne Pleshette",
+        "Mary Tyler Moore",
+        "Valerie Harper",
+        "Cloris Leachman"
+      ],
+      "correct": 0,
+      "fact": "Suzanne Pleshette starred as Emily Hartley throughout all six seasons."
+    },
+    {
+      "q": "What is Emily Hartley's profession on the show?",
+      "a": [
+        "Elementary school teacher",
+        "Newspaper reporter",
+        "Real estate agent",
+        "Librarian"
+      ],
+      "correct": 0,
+      "fact": "Emily taught third grade and later became an assistant principal."
+    },
+    {
+      "q": "In which U.S. city is The Bob Newhart Show set?",
+      "a": [
+        "Chicago",
+        "Minneapolis",
+        "New York City",
+        "Seattle"
+      ],
+      "correct": 0,
+      "fact": "The opening credits show Bob commuting from his Loop office to his high-rise apartment in Chicago."
+    },
+    {
+      "q": "What is the name of the friendly airline navigator who lived next door to Bob and Emily?",
+      "a": [
+        "Howard Borden",
+        "Jerry Robinson",
+        "Elliot Carlin",
+        "Mr. Peterson"
+      ],
+      "correct": 0,
+      "fact": "Bill Daily played Howard Borden, who constantly walked into the Hartleys' apartment unannounced."
+    },
+    {
+      "q": "Who played Jerry Robinson, the orthodontist who shared an office floor with Bob?",
+      "a": [
+        "Peter Bonerz",
+        "Tom Poston",
+        "John Ritter",
+        "Alan Alda"
+      ],
+      "correct": 0,
+      "fact": "Peter Bonerz played Dr. Jerry Robinson and also directed many episodes of the series."
+    },
+    {
+      "q": "What is the name of the receptionist shared by Bob Hartley and Jerry Robinson?",
+      "a": [
+        "Carol Kester",
+        "Georgette Franklin",
+        "Sue Ann Nivens",
+        "Phyllis Lindstrom"
+      ],
+      "correct": 0,
+      "fact": "Marcia Wallace played the sharp-tongued receptionist Carol Kester (later Carol Bondurant)."
+    },
+    {
+      "q": "Who was Bob Hartley's most pessimistic, neurosis-filled group therapy patient?",
+      "a": [
+        "Elliot Carlin",
+        "Mr. Herd",
+        "Michelle Nardo",
+        "Victor Gianelli"
+      ],
+      "correct": 0,
+      "fact": "Jack Riley played Elliot Carlin, who once claimed he was voted 'Least Likely' in high school."
+    },
+    {
+      "q": "Which television production company created The Bob Newhart Show?",
+      "a": [
+        "MTM Enterprises",
+        "Tandem Productions",
+        "Desilu Productions",
+        "Lorimar"
+      ],
+      "correct": 0,
+      "fact": "Mary Tyler Moore's MTM Enterprises produced the series for CBS from 1972 to 1978."
+    },
+    {
+      "q": "What was Bob Newhart's signature comedic device used frequently in phone scenes?",
+      "a": [
+        "One-sided telephone conversations",
+        "Slapstick pratfalls",
+        "Ventriloquism",
+        "Musical parodies"
+      ],
+      "correct": 0,
+      "fact": "Newhart's deadpan reactions while listening to the unheard person on the phone became his trademark."
+    },
+    {
+      "q": "What is the name of Howard Borden's son who occasionally visited Chicago?",
+      "a": [
+        "Howie",
+        "Tommy",
+        "Bobby",
+        "Richie"
+      ],
+      "correct": 0,
+      "fact": "Howard's son Howie was played by Moosie Drier."
+    },
+    {
+      "q": "What was the title of the 1974 Thanksgiving episode where Bob, Jerry, Howard, and Mr. Carlin order Chinese food?",
+      "a": [
+        "Over the River and Through the Woods",
+        "Turkeys Away",
+        "A Hartley Thanksgiving",
+        "The Moo Goo Gai Pan Caper"
+      ],
+      "correct": 0,
+      "fact": "In 'Over the River and Through the Woods,' the guys get tipsy while Emily is away and order Moo Goo Gai Pan."
+    },
+    {
+      "q": "Who did Carol Kester marry in Season 4 of The Bob Newhart Show?",
+      "a": [
+        "Larry Bondurant",
+        "Howard Borden",
+        "Jerry Robinson",
+        "Elliot Carlin"
+      ],
+      "correct": 0,
+      "fact": "Carol married travel agent Larry Bondurant, played by Will Mackenzie."
+    },
+    {
+      "q": "What was Bob Hartley's favorite recurring board game to play with Emily and their friends?",
+      "a": [
+        "Trivia and word games",
+        "Monopoly",
+        "Chess",
+        "Battleship"
+      ],
+      "correct": 0,
+      "fact": "Bob and Emily frequently hosted quiet evenings playing trivia or card games with Jerry and Howard."
+    },
+    {
+      "q": "Who composed the upbeat theme song 'Home to Emily' for The Bob Newhart Show?",
+      "a": [
+        "Lorenzo Music and Henrietta Music",
+        "Quincy Jones",
+        "Earle Hagen",
+        "Sonny Curtis"
+      ],
+      "correct": 0,
+      "fact": "Co-creator Lorenzo Music (also the voice of Carlton the Doorman) co-wrote the theme with his wife Henrietta."
+    },
+    {
+      "q": "Which frequent Bob Newhart collaborator played Bob's old college buddy 'The Peeper' Cliff Murdock?",
+      "a": [
+        "Tom Poston",
+        "Don Rickles",
+        "Harvey Korman",
+        "Tim Conway"
+      ],
+      "correct": 0,
+      "fact": "Tom Poston made several memorable appearances as Bob's quirky college friend Cliff Murdock."
+    },
+    {
+      "q": "What was the name of Bob Hartley's younger sister who briefly dated Howard Borden?",
+      "a": [
+        "Ellen Hartley",
+        "Susan Hartley",
+        "Janet Hartley",
+        "Linda Hartley"
+      ],
+      "correct": 0,
+      "fact": "Pat Finley played Bob's sister Ellen in several episodes."
+    },
+    {
+      "q": "What happened in the 1978 series finale of The Bob Newhart Show?",
+      "a": [
+        "Bob accepted a teaching job in Oregon",
+        "Bob became mayor of Chicago",
+        "Bob and Emily retired to Florida",
+        "Bob opened a bakery"
+      ],
+      "correct": 0,
+      "fact": "In 'Happy Trails to You,' Bob took a psychology professor position at a small college in Oregon."
+    },
+    {
+      "q": "How did Suzanne Pleshette famously reprise her role as Emily Hartley in 1990?",
+      "a": [
+        "In the finale of Newhart, waking up in bed with Bob",
+        "In a Cheers crossover",
+        "In a Seinfeld cameo",
+        "In a Murphy Brown special"
+      ],
+      "correct": 0,
+      "fact": "The 1990 Newhart finale revealed the entire Vermont inn series had been Bob Hartley's dream next to Emily."
+    },
+    {
+      "q": "Which timid, soft-spoken patient in Bob's therapy group wore thick glasses and spoke in a tiny voice?",
+      "a": [
+        "Mr. Herd",
+        "Mr. Carlin",
+        "Mr. Peterson",
+        "Mr. Gianelli"
+      ],
+      "correct": 0,
+      "fact": "Oliver Clark played the perpetually nervous Mr. Herd."
+    },
+    {
+      "q": "What was the street number of Bob and Emily's Chicago apartment building?",
+      "a": [
+        "5220",
+        "1049",
+        "704",
+        "1313"
+      ],
+      "correct": 0,
+      "fact": "The exterior shots used the real apartment building at 5220 North Kenmore Avenue in Chicago."
+    },
+    {
+      "q": "What airline did neighbor Howard Borden work for?",
+      "a": [
+        "Northwestern Airlines",
+        "Pan Am",
+        "TWA",
+        "Oceanic Airlines"
+      ],
+      "correct": 0,
+      "fact": "Howard worked as a navigator for Northwestern Airlines, often bringing back odd souvenirs."
+    },
+    {
+      "q": "Which future star played one of Bob's young patients or guest roles early in his career on the show?",
+      "a": [
+        "John Ritter",
+        "Tom Hanks",
+        "Robin Williams",
+        "Eddie Murphy"
+      ],
+      "correct": 0,
+      "fact": "John Ritter guest-starred as a patient named Dave in the 1975 episode 'Sorry, Wrong Mother.'"
+    },
+    {
+      "q": "What was Bob Hartley's favorite cocktail at home after a long day of therapy sessions?",
+      "a": [
+        "A glass of scotch or a martini",
+        "A piña colada",
+        "A strawberry daiquiri",
+        "Root beer float"
+      ],
+      "correct": 0,
+      "fact": "Bob typically poured a scotch or martini to unwind with Emily after work."
+    },
+    {
+      "q": "How many seasons did The Bob Newhart Show air on CBS?",
+      "a": [
+        "6 seasons (1972–1978)",
+        "3 seasons",
+        "9 seasons",
+        "11 seasons"
+      ],
+      "correct": 0,
+      "fact": "The series aired 142 episodes across six seasons on CBS."
+    }
+  ]
+}

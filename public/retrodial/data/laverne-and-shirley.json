@@ -1,0 +1,282 @@
+{
+  "id": "laverne-and-shirley",
+  "title": "Laverne & Shirley",
+  "amazonQuery": "Laverne and Shirley complete series DVD",
+  "questions": [
+    {
+      "q": "What Milwaukee brewery do Laverne DeFazio and Shirley Feeney work at during the early seasons of 'Laverne & Shirley'?",
+      "a": [
+        "Shotz Brewery",
+        "Pabst Brewery",
+        "Schlitz Brewery",
+        "Miller Brewery"
+      ],
+      "correct": 0,
+      "fact": "Laverne and Shirley worked as bottle-cappers at the fictional Shotz Brewery in Milwaukee before relocating to Burbank, California in Season 6."
+    },
+    {
+      "q": "Which sitcom did 'Laverne & Shirley' spin off from in 1976?",
+      "a": [
+        "Happy Days",
+        "The Odd Couple",
+        "All in the Family",
+        "Mork & Mindy"
+      ],
+      "correct": 0,
+      "fact": "Penny Marshall and Cindy Williams first appeared as Laverne and Shirley on a 1975 episode of 'Happy Days' as dates for Fonzie and Richie."
+    },
+    {
+      "q": "What letter is famously monogrammed on almost all of Laverne DeFazio's sweaters and tops?",
+      "a": [
+        "L",
+        "D",
+        "S",
+        "M"
+      ],
+      "correct": 0,
+      "fact": "Penny Marshall came up with the idea of sewing a cursive 'L' onto Laverne's clothes so the character could easily tell her wardrobe apart from Shirley's."
+    },
+    {
+      "q": "What is the name of Shirley Feeney's beloved stuffed cat?",
+      "a": [
+        "Boo Boo Kitty",
+        "Mr. Whiskers",
+        "Fluffy",
+        "Princess"
+      ],
+      "correct": 0,
+      "fact": "Shirley frequently talked to and hugged her plush black-and-white stuffed cat, Boo Boo Kitty, whenever she was upset or nervous."
+    },
+    {
+      "q": "What are the first names of the duo known as Lenny and Squiggy?",
+      "a": [
+        "Leonard Kosnowski and Andrew Squiggman",
+        "Leonard Kowalski and Arthur Squiggy",
+        "Lawrence Kosnowski and Albert Squiggman",
+        "Louis Kosnowski and Arnold Squiggman"
+      ],
+      "correct": 0,
+      "fact": "Michael McKean played Leonard 'Lenny' Kosnowski and David L. Lander played Andrew 'Squiggy' Squiggman, characters they originally created in college."
+    },
+    {
+      "q": "What is the name of the pizza parlor owned by Laverne's father, Frank DeFazio, in Milwaukee?",
+      "a": [
+        "The Pizza Bowl",
+        "DeFazio's Pizzeria",
+        "Shotz Pizza",
+        "Milwaukee Slice"
+      ],
+      "correct": 0,
+      "fact": "Phil Foster played Frank DeFazio, who ran The Pizza Bowl, a combination bowling alley and pizza parlor."
+    },
+    {
+      "q": "What is Laverne's favorite drink combination, which she mixes with milk?",
+      "a": [
+        "Pepsi",
+        "Root beer",
+        "Chocolate syrup",
+        "Ginger ale"
+      ],
+      "correct": 0,
+      "fact": "Penny Marshall actually drank milk and Pepsi in real life and wrote Laverne's signature beverage into the show."
+    },
+    {
+      "q": "What is the title of the 'Laverne & Shirley' theme song sung by Cyndi Grecco?",
+      "a": [
+        "Making Our Dreams Come True",
+        "Schlemiel! Schlimazel!",
+        "Doing It Our Way",
+        "Milwaukee Girls"
+      ],
+      "correct": 0,
+      "fact": "Written by Charles Fox and Norman Gimbel, 'Making Our Dreams Come True' reached #25 on the Billboard Hot 100 chart in 1976."
+    },
+    {
+      "q": "What Yiddish words do Laverne and Shirley chant while skipping arm-in-arm at the start of the opening credits?",
+      "a": [
+        "Schlemiel! Schlimazel! Hasenpfeffer Incorporated!",
+        "Mazel Tov! L'Chaim! Milwaukee Incorporated!",
+        "Oy Vey! Meshuggeneh! Shotz Incorporated!",
+        "Shalom! Chutzpah! Brewery Incorporated!"
+      ],
+      "correct": 0,
+      "fact": "The hopscotch chant was a real childhood street rhyme Penny Marshall remembered from growing up in the Bronx."
+    },
+    {
+      "q": "What is the name of Laverne and Shirley's tough, gravelly-voiced landlady in Milwaukee?",
+      "a": [
+        "Edna Babish",
+        "Mrs. Roper",
+        "Florence Johnston",
+        "Louise Jefferson"
+      ],
+      "correct": 0,
+      "fact": "Betty Garrett played landlady Edna Babish, who later married Laverne's father Frank DeFazio in Season 5."
+    },
+    {
+      "q": "Which actor played Carmine Ragusa, Shirley's on-again, off-again boyfriend who dreamed of being a singer and dancer?",
+      "a": [
+        "Eddie Mekka",
+        "Henry Winkler",
+        "Scott Baio",
+        "Anson Williams"
+      ],
+      "correct": 0,
+      "fact": "Eddie Mekka played Carmine 'The Big Ragoo' Ragusa, showcasing his real-life Broadway singing and dancing background."
+    },
+    {
+      "q": "What is Carmine Ragusa's nickname on the show?",
+      "a": [
+        "The Big Ragoo",
+        "The Milwaukee Kid",
+        "Smooth Carmine",
+        "The Velvet Voice"
+      ],
+      "correct": 0,
+      "fact": "Carmine's nickname 'The Big Ragoo' was a playful nod to his Italian heritage and smooth-talking persona."
+    },
+    {
+      "q": "What city do Laverne, Shirley, Frank, Edna, Lenny, and Squiggy move to in Season 6?",
+      "a": [
+        "Burbank, California",
+        "Chicago, Illinois",
+        "New York City, New York",
+        "Las Vegas, Nevada"
+      ],
+      "correct": 0,
+      "fact": "In Season 6, the characters relocated from 1950s Milwaukee to 1960s Burbank, California, where Laverne and Shirley worked at Bardwell's Department Store."
+    },
+    {
+      "q": "What department store do Laverne and Shirley work at after moving to California?",
+      "a": [
+        "Bardwell's Department Store",
+        "Macy's",
+        "Gimbels",
+        "Sears"
+      ],
+      "correct": 0,
+      "fact": "In Burbank, Laverne and Shirley got jobs wrapping gifts at Bardwell's Department Store."
+    },
+    {
+      "q": "What is the name of the talent agency Lenny and Squiggy start when they move to California?",
+      "a": [
+        "Squignowski Talent Agency",
+        "Lenny & Squiggy Stars",
+        "Burbank Best Talent",
+        "Kosnowski & Associates"
+      ],
+      "correct": 0,
+      "fact": "Lenny and Squiggy combined their last names—Squiggman and Kosnowski—to form the Squignowski Talent Agency."
+    },
+    {
+      "q": "Who co-created 'Laverne & Shirley' alongside Garry Marshall and Mark Rothman?",
+      "a": [
+        "Lowell Ganz",
+        "Norman Lear",
+        "James L. Brooks",
+        "Larry Gelbart"
+      ],
+      "correct": 0,
+      "fact": "Garry Marshall (Penny Marshall's brother) created the series with writing partners Lowell Ganz and Mark Rothman."
+    },
+    {
+      "q": "What signature entrance greeting did Squiggy always shout right as he burst through Laverne and Shirley's apartment door?",
+      "a": [
+        "Hello!",
+        "Hey ladies!",
+        "What's cookin'?",
+        "Squiggy's here!"
+      ],
+      "correct": 0,
+      "fact": "Whenever someone in the apartment said something about needing a man or wondering who could help, Squiggy would burst in yelling a nasal 'Hello!'"
+    },
+    {
+      "q": "What was the title of the animated Saturday morning spin-off series featuring Laverne and Shirley in the Army?",
+      "a": [
+        "Laverne & Shirley in the Army",
+        "Laverne & Shirley's Boot Camp",
+        "The Animated Laverne & Shirley",
+        "Shotz Brewery Kids"
+      ],
+      "correct": 0,
+      "fact": "'Laverne & Shirley in the Army' aired on ABC from 1981 to 1982, with Penny Marshall and Cindy Williams voicing their animated counterparts."
+    },
+    {
+      "q": "Who voiced Sergeant Squealy, the talking drill-sergeant pig on 'Laverne & Shirley in the Army'?",
+      "a": [
+        "Ron Palillo",
+        "Don Messick",
+        "Mel Blanc",
+        "Frank Welker"
+      ],
+      "correct": 0,
+      "fact": "Ron Palillo, famous for playing Arnold Horshack on 'Welcome Back, Kotter', voiced Sergeant Squealy."
+    },
+    {
+      "q": "In what decade is the first season of 'Laverne & Shirley' set?",
+      "a": [
+        "The 1950s",
+        "The 1970s",
+        "The 1940s",
+        "The 1960s"
+      ],
+      "correct": 0,
+      "fact": "Like 'Happy Days', 'Laverne & Shirley' premiered in 1976 set in late-1950s Milwaukee (specifically 1958–1959) before advancing into the 1960s."
+    },
+    {
+      "q": "What kind of apartment did Laverne and Shirley share in Milwaukee?",
+      "a": [
+        "A basement apartment",
+        "A penthouse loft",
+        "A duplex house",
+        "A attic studio"
+      ],
+      "correct": 0,
+      "fact": "They lived at 730 Hampton Street in a basement apartment where neighbors' feet could be seen walking past the high street-level windows."
+    },
+    {
+      "q": "What was the name of the restaurant Frank DeFazio opened in Burbank, California?",
+      "a": [
+        "Cowboy Bill's",
+        "The Pizza Bowl West",
+        "Frank's Place",
+        "Burbank Bowl"
+      ],
+      "correct": 0,
+      "fact": "In California, Frank DeFazio opened a western-themed steakhouse called Cowboy Bill's."
+    },
+    {
+      "q": "Which actress played Rosie Greenbaum, Laverne and Shirley's snobby rival from high school?",
+      "a": [
+        "Carole Ita White",
+        "Didi Conn",
+        "Morgan Fairchild",
+        "Loni Anderson"
+      ],
+      "correct": 0,
+      "fact": "Carole Ita White recurred as wealthy, condescending socialite Rosie Greenbaum, who loved looking down on Laverne and Shirley."
+    },
+    {
+      "q": "Why did Cindy Williams leave 'Laverne & Shirley' early in its eighth and final season?",
+      "a": [
+        "She became pregnant with her first child",
+        "She left to star in a movie",
+        "Her character moved back to Milwaukee",
+        "She joined 'Happy Days'"
+      ],
+      "correct": 0,
+      "fact": "Cindy Williams left after two episodes of Season 8 following her pregnancy, and Shirley was written out by marrying Army medic Walter Meany."
+    },
+    {
+      "q": "What job did Laverne take in the final episodes of Season 8 after leaving Bardwell's?",
+      "a": [
+        "Working at an aerospace company",
+        "Becoming a police officer",
+        "Managing Cowboy Bill's",
+        "Teaching dance"
+      ],
+      "correct": 0,
+      "fact": "In the final episodes of the series, Laverne took a job on the assembly line at a Burbank aerospace plant."
+    }
+  ]
+}

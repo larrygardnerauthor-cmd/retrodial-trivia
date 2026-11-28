@@ -1,0 +1,6 @@
+{
+  "name": "Classic 70's TV Trivia | RetroDial Interactive",
+  "description": "RetroDial Interactive KRD-70 Classic 70's TV Trivia broadcast.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

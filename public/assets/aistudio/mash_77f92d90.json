@@ -1,0 +1,283 @@
+{
+  "id": "mash",
+  "show": "M*A*S*H",
+  "years": "1972\u20131983",
+  "amazonQuery": "MASH complete series DVD",
+  "questions": [
+    {
+      "q": "What was the full name of Hawkeye Pierce's hometown in Maine?",
+      "a": [
+        "Crabapple Cove",
+        "Cabot Cove",
+        "Bar Harbor",
+        "Kennebunkport"
+      ],
+      "correct": 0,
+      "fact": "Hawkeye frequently wrote letters home to his father, Dr. Daniel Pierce, in the fictional coastal town of Crabapple Cove, Maine."
+    },
+    {
+      "q": "What was the name of the still Hawkeye and Trapper John kept in their tent, 'The Swamp'?",
+      "a": [
+        "The Gin Mill",
+        "The Swamp Still",
+        "Old Faithful",
+        "The Martini Maker"
+      ],
+      "correct": 0,
+      "fact": "Hawkeye and Trapper famously brewed homemade gin in their tent throughout the series."
+    },
+    {
+      "q": "Which character took over command of the 4077th M*A*S*H after Colonel Henry Blake was discharged?",
+      "a": [
+        "Colonel Sherman T. Potter",
+        "Major Frank Burns",
+        "Major Charles Emerson Winchester III",
+        "Captain B.J. Hunnicutt"
+      ],
+      "correct": 0,
+      "fact": "Harry Morgan joined the cast as Colonel Sherman T. Potter at the start of Season 4 in 1975."
+    },
+    {
+      "q": "What was Corporal Walter O'Reilly's famous nickname?",
+      "a": [
+        "Radar",
+        "Klinger",
+        "Father Mulcahy",
+        "Spearchucker"
+      ],
+      "correct": 0,
+      "fact": "Gary Burghoff was the only actor from the 1970 M*A*S*H feature film to reprise his role as a series regular on TV."
+    },
+    {
+      "q": "What was the title of the M*A*S*H instrumental theme song?",
+      "a": [
+        "Suicide Is Painless",
+        "Song from M*A*S*H",
+        "Seoul Serenade",
+        "4077th March"
+      ],
+      "correct": 0,
+      "fact": "The lyrics were written by director Robert Altman's 14-year-old son, Michael, who earned over $1 million in royalties from the song."
+    },
+    {
+      "q": "Where was Corporal Maxwell Klinger originally from, a city he constantly referenced?",
+      "a": [
+        "Toledo, Ohio",
+        "Ottumwa, Iowa",
+        "Mill Valley, California",
+        "Boston, Massachusetts"
+      ],
+      "correct": 0,
+      "fact": "Jamie Farr was born and raised in Toledo, Ohio, and brought his hometown pride\u2014and love for Tony Packo's hot dogs\u2014to Klinger."
+    },
+    {
+      "q": "What was the name of Radar O'Reilly's beloved teddy bear?",
+      "a": [
+        "Teddy",
+        "Barnaby",
+        "Booboo",
+        "Buster"
+      ],
+      "correct": 0,
+      "fact": "After the series wrapped, Gary Burghoff kept Radar's teddy bear for decades before it was sold at auction."
+    },
+    {
+      "q": "Which hometown in Iowa was Radar O'Reilly from?",
+      "a": [
+        "Ottumwa",
+        "Dubuque",
+        "Cedar Rapids",
+        "Davenport"
+      ],
+      "correct": 0,
+      "fact": "Ottumwa, Iowa is a real city in southeastern Iowa and proudly celebrates its connection to Radar O'Reilly."
+    },
+    {
+      "q": "What was Major Margaret Houlihan's famous nickname during the early seasons?",
+      "a": [
+        "Hot Lips",
+        "Nurse Ratched",
+        "The General",
+        "Ginger"
+      ],
+      "correct": 0,
+      "fact": "Loretta Swit won two Emmy Awards for playing Margaret Houlihan, who evolved from a strict antagonist into a respected leader."
+    },
+    {
+      "q": "What was Major Frank Burns's nickname given to him by Hawkeye and Trapper?",
+      "a": [
+        "Ferret Face",
+        "Weasel",
+        "Birdbrain",
+        "Snake Eyes"
+      ],
+      "correct": 0,
+      "fact": "Larry Linville played Major Frank Burns for the first five seasons before departing in 1977."
+    },
+    {
+      "q": "Who replaced Major Frank Burns in the Swamp starting in Season 6?",
+      "a": [
+        "Major Charles Emerson Winchester III",
+        "Captain B.J. Hunnicutt",
+        "Dr. Sidney Freedman",
+        "Captain Sam Pak"
+      ],
+      "correct": 0,
+      "fact": "David Ogden Stiers joined as the aristocratic Boston surgeon Charles Emerson Winchester III."
+    },
+    {
+      "q": "What was the name of Captain B.J. Hunnicutt's wife back home in Mill Valley, California?",
+      "a": [
+        "Peg",
+        "Erin",
+        "Lorraine",
+        "Mildred"
+      ],
+      "correct": 0,
+      "fact": "B.J. was fiercely devoted to his wife Peg and their young daughter Erin."
+    },
+    {
+      "q": "What was the name of Colonel Sherman Potter's wife?",
+      "a": [
+        "Mildred",
+        "Lorraine",
+        "Edith",
+        "Helen"
+      ],
+      "correct": 0,
+      "fact": "Colonel Potter kept a framed portrait of his wife Mildred on his desk in Hannibal, Missouri."
+    },
+    {
+      "q": "What was the name of the camp's recurring psychiatrist who visited from Seoul?",
+      "a": [
+        "Dr. Sidney Freedman",
+        "Dr. Stuart Flag",
+        "Dr. Sam Pak",
+        "Dr. Overman"
+      ],
+      "correct": 0,
+      "fact": "Allan Arbus appeared in 12 episodes as Dr. Sidney Freedman, delivering the famous line, 'Ladies and gentlemen, take my advice: pull down your pants and slide on the ice.'"
+    },
+    {
+      "q": "What was the name of the eccentric intelligence officer who frequently visited the 4077th?",
+      "a": [
+        "Colonel Flagg",
+        "General Barker",
+        "Major Morris",
+        "Colonel Lacy"
+      ],
+      "correct": 0,
+      "fact": "Edward Winter played the paranoid CIA/CID operative Colonel Flagg in six memorable episodes."
+    },
+    {
+      "q": "What was the name of the 4077th's Catholic chaplain?",
+      "a": [
+        "Father Francis Mulcahy",
+        "Father John Patrick",
+        "Father Thomas O'Malley",
+        "Father Michael Donovan"
+      ],
+      "correct": 0,
+      "fact": "William Christopher played Father Mulcahy for all 11 seasons of the series."
+    },
+    {
+      "q": "In which South Korean town was the 4077th M*A*S*H stationed?",
+      "a": [
+        "Uijeongbu",
+        "Incheon",
+        "Busan",
+        "Suwon"
+      ],
+      "correct": 0,
+      "fact": "Uijeongbu is a real city located just north of Seoul near the 38th parallel."
+    },
+    {
+      "q": "What was the name of the bar/officers' club at the 4077th?",
+      "a": [
+        "Rosie's Bar",
+        "The Swamp",
+        "MacArthur's",
+        "The Foxhole"
+      ],
+      "correct": 0,
+      "fact": "Rosie's Bar was located just outside the compound gates and was a frequent hangout for the doctors and nurses."
+    },
+    {
+      "q": "What soft drink did Radar O'Reilly always order at Rosie's Bar?",
+      "a": [
+        "Grape Nehi",
+        "Orange Crush",
+        "Root Beer",
+        "Ginger Ale"
+      ],
+      "correct": 0,
+      "fact": "Radar's signature drink was a bottle of Grape Nehi."
+    },
+    {
+      "q": "What was Trapper John McIntyre's full first name?",
+      "a": [
+        "John Francis Xavier",
+        "Benjamin Franklin",
+        "Jonathan Edward",
+        "James Patrick"
+      ],
+      "correct": 0,
+      "fact": "Wayne Rogers played Captain 'Trapper' John McIntyre for the first three seasons."
+    },
+    {
+      "q": "What was Hawkeye Pierce's full given first and middle name?",
+      "a": [
+        "Benjamin Franklin",
+        "George Washington",
+        "Thomas Jefferson",
+        "John Adams"
+      ],
+      "correct": 0,
+      "fact": "Benjamin Franklin 'Hawkeye' Pierce got his nickname from his father's favorite book, The Last of the Mohicans."
+    },
+    {
+      "q": "What was the name of the 1983 M*A*S*H series finale, which became the most-watched scripted TV episode in U.S. history?",
+      "a": [
+        "Goodbye, Farewell and Amen",
+        "Abyssinia, Henry",
+        "The Swamp's Last Stand",
+        "Peace at Last"
+      ],
+      "correct": 0,
+      "fact": "Airing on February 28, 1983, the 2.5-hour finale drew over 105 million viewers."
+    },
+    {
+      "q": "What animal did Colonel Potter adopt and keep in the compound?",
+      "a": [
+        "A horse named Sophie",
+        "A dog named Duke",
+        "A goat named Billy",
+        "A pig named Arnold"
+      ],
+      "correct": 0,
+      "fact": "Colonel Potter rode his beloved horse Sophie around the 4077th camp."
+    },
+    {
+      "q": "What was the name of the camp's PA announcer whose voice was heard over the loudspeakers?",
+      "a": [
+        "Sal Viscuso (and Todd Susman)",
+        "Gary Burghoff",
+        "Jamie Farr",
+        "Mike Farrell"
+      ],
+      "correct": 0,
+      "fact": "Actors Sal Viscuso and Todd Susman provided the uncredited deadpan PA announcements throughout the series."
+    },
+    {
+      "q": "What did the acronym M*A*S*H stand for?",
+      "a": [
+        "Mobile Army Surgical Hospital",
+        "Medical Aid Station Hospital",
+        "Military Army Support Headquarters",
+        "Mobile Allied Surgical Unit"
+      ],
+      "correct": 0,
+      "fact": "Mobile Army Surgical Hospitals were real U.S. Army medical units designed to treat wounded soldiers close to the front lines during the Korean War."
+    }
+  ]
+}

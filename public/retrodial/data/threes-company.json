@@ -1,0 +1,282 @@
+{
+  "id": "threes-company",
+  "title": "Three's Company",
+  "amazonQuery": "Three's Company complete series DVD",
+  "questions": [
+    {
+      "q": "Who starred as culinary student Jack Tripper on Three's Company?",
+      "a": [
+        "John Ritter",
+        "Richard Kline",
+        "Don Knotts",
+        "Norman Fell"
+      ],
+      "correct": 0,
+      "fact": "John Ritter won both a Primetime Emmy Award and a Golden Globe Award for playing Jack Tripper."
+    },
+    {
+      "q": "In which California beach city is Three's Company set?",
+      "a": [
+        "Santa Monica",
+        "Malibu",
+        "Venice Beach",
+        "Redondo Beach"
+      ],
+      "correct": 0,
+      "fact": "The trio shared Apartment 201 in Santa Monica, California, near the pier and beach."
+    },
+    {
+      "q": "What was the name of the neighborhood pub where Jack, Janet, and Chrissy frequently hung out?",
+      "a": [
+        "The Regal Beagle",
+        "Arnold's Drive-In",
+        "Kelcy's Bar",
+        "Charlie's Pub"
+      ],
+      "correct": 0,
+      "fact": "The Regal Beagle was located just down the street from their apartment building."
+    },
+    {
+      "q": "What excuse did Jack Tripper use so landlord Stanley Roper would let him live with two women?",
+      "a": [
+        "That he was gay",
+        "That he was Janet's cousin",
+        "That he was a live-in chef",
+        "That he was engaged to Chrissy"
+      ],
+      "correct": 0,
+      "fact": "Janet convinced Stanley Roper that Jack wouldn't be a romantic complication by claiming Jack was gay."
+    },
+    {
+      "q": "Who played the original bubbly blonde roommate Chrissy Snow?",
+      "a": [
+        "Suzanne Somers",
+        "Jenilee Harrison",
+        "Priscilla Barnes",
+        "Loni Anderson"
+      ],
+      "correct": 0,
+      "fact": "Suzanne Somers played Christmas 'Chrissy' Snow for the first five seasons."
+    },
+    {
+      "q": "Who played practical, level-headed roommate Janet Wood for all eight seasons?",
+      "a": [
+        "Joyce DeWitt",
+        "Audra Lindley",
+        "Ann Wedgeworth",
+        "Valerie Harper"
+      ],
+      "correct": 0,
+      "fact": "Joyce DeWitt and John Ritter were the only two cast members to appear in every season of the series."
+    },
+    {
+      "q": "What was Janet Wood's profession in the earlier seasons of the show?",
+      "a": [
+        "Florist at Arcade Florist",
+        "Dental hygienist",
+        "Nurse",
+        "Travel agent"
+      ],
+      "correct": 0,
+      "fact": "Janet worked at Arcade Florist before eventually becoming its manager."
+    },
+    {
+      "q": "Which veteran comedy actor joined the cast in Season 4 as landlord Ralph Furley?",
+      "a": [
+        "Don Knotts",
+        "Norman Fell",
+        "Tim Conway",
+        "Harvey Korman"
+      ],
+      "correct": 0,
+      "fact": "Don Knotts replaced Norman Fell and Audra Lindley after the Ropers left for their own spin-off."
+    },
+    {
+      "q": "What were the first names of the original landlords, Mr. and Mrs. Roper?",
+      "a": [
+        "Stanley and Helen",
+        "Ralph and Alice",
+        "Arthur and Edith",
+        "George and Louise"
+      ],
+      "correct": 0,
+      "fact": "Norman Fell and Audra Lindley played Stanley and Helen Roper, who starred in the 1979 spin-off The Ropers."
+    },
+    {
+      "q": "Who played Jack Tripper's smooth-talking used-car salesman best friend, Larry Dallas?",
+      "a": [
+        "Richard Kline",
+        "Alan Alda",
+        "Tony Danza",
+        "Gabe Kaplan"
+      ],
+      "correct": 0,
+      "fact": "Richard Kline appeared in over 100 episodes as Jack's scheming neighbor and best pal Larry."
+    },
+    {
+      "q": "What was the name of Chrissy Snow's clumsy cousin who moved into the apartment in Season 5?",
+      "a": [
+        "Cindy Snow",
+        "Terri Alden",
+        "Lana Shields",
+        "Vicky Bradford"
+      ],
+      "correct": 0,
+      "fact": "Jenilee Harrison played Chrissy's accident-prone cousin Cindy Snow during Seasons 5 and 6."
+    },
+    {
+      "q": "What profession did Season 6 roommate Terri Alden (played by Priscilla Barnes) have?",
+      "a": [
+        "Registered nurse",
+        "Flight attendant",
+        "Elementary teacher",
+        "Interior designer"
+      ],
+      "correct": 0,
+      "fact": "Priscilla Barnes joined in 1981 as smart, independent nurse Terri Alden."
+    },
+    {
+      "q": "Which British sitcom was Three's Company adapted from?",
+      "a": [
+        "Man About the House",
+        "Fawlty Towers",
+        "Till Death Us Do Part",
+        "Steptoe and Son"
+      ],
+      "correct": 0,
+      "fact": "The American series was based on the Thames Television sitcom Man About the House (1973–1976)."
+    },
+    {
+      "q": "What was the name of the French-themed bistro Jack Tripper eventually opened?",
+      "a": [
+        "Jack's Bistro",
+        "Chez Tripper",
+        "Le Regal Cafe",
+        "Santa Monica Grill"
+      ],
+      "correct": 0,
+      "fact": "In Season 7, Jack realized his dream of owning his own restaurant with Jack's Bistro."
+    },
+    {
+      "q": "Who was Jack's strict culinary instructor and later partner/landlord at Jack's Bistro, Frank Angelino?",
+      "a": [
+        "Jordan Charney",
+        "Paul Benedict",
+        "Al Molinaro",
+        "Vic Tayback"
+      ],
+      "correct": 0,
+      "fact": "Jordan Charney played Mr. Angelino, whose daughter Felipe and others frequently complicated Jack's kitchen."
+    },
+    {
+      "q": "What was the opening theme song lyric inviting viewers to 'Come and knock on our door'?",
+      "a": [
+        "Three's Company (Come and Knock on Our Door)",
+        "Good Times Ahead",
+        "Making Our Dreams Come True",
+        "Side by Side"
+      ],
+      "correct": 0,
+      "fact": "Joe Raposo composed the catchy theme song, sung by Ray Charles (the choral arranger, not the soul legend) and Julia Rinker."
+    },
+    {
+      "q": "What trademark clothing accessory was Mrs. Helen Roper rarely seen without?",
+      "a": [
+        "Flowy caftans and a curly red wig",
+        "Polka-dot aprons",
+        "Oversized sunglasses",
+        "Leather boots"
+      ],
+      "correct": 0,
+      "fact": "Audra Lindley's colorful muumuus/caftans and curly red wig became an iconic 1970s fashion statement."
+    },
+    {
+      "q": "How did Stanley Roper famously react whenever Helen made a sarcastic remark at his expense?",
+      "a": [
+        "He broke the fourth wall and smirked at the camera",
+        "He stormed out the front door",
+        "He pretended to faint",
+        "He put his fingers in his ears"
+      ],
+      "correct": 0,
+      "fact": "Norman Fell's deadpan look straight into the camera became one of the show's signature comedic beats."
+    },
+    {
+      "q": "What was Jack Tripper's short-lived 1984 spin-off series called?",
+      "a": [
+        "Three's a Crowd",
+        "Jack's Bistro",
+        "The Tripper Show",
+        "Santa Monica Nights"
+      ],
+      "correct": 0,
+      "fact": "Three's a Crowd aired for one season on ABC, following Jack living above his bistro with Vicky Bradford."
+    },
+    {
+      "q": "Who played Jack's flirtatious neighbor Lana Shields in Season 4?",
+      "a": [
+        "Ann Wedgeworth",
+        "Betty White",
+        "Rue McClanahan",
+        "Suzanne Pleshette"
+      ],
+      "correct": 0,
+      "fact": "Tony Award winner Ann Wedgeworth appeared in nine episodes as older neighbor Lana, who chased Jack while Mr. Furley chased her."
+    },
+    {
+      "q": "What was Chrissy Snow's father's profession?",
+      "a": [
+        "A minister",
+        "A police chief",
+        "A used-car dealer",
+        "A college dean"
+      ],
+      "correct": 0,
+      "fact": "Reverend Luther Snow, played by Peter Mark Richman, visited Santa Monica several times and was shocked by his daughter's living arrangement."
+    },
+    {
+      "q": "What physical comedy skill was John Ritter especially praised for throughout Three's Company?",
+      "a": [
+        "Slapstick pratfalls",
+        "Juggling knives",
+        "Tightrope walking",
+        "Magic tricks"
+      ],
+      "correct": 0,
+      "fact": "John Ritter's precision pratfalls—especially leaping over couches and tumbling in the kitchen—earned comparisons to Buster Keaton."
+    },
+    {
+      "q": "Where was Jack Tripper's first restaurant chef job before opening Jack's Bistro?",
+      "a": [
+        "Angelino's Restaurant",
+        "Mel's Diner",
+        "The Hungry Heifer",
+        "La Maison"
+      ],
+      "correct": 0,
+      "fact": "Jack worked as head chef at Angelino's before Mr. Angelino helped him open Jack's Bistro."
+    },
+    {
+      "q": "What did the iconic opening credits show Jack doing at the Santa Monica beach?",
+      "a": [
+        "Falling off his bike after noticing a woman walking by",
+        "Dropping a tray of soufflés",
+        "Getting chased by a seagull",
+        "Getting splashed by a wave"
+      ],
+      "correct": 0,
+      "fact": "In the Season 1–5 opening credits, Jack's bicycle wipeout on the beach boardwalk became one of TV's most recognizable intros."
+    },
+    {
+      "q": "Which network aired Three's Company from 1977 to 1984?",
+      "a": [
+        "ABC",
+        "CBS",
+        "NBC",
+        "PBS"
+      ],
+      "correct": 0,
+      "fact": "Three's Company aired for eight seasons and 172 episodes on ABC."
+    }
+  ]
+}

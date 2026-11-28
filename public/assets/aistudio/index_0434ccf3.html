@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Classic 70's TV Trivia | RetroDial Interactive</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='14' width='56' height='42' rx='8' fill='%235c361a' stroke='%232e1a0c' stroke-width='4'/%3E%3Crect x='10' y='20' width='34' height='30' rx='5' fill='%23f7eed6'/%3E%3Ccircle cx='51' cy='28' r='4' fill='%23e89c1e'/%3E%3Ccircle cx='51' cy='40' r='4' fill='%23d4551d'/%3E%3Cpath d='M22 4 L32 14 L42 4' stroke='%232e1a0c' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+<style>
+  :root {
+    --wood-dark: #3b200e;
+    --wood-mid: #5c361a;
+    --wood-light: #7a4926;
+    --bezel-silver: #d4cfc4;
+    --bezel-border: #8f887a;
+    --crt-bg: #faf4e4;
+    --crt-card: #fffdf7;
+    --ink: #1e1610;
+    --ink-soft: #4e3d30;
+    --orange: #d4551d;
+    --orange-dark: #a63d0f;
+    --gold: #e89c1e;
+    --gold-bg: #fff6d9;
+    --avocado: #3a6b35;
+    --avocado-bg: #e7f3e5;
+    --red-wrong: #b82929;
+    --red-bg: #fbe9e9;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 16px 12px 92px;
+    font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+    color: var(--ink);
+    background:
+      repeating-linear-gradient(
+        90deg,
+        #2b170a 0px,
+        #3b200e 14px,
+        #4a2913 28px,
+        #361c0b 42px
+      );
+    min-height: 100vh;
+  }
+
+  .tv-cabinet {
+    max-width: 900px;
+    margin: 0 auto;
+    background: linear-gradient(145deg, var(--wood-light), var(--wood-dark));
+    border: 5px solid #241206;
+    border-radius: 26px;
+    padding: 18px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65), inset 0 2px 4px rgba(255, 255, 255, 0.15);
+  }
+
+  .tv-bezel {
+    background: linear-gradient(180deg, #e5e0d5, var(--bezel-silver));
+    border: 4px solid var(--bezel-border);
+    border-radius: 20px;
+    padding: 14px;
+    box-shadow: inset 0 2px 6px rgba(255, 255, 255, 0.7);
+  }
+
+  .crt-screen {
+    background-color: var(--crt-bg);
+    border: 5px solid #2c241d;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: inset 0 0 28px rgba(45, 30, 15, 0.18);
+  }
+
+  .tv-header {
+    background: #2c1a0e;
+    color: #fff8e7;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .brand-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .dial-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .channel-dial {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #4d453d, #1c1815);
+    border: 4px solid #d4af37;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6), inset 0 0 8px rgba(255,255,255,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    color: #ffd970;
+    font-weight: 900;
+    font-size: 16px;
+    user-select: none;
+  }
+
+  .channel-dial:hover { transform: scale(1.05); }
+  .channel-dial svg { width: 42px; height: 42px; }
+
+  .ch-badge {
+    background: #f5ecd8;
+    color: #2c1a0e;
+    font-weight: 900;
+    font-size: 12px;
+    padding: 2px 9px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+  }
+
+  .title-block h1 {
+    margin: 0;
+    font-size: 25px;
+    letter-spacing: 0.5px;
+    color: #ffb838;
+    text-shadow: 2px 2px 0 #140a04;
+  }
+
+  .title-block p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #e8dcc5;
+  }
+
+  .sound-btn {
+    background: var(--orange);
+    color: #fff;
+    border: 2px solid #fff3d6;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+
+  .sound-btn.off {
+    background: #5a524c;
+    color: #e0d8cc;
+  }
+
+  .retro-stripes {
+    height: 12px;
+    background: linear-gradient(
+      180deg,
+      var(--orange) 0%,
+      var(--orange) 33.3%,
+      var(--gold) 33.3%,
+      var(--gold) 66.6%,
+      var(--avocado) 66.6%,
+      var(--avocado) 100%
+    );
+  }
+
+  .screen-body {
+    padding: 18px;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .stat-box {
+    background: var(--crt-card);
+    border: 2px solid #3c2a1e;
+    border-radius: 12px;
+    padding: 10px 8px;
+    text-align: center;
+  }
+
+  .stat-box.gold-box {
+    background: var(--gold-bg);
+    border-color: #b87408;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 4px;
+  }
+
+  .stat-val {
+    font-size: 19px;
+    font-weight: 900;
+    color: var(--orange);
+  }
+
+  .stat-box.gold-box .stat-val { color: #9c5c00; }
+
+  .nav-tabs {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .tab-btn {
+    background: #fff;
+    color: var(--ink);
+    border: 2px solid #2e1d12;
+    border-radius: 12px;
+    padding: 11px 6px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .tab-btn:hover { background: #f5ebd6; }
+
+  .tab-btn.active {
+    background: var(--orange);
+    color: #fff;
+    box-shadow: inset 0 -3px 0 rgba(0,0,0,0.25);
+  }
+
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  .card {
+    background: var(--crt-card);
+    border: 2px solid #2e1d12;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 14px;
+  }
+
+  .q-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 2px dashed #cbbba6;
+  }
+
+  .q-counter {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--ink-soft);
+  }
+
+  .show-pill {
+    background: var(--avocado);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 800;
+    padding: 6px 14px;
+    border-radius: 999px;
+  }
+
+  .q-text {
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin: 0 0 18px;
+    color: var(--ink);
+  }
+
+  .options-list {
+    display: grid;
+    gap: 11px;
+    margin-bottom: 16px;
+  }
+
+  .opt-btn {
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    color: var(--ink);
+    border: 2px solid #3c2a1e;
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 19px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .opt-btn:hover:not(:disabled) {
+    background: #fff3da;
+    border-color: var(--orange);
+  }
+
+  .opt-btn:disabled { cursor: default; }
+
+  .opt-btn.eliminated {
+    opacity: 0.35;
+    text-decoration: line-through;
+  }
+
+  .opt-btn.correct {
+    background: var(--avocado-bg);
+    border-color: var(--avocado);
+    color: #1b4218;
+  }
+
+  .opt-btn.wrong {
+    background: var(--red-bg);
+    border-color: var(--red-wrong);
+    color: #7a1414;
+  }
+
+  .opt-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: #efe3cc;
+    font-weight: 900;
+    flex-shrink: 0;
+  }
+
+  .action-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .btn {
+    border: 2px solid #2b1a0e;
+    border-radius: 11px;
+    padding: 12px 18px;
+    font-size: 17px;
+    font-weight: 800;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .btn-gold { background: var(--gold); color: #1e1305; }
+  .btn-orange { background: var(--orange); color: #fff; }
+  .btn-green { background: var(--avocado); color: #fff; }
+  .btn-outline { background: #fff; color: var(--ink); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+  .feedback-box {
+    margin-top: 16px;
+    padding: 16px;
+    border-radius: 12px;
+    border: 2px solid #2e1d12;
+    background: #f8f0dc;
+  }
+
+  .feedback-box.right {
+    background: var(--avocado-bg);
+    border-color: var(--avocado);
+  }
+
+  .feedback-box.wrong {
+    background: var(--red-bg);
+    border-color: var(--red-wrong);
+  }
+
+  .feedback-title {
+    font-size: 20px;
+    font-weight: 900;
+    margin: 0 0 8px;
+  }
+
+  .feedback-fact {
+    font-size: 17px;
+    line-height: 1.45;
+    margin: 0 0 14px;
+  }
+
+  .summary-box {
+    text-align: center;
+    padding: 12px 6px;
+  }
+
+  .summary-box h2 {
+    font-size: 28px;
+    color: var(--orange);
+    margin: 0 0 8px;
+  }
+
+  .summary-box p {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 6px 0;
+  }
+
+  .summary-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+  }
+
+  .guide-banner {
+    background: var(--gold-bg);
+    border: 2px solid #b87408;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-bottom: 14px;
+    font-size: 16px;
+    font-weight: 800;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .shows-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+    gap: 12px;
+  }
+
+  .show-card {
+    background: #fff;
+    border: 2px solid #2e1d12;
+    border-radius: 12px;
+    padding: 14px;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.12s ease;
+  }
+
+  .show-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--orange);
+    background: #fff9eb;
+  }
+
+  .show-card.mastered {
+    background: linear-gradient(145deg, #fff8dc, #ffebb0);
+    border: 3px solid #c77d00;
+    box-shadow: 0 4px 10px rgba(199, 125, 0, 0.22);
+  }
+
+  .ch-tag {
+    display: inline-block;
+    background: #2c1a0e;
+    color: #ffd970;
+    font-size: 12px;
+    font-weight: 900;
+    padding: 3px 8px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+  }
+
+  .master-seal {
+    display: inline-block;
+    background: #b87408;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 900;
+    padding: 3px 8px;
+    border-radius: 6px;
+    margin-left: 6px;
+  }
+
+  .show-card-title {
+    font-size: 18px;
+    font-weight: 900;
+    margin: 0 0 6px;
+    color: var(--ink);
+  }
+
+  .show-card-prog {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink-soft);
+  }
+
+  .badges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .badge-card {
+    border: 2px solid #cbbba6;
+    background: #f5efe2;
+    border-radius: 12px;
+    padding: 14px;
+    opacity: 0.6;
+  }
+
+  .badge-card.unlocked {
+    opacity: 1;
+    background: var(--gold-bg);
+    border-color: #b87408;
+  }
+
+  .badge-card h4 {
+    margin: 0 0 6px;
+    font-size: 17px;
+  }
+
+  .badge-card p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .form-group { margin-bottom: 14px; }
+  .form-group label {
+    display: block;
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 6px;
+  }
+
+  .form-group input, .form-group textarea {
+    width: 100%;
+    padding: 11px;
+    font-size: 16px;
+    border: 2px solid #3c2a1e;
+    border-radius: 10px;
+    font-family: inherit;
+  }
+
+  .saved-list {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 2px dashed #cbbba6;
+  }
+
+  .saved-item {
+    background: #fff;
+    border: 1px solid #cbbba6;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 8px;
+    font-size: 15px;
+  }
+
+  .tv-footer {
+    text-align: center;
+    padding: 12px 16px 16px;
+    font-size: 13px;
+    color: var(--ink-soft);
+    border-top: 2px solid #e3d7c1;
+  }
+
+  .ad-banner {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #1f140c;
+    color: #fff3d6;
+    border-top: 3px solid var(--gold);
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    z-index: 900;
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  .ad-banner.hidden { display: none; }
+
+  @media (max-width: 720px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .nav-tabs { grid-template-columns: repeat(2, 1fr); }
+    .q-text { font-size: 20px; }
+    .opt-btn { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="tv-cabinet">
+  <div class="tv-bezel">
+    <div class="crt-screen">
+      <header class="tv-header">
+        <div class="brand-left">
+          <div class="dial-wrap">
+            <div class="channel-dial" id="channelDial" title="Click to spin channel dial">TV</div>
+            <span class="ch-badge" id="channelTag">CH 70</span>
+          </div>
+          <div class="title-block">
+            <h1>CLASSIC 70'S TV TRIVIA</h1>
+            <p>RETRODIAL INTERACTIVE &bull; KRD-70 BROADCAST</p>
+          </div>
+        </div>
+        <button class="sound-btn" id="soundToggleBtn" type="button">TV Sound: ON</button>
+      </header>
+
+      <div class="retro-stripes"></div>
+
+      <main class="screen-body">
+        <section class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-label">Daily Streak</div>
+            <div class="stat-val" id="statStreak">0 Days</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Total Score</div>
+            <div class="stat-val" id="statScore">0 Pts</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Viewer Rank</div>
+            <div class="stat-val" id="statRank">Couch Potato</div>
+          </div>
+          <div class="stat-box gold-box">
+            <div class="stat-label">Shows Mastered</div>
+            <div class="stat-val" id="statMastered">0 / 20</div>
+          </div>
+        </section>
+
+        <nav class="nav-tabs">
+          <button class="tab-btn active" data-tab="quiz" type="button">Daily Mix (5)</button>
+          <button class="tab-btn" data-tab="guide" type="button">TV Guide (20)</button>
+          <button class="tab-btn" data-tab="badges" type="button">Streaks &amp; Badges</button>
+          <button class="tab-btn" data-tab="community" type="button">Fan Facts &amp; Ideas</button>
+          <button class="tab-btn" data-tab="adfree" type="button">Ad-Free ($2.99)</button>
+        </nav>
+
+        <section class="panel active" id="panel-quiz">
+          <div class="card" id="quizCard">
+            <div class="q-meta">
+              <span class="q-counter" id="qCounter">Loading Broadcast...</span>
+              <span class="show-pill" id="qShowBadge">RetroDial KRD-70</span>
+            </div>
+            <h2 class="q-text" id="qText">Tuning into 1970s television archives...</h2>
+            <div class="options-list" id="optionsList"></div>
+            <div class="action-row">
+              <button class="btn btn-gold" id="hintBtn" type="button">Use 50/50 Hint (2 Left)</button>
+            </div>
+            <div class="feedback-box" id="feedbackBox" style="display:none;"></div>
+          </div>
+
+          <div class="card summary-box" id="summaryCard" style="display:none;">
+            <h2 id="summaryHeading">Broadcast Complete!</h2>
+            <p id="summaryScoreLine">You scored 0 out of 5!</p>
+            <p id="summaryMetaLine">Daily Streak: 0 Days &bull; Shows Mastered: 0 / 20</p>
+            <div class="summary-actions">
+              <button class="btn btn-orange" id="playAnotherBtn" type="button">Play Another Daily Mix</button>
+              <button class="btn btn-gold" id="goGuideBtn" type="button">Pick Show in TV Guide</button>
+              <button class="btn btn-green" id="shareProgressBtn" type="button">Share Progress</button>
+            </div>
+            <p id="shareNotice" style="color:var(--avocado); font-size:16px; margin-top:10px;"></p>
+          </div>
+        </section>
+
+        <section class="panel" id="panel-guide">
+          <div class="guide-banner">
+            <span>Select any 1970s series for a 5-question round. Answer all 25 questions to earn its Gold Stamp!</span>
+            <span id="guideMasterCount">Mastered: 0 / 20</span>
+          </div>
+          <div class="shows-grid" id="showsGrid"></div>
+        </section>
+
+        <section class="panel" id="panel-badges">
+          <div class="card">
+            <h2 style="margin-top:0;">Your RetroDial Trophy Case</h2>
+            <p style="font-size:17px; margin-bottom:12px;">Keep your daily streak alive and master all 20 shows (25 questions each) to unlock every badge.</p>
+            <button class="btn btn-green" id="badgeShareBtn" type="button">Share My Stats &amp; Badges</button>
+            <span id="badgeShareMsg" style="margin-left:10px; font-weight:800; color:var(--avocado);"></span>
+            <div class="badges-grid" id="badgesGrid"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="panel-community">
+          <div class="card">
+            <h2 style="margin-top:0;">Submit a 1970s TV Fan Fact</h2>
+            <form id="factForm">
+              <div class="form-group">
+                <label for="factShow">Show Name</label>
+                <input type="text" id="factShow" placeholder="e.g., M*A*S*H or Columbo" required />
+              </div>
+              <div class="form-group">
+                <label for="factText">Behind-the-Scenes Trivia Fact</label>
+                <textarea id="factText" rows="3" placeholder="Share a verified 1970s TV fact..." required></textarea>
+              </div>
+              <button class="btn btn-orange" type="submit">Save Fan Fact</button>
+            </form>
+            <div class="saved-list" id="savedFactsList"></div>
+          </div>
+
+          <div class="card">
+            <h2 style="margin-top:0;">Suggest Future RetroDial Apps</h2>
+            <form id="ideaForm">
+              <div class="form-group">
+                <label for="ideaTitle">App Idea or Decade / Theme</label>
+                <input type="text" id="ideaTitle" placeholder="e.g., Classic 80's Sitcoms or 70's Game Shows" required />
+              </div>
+              <div class="form-group">
+                <label for="ideaNotes">Features You'd Love to See</label>
+                <textarea id="ideaNotes" rows="2" placeholder="Tell RetroDial Interactive what to build next..."></textarea>
+              </div>
+              <button class="btn btn-gold" type="submit">Submit App Idea</button>
+            </form>
+            <div class="saved-list" id="savedIdeasList"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="panel-adfree">
+          <div class="card" style="text-align:center;">
+            <h2 style="margin-top:0; font-size:26px;">Upgrade to Ad-Free Lifetime ($2.99)</h2>
+            <p style="font-size:18px; max-width:600px; margin:0 auto 18px; line-height:1.5;">
+              Enjoy uninterrupted 1970s TV trivia with zero bottom sponsor banners and support independent trivia development from <strong>RetroDial Interactive</strong>.
+            </p>
+            <button class="btn btn-gold" id="unlockAdFreeBtn" type="button" style="font-size:19px; padding:14px 24px;">
+              Unlock Lifetime Ad-Free &mdash; $2.99
+            </button>
+            <p id="adFreeStatus" style="font-size:17px; font-weight:800; margin-top:14px; color:var(--avocado);"></p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="tv-footer">
+        RetroDial Interactive &bull; Classic 70's TV Trivia &bull; Support &amp; Web Address Coming Soon<br />
+        As an Amazon Associate, RetroDial Interactive may earn from qualifying purchases.
+      </footer>
+    </div>
+  </div>
+</div>
+
+<div class="ad-banner" id="adBanner">
+  <span>SPONSOR BREAK: Classic 70's Complete Series DVD Box Sets &amp; Retro Collectibles</span>
+  <button class="btn btn-gold" id="bannerRemoveAdsBtn" type="button" style="padding:6px 12px; font-size:14px;">Remove Ads ($2.99)</button>
+</div>
+
+<script src="icons.js"></script>
+<script src="signoff.js"></script>
+<script>
+(function() {
+  var AMAZON_TAG = "retrodial-20";
+  var STORAGE_KEY = "retrodial_70s_tv_state_v4";
+
+  var state = {
+    manifest: [],
+    showsCache: {},
+    mode: "daily",
+    activeShowId: null,
+    roundQuestions: [],
+    currentIndex: 0,
+    roundScore: 0,
+    hintsLeft: 2,
+    answeredCurrent: false,
+    dialIndex: 0,
+    soundOn: true,
+    adFree: false,
+    score: 0,
+    streak: 0,
+    lastPlayDate: "",
+    roundsPlayed: 0,
+    perfectRounds: 0,
+    answeredByShow: {},
+    masteredShows: {},
+    fanFacts: [],
+    appIdeas: []
+  };
+
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        var saved = JSON.parse(raw);
+        if (typeof saved.soundOn === "boolean") state.soundOn = saved.soundOn;
+        if (typeof saved.adFree === "boolean") state.adFree = saved.adFree;
+        if (typeof saved.score === "number") state.score = saved.score;
+        if (typeof saved.streak === "number") state.streak = saved.streak;
+        if (typeof saved.lastPlayDate === "string") state.lastPlayDate = saved.lastPlayDate;
+        if (typeof saved.roundsPlayed === "number") state.roundsPlayed = saved.roundsPlayed;
+        if (typeof saved.perfectRounds === "number") state.perfectRounds = saved.perfectRounds;
+        if (saved.answeredByShow && typeof saved.answeredByShow === "object") state.answeredByShow = saved.answeredByShow;
+        if (saved.masteredShows && typeof saved.masteredShows === "object") state.masteredShows = saved.masteredShows;
+        if (Array.isArray(saved.fanFacts)) state.fanFacts = saved.fanFacts;
+        if (Array.isArray(saved.appIdeas)) state.appIdeas = saved.appIdeas;
+      }
+    } catch (e) {}
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        soundOn: state.soundOn,
+        adFree: state.adFree,
+        score: state.score,
+        streak: state.streak,
+        lastPlayDate: state.lastPlayDate,
+        roundsPlayed: state.roundsPlayed,
+        perfectRounds: state.perfectRounds,
+        answeredByShow: state.answeredByShow,
+        masteredShows: state.masteredShows,
+        fanFacts: state.fanFacts,
+        appIdeas: state.appIdeas
+      }));
+    } catch (e) {}
+  }
+
+  function playTone(freq, duration, type) {
+    if (!state.soundOn) return;
+    try {
+      var AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      if (!window._retroCtx) window._retroCtx = new AudioCtx();
+      var ctx = window._retroCtx;
+      if (ctx.state === "suspended") ctx.resume();
+      var osc = ctx.createOscillator();
+      var gain = ctx.createGain();
+      osc.type = type || "triangle";
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.08, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + duration);
+    } catch (e) {}
+  }
+
+  function getRank(pts) {
+    if (pts >= 2500) return "Network Mogul";
+    if (pts >= 1500) return "Prime-Time Legend";
+    if (pts >= 800) return "TV Guide Editor";
+    if (pts >= 300) return "Rerun Regular";
+    return "Couch Potato";
+  }
+
+  function getMasteredCount() {
+    var count = 0;
+    for (var i = 0; i < state.manifest.length; i++) {
+      var id = state.manifest[i].id;
+      var ans = state.answeredByShow[id] || [];
+      if (state.masteredShows[id] || ans.length >= 25) count++;
+    }
+    return count;
+  }
+
+  function updateHeaderStats() {
+    var masteredCount = getMasteredCount();
+    var totalShows = state.manifest.length || 20;
+    document.getElementById("statStreak").textContent = state.streak + (state.streak === 1 ? " Day" : " Days");
+    document.getElementById("statScore").textContent = state.score + " Pts";
+    document.getElementById("statRank").textContent = getRank(state.score);
+    document.getElementById("statMastered").textContent = masteredCount + " / " + totalShows;
+
+    var guideCountEl = document.getElementById("guideMasterCount");
+    if (guideCountEl) guideCountEl.textContent = "Mastered: " + masteredCount + " / " + totalShows;
+
+    var soundBtn = document.getElementById("soundToggleBtn");
+    soundBtn.textContent = state.soundOn ? "TV Sound: ON" : "TV Sound: OFF";
+    soundBtn.classList.toggle("off", !state.soundOn);
+
+    var adBanner = document.getElementById("adBanner");
+    adBanner.classList.toggle("hidden", state.adFree);
+
+    var adStatus = document.getElementById("adFreeStatus");
+    if (adStatus) {
+      adStatus.textContent = state.adFree ? "Lifetime Ad-Free Active! Thank you for supporting RetroDial Interactive." : "";
+    }
+  }
+
+  function updateDialDisplay(specificShowId) {
+    var dial = document.getElementById("channelDial");
+    var tag = document.getElementById("channelTag");
+    if (!state.manifest.length) return;
+
+    var idx = state.dialIndex % state.manifest.length;
+    if (specificShowId) {
+      for (var i = 0; i < state.manifest.length; i++) {
+        if (state.manifest[i].id === specificShowId) {
+          idx = i;
+          state.dialIndex = i;
+          break;
+        }
+      }
+    }
+    var item = state.manifest[idx];
+    tag.textContent = "CH " + (idx + 2);
+
+    if (window.RETRO_SHOW_ICONS && window.RETRO_SHOW_ICONS[item.id]) {
+      dial.innerHTML = window.RETRO_SHOW_ICONS[item.id];
+    } else if (typeof window.getRetroShowIcon === "function") {
+      dial.innerHTML = window.getRetroShowIcon(item.id);
+    } else {
+      dial.textContent = "CH " + (idx + 2);
+    }
+  }
+
+  function switchTab(tabName) {
+    playTone(520, 0.06, "square");
+    var btns = document.querySelectorAll(".tab-btn");
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle("active", btns[i].getAttribute("data-tab") === tabName);
+    }
+    var panels = document.querySelectorAll(".panel");
+    for (var j = 0; j < panels.length; j++) {
+      panels[j].classList.toggle("active", panels[j].id === "panel-" + tabName);
+    }
+    if (tabName === "guide") renderTVGuide();
+    if (tabName === "badges") renderBadges();
+    if (tabName === "community") renderCommunity();
+  }
+
+  function fetchShowData(showMeta) {
+    if (state.showsCache[showMeta.id]) {
+      return Promise.resolve(state.showsCache[showMeta.id]);
+    }
+    return fetch("data/" + showMeta.file)
+      .then(function(res) {
+        if (!res.ok) throw new Error("Failed to load " + showMeta.file);
+        return res.json();
+      })
+      .then(function(data) {
+        state.showsCache[showMeta.id] = data;
+        return data;
+      });
+  }
+
+  function shuffleArray(arr) {
+    var copy = arr.slice();
+    for (var i = copy.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = copy[i];
+      copy[i] = copy[j];
+      copy[j] = tmp;
+    }
+    return copy;
+  }
+
+  function pickQuestionForShow(showMeta, showData) {
+    var answered = state.answeredByShow[showMeta.id] || [];
+    var pool = [];
+    for (var i = 0; i < showData.questions.length; i++) {
+      if (answered.indexOf(i) === -1) {
+        pool.push({ index: i, item: showData.questions[i] });
+      }
+    }
+    if (!pool.length) {
+      for (var k = 0; k < showData.questions.length; k++) {
+        pool.push({ index: k, item: showData.questions[k] });
+      }
+    }
+    var chosen = pool[Math.floor(Math.random() * pool.length)];
+    return buildQuestionObj(showMeta, showData, chosen.index, chosen.item);
+  }
+
+  function buildQuestionObj(showMeta, showData, qIndex, rawQ) {
+    var correctText = rawQ.a[rawQ.correct];
+    var shuffledOptions = shuffleArray(rawQ.a);
+    var newCorrectIndex = shuffledOptions.indexOf(correctText);
+    return {
+      showId: showMeta.id,
+      showTitle: showData.show || showMeta.title,
+      amazonQuery: showData.amazonQuery || showMeta.amazonQuery || (showMeta.title + " complete series DVD"),
+      qIndex: qIndex,
+      q: rawQ.q,
+      options: shuffledOptions,
+      correctIndex: newCorrectIndex,
+      fact: rawQ.fact || ""
+    };
+  }
+
+  function startDailyMix() {
+    state.mode = "daily";
+    state.activeShowId = null;
+    document.getElementById("quizCard").style.display = "block";
+    document.getElementById("summaryCard").style.display = "none";
+    document.getElementById("qCounter").textContent = "Tuning Daily Mix...";
+    document.getElementById("qText").textContent = "Loading 5 classic 1970s shows...";
+    document.getElementById("optionsList").innerHTML = "";
+    document.getElementById("feedbackBox").style.display = "none";
+
+    var pickedShows = shuffleArray(state.manifest).slice(0, 5);
+    Promise.all(pickedShows.map(function(m) { return fetchShowData(m); }))
+      .then(function(datas) {
+        var qs = [];
+        for (var i = 0; i < pickedShows.length; i++) {
+          qs.push(pickQuestionForShow(pickedShows[i], datas[i]));
+        }
+        state.roundQuestions = qs;
+        state.currentIndex = 0;
+        state.roundScore = 0;
+        state.hintsLeft = 2;
+        renderCurrentQuestion();
+      })
+      .catch(function(err) {
+        document.getElementById("qText").textContent = "Error loading broadcast: " + err.message;
+      });
+  }
+
+  function startSingleShow(showMeta) {
+    state.mode = "show";
+    state.activeShowId = showMeta.id;
+    switchTab("quiz");
+    document.getElementById("quizCard").style.display = "block";
+    document.getElementById("summaryCard").style.display = "none";
+    document.getElementById("qCounter").textContent = "Tuning Channel...";
+    document.getElementById("qText").textContent = "Loading " + showMeta.title + "...";
+    document.getElementById("optionsList").innerHTML = "";
+    document.getElementById("feedbackBox").style.display = "none";
+
+    fetchShowData(showMeta)
+      .then(function(showData) {
+        var answered = state.answeredByShow[showMeta.id] || [];
+        var unanswered = [];
+        var all = [];
+        for (var i = 0; i < showData.questions.length; i++) {
+          var pair = { index: i, item: showData.questions[i] };
+          all.push(pair);
+          if (answered.indexOf(i) === -1) unanswered.push(pair);
+        }
+        var chosenPairs = shuffleArray(unanswered).slice(0, 5);
+        if (chosenPairs.length < 5) {
+          var remaining = shuffleArray(all);
+          for (var r = 0; r < remaining.length && chosenPairs.length < 5; r++) {
+            var exists = false;
+            for (var c = 0; c < chosenPairs.length; c++) {
+              if (chosenPairs[c].index === remaining[r].index) exists = true;
+            }
+            if (!exists) chosenPairs.push(remaining[r]);
+          }
+        }
+        state.roundQuestions = chosenPairs.map(function(p) {
+          return buildQuestionObj(showMeta, showData, p.index, p.item);
+        });
+        state.currentIndex = 0;
+        state.roundScore = 0;
+        state.hintsLeft = 2;
+        renderCurrentQuestion();
+      })
+      .catch(function(err) {
+        document.getElementById("qText").textContent = "Error loading show: " + err.message;
+      });
+  }
+
+  function renderCurrentQuestion() {
+    var qObj = state.roundQuestions[state.currentIndex];
+    if (!qObj) return;
+
+    state.answeredCurrent = false;
+    updateDialDisplay(qObj.showId);
+
+    var modeLabel = state.mode === "daily" ? "Daily Mix" : qObj.showTitle;
+    document.getElementById("qCounter").textContent = modeLabel + " - Question " + (state.currentIndex + 1) + " of " + state.roundQuestions.length;
+    document.getElementById("qShowBadge").textContent = qObj.showTitle;
+    document.getElementById("qText").textContent = qObj.q;
+
+    var hintBtn = document.getElementById("hintBtn");
+    hintBtn.disabled = state.hintsLeft <= 0;
+    hintBtn.textContent = "Use 50/50 Hint (" + state.hintsLeft + " Left)";
+
+    var fb = document.getElementById("feedbackBox");
+    fb.style.display = "none";
+    fb.className = "feedback-box";
+
+    var list = document.getElementById("optionsList");
+    list.innerHTML = "";
+    var letters = ["A", "B", "C", "D"];
+
+    for (var i = 0; i < qObj.options.length; i++) {
+      (function(optIdx) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "opt-btn";
+        btn.setAttribute("data-idx", optIdx);
+        btn.innerHTML = '<span class="opt-letter">' + letters[optIdx] + '</span><span>' + escapeHtml(qObj.options[optIdx]) + '</span>';
+        btn.addEventListener("click", function() {
+          handleAnswer(optIdx);
+        });
+        list.appendChild(btn);
+      })(i);
+    }
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function useHint() {
+    if (state.answeredCurrent || state.hintsLeft <= 0) return;
+    var qObj = state.roundQuestions[state.currentIndex];
+    var btns = document.querySelectorAll("#optionsList .opt-btn");
+    var wrongBtns = [];
+    for (var i = 0; i < btns.length; i++) {
+      var idx = parseInt(btns[i].getAttribute("data-idx"), 10);
+      if (idx !== qObj.correctIndex && !btns[i].disabled) {
+        wrongBtns.push(btns[i]);
+      }
+    }
+    if (wrongBtns.length < 2) return;
+    playTone(660, 0.08, "triangle");
+    state.hintsLeft--;
+    var toHide = shuffleArray(wrongBtns).slice(0, 2);
+    for (var j = 0; j < toHide.length; j++) {
+      toHide[j].disabled = true;
+      toHide[j].classList.add("eliminated");
+    }
+    var hintBtn = document.getElementById("hintBtn");
+    hintBtn.disabled = true;
+    hintBtn.textContent = "Use 50/50 Hint (" + state.hintsLeft + " Left)";
+  }
+
+  function handleAnswer(selectedIdx) {
+    if (state.answeredCurrent) return;
+    state.answeredCurrent = true;
+
+    var qObj = state.roundQuestions[state.currentIndex];
+    var isRight = selectedIdx === qObj.correctIndex;
+    var btns = document.querySelectorAll("#optionsList .opt-btn");
+
+    for (var i = 0; i < btns.length; i++) {
+      var idx = parseInt(btns[i].getAttribute("data-idx"), 10);
+      btns[i].disabled = true;
+      if (idx === qObj.correctIndex) btns[i].classList.add("correct");
+      if (idx === selectedIdx && !isRight) btns[i].classList.add("wrong");
+    }
+
+    document.getElementById("hintBtn").disabled = true;
+
+    if (!state.answeredByShow[qObj.showId]) state.answeredByShow[qObj.showId] = [];
+    var newlyMastered = false;
+    if (state.answeredByShow[qObj.showId].indexOf(qObj.qIndex) === -1) {
+      state.answeredByShow[qObj.showId].push(qObj.qIndex);
+      if (state.answeredByShow[qObj.showId].length >= 25 && !state.masteredShows[qObj.showId]) {
+        state.masteredShows[qObj.showId] = true;
+        state.score += 100;
+        newlyMastered = true;
+      }
+    }
+
+    if (isRight) {
+      state.roundScore++;
+      state.score += 20;
+      playTone(587.33, 0.12, "triangle");
+      setTimeout(function() { playTone(880, 0.22, "triangle"); }, 110);
+    } else {
+      playTone(165, 0.3, "sawtooth");
+    }
+
+    saveState();
+    updateHeaderStats();
+
+    var amazonUrl = "https://www.amazon.com/s?k=" + encodeURIComponent(qObj.amazonQuery) + "&tag=" + encodeURIComponent(AMAZON_TAG);
+    var isLast = state.currentIndex >= state.roundQuestions.length - 1;
+    var nextLabel = isLast ? "Finish Broadcast" : "Next Question >>";
+
+    var fb = document.getElementById("feedbackBox");
+    fb.style.display = "block";
+    fb.className = "feedback-box " + (isRight ? "right" : "wrong");
+
+    var masteryNote = newlyMastered
+      ? '<p style="font-weight:900; color:#9c5c00; margin:0 0 10px;">GOLD STAMP UNLOCKED! You mastered all 25 questions for ' + escapeHtml(qObj.showTitle) + ' (+100 Bonus Pts)!</p>'
+      : '';
+
+    fb.innerHTML =
+      '<div class="feedback-title">' + (isRight ? "Correct! +20 Pts" : "Not Quite! Correct Answer: " + escapeHtml(qObj.options[qObj.correctIndex])) + '</div>' +
+      masteryNote +
+      '<p class="feedback-fact">' + escapeHtml(qObj.fact) + '</p>' +
+      '<div class="action-row">' +
+        '<button class="btn btn-orange" id="nextQuestionBtn" type="button">' + nextLabel + '</button>' +
+        '<a class="btn btn-outline" href="' + amazonUrl + '" target="_blank" rel="noopener noreferrer">Shop ' + escapeHtml(qObj.showTitle) + ' on Amazon</a>' +
+      '</div>';
+
+    document.getElementById("nextQuestionBtn").addEventListener("click", function() {
+      if (isLast) {
+        finishRound();
+      } else {
+        state.currentIndex++;
+        renderCurrentQuestion();
+      }
+    });
+  }
+
+  function finishRound() {
+    state.roundsPlayed++;
+    if (state.roundScore === state.roundQuestions.length) {
+      state.perfectRounds++;
+    }
+
+    var today = new Date().toISOString().slice(0, 10);
+    if (state.lastPlayDate !== today) {
+      var yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+      if (state.lastPlayDate === yesterday) {
+        state.streak++;
+      } else {
+        state.streak = 1;
+      }
+      state.lastPlayDate = today;
+    }
+
+    saveState();
+    updateHeaderStats();
+
+    var revealSummary = function() {
+      document.getElementById("quizCard").style.display = "none";
+      var summary = document.getElementById("summaryCard");
+      summary.style.display = "block";
+      var heading = state.mode === "daily" ? "Daily Broadcast Complete!" : "Show Broadcast Complete!";
+      document.getElementById("summaryHeading").textContent = heading;
+      document.getElementById("summaryScoreLine").textContent =
+        "You scored " + state.roundScore + " out of " + state.roundQuestions.length + " (" + (state.roundScore * 20) + " Pts)!";
+      document.getElementById("summaryMetaLine").textContent =
+        "Daily Streak: " + state.streak + (state.streak === 1 ? " Day" : " Days") +
+        " | Shows Mastered: " + getMasteredCount() + " / " + (state.manifest.length || 20);
+      document.getElementById("shareNotice").textContent = "";
+    };
+
+    if (typeof window.triggerRetroSignOff === "function") {
+      window.triggerRetroSignOff({
+        soundEnabled: state.soundOn,
+        onComplete: revealSummary
+      });
+    } else if (window.RetroSignOff && typeof window.RetroSignOff.start === "function") {
+      window.RetroSignOff.start({
+        soundEnabled: state.soundOn,
+        onComplete: revealSummary
+      });
+    } else {
+      revealSummary();
+    }
+  }
+
+  function renderTVGuide() {
+    var grid = document.getElementById("showsGrid");
+    grid.innerHTML = "";
+    for (var i = 0; i < state.manifest.length; i++) {
+      (function(idx, showMeta) {
+        var ansCount = (state.answeredByShow[showMeta.id] || []).length;
+        if (ansCount > 25) ansCount = 25;
+        var isMastered = state.masteredShows[showMeta.id] || ansCount >= 25;
+
+        var card = document.createElement("button");
+        card.type = "button";
+        card.className = "show-card" + (isMastered ? " mastered" : "");
+        card.innerHTML =
+          '<div><span class="ch-tag">CH ' + (idx + 2) + '</span>' +
+          (isMastered ? '<span class="master-seal">GOLD STAMP</span>' : '') + '</div>' +
+          '<div class="show-card-title">' + escapeHtml(showMeta.title) + '</div>' +
+          '<div class="show-card-prog">' + ansCount + ' / 25 Answered' + (isMastered ? ' (Mastered!)' : '') + '</div>';
+        card.addEventListener("click", function() {
+          startSingleShow(showMeta);
+        });
+        grid.appendChild(card);
+      })(i, state.manifest[i]);
+    }
+  }
+
+  function renderBadges() {
+    var masteredCount = getMasteredCount();
+    var badgeDefs = [
+      { title: "First Broadcast", desc: "Complete your first 5-question round.", earned: state.roundsPlayed >= 1 },
+      { title: "3-Day Prime-Time Streak", desc: "Play Classic 70's TV Trivia 3 days in a row.", earned: state.streak >= 3 },
+      { title: "Perfect 5-for-5", desc: "Score 5 out of 5 in a single broadcast.", earned: state.perfectRounds >= 1 },
+      { title: "First Gold Show Stamp", desc: "Answer all 25 questions for any single show.", earned: masteredCount >= 1 },
+      { title: "5-Show TV Historian", desc: "Earn Gold Stamps on 5 different 1970s shows.", earned: masteredCount >= 5 },
+      { title: "All-20 Network Legend", desc: "Master all 20 shows (500/500 questions).", earned: masteredCount >= 20 },
+      { title: "Trivia Contributor", desc: "Submit a fan fact or future app idea.", earned: (state.fanFacts.length + state.appIdeas.length) >= 1 }
+    ];
+
+    var grid = document.getElementById("badgesGrid");
+    grid.innerHTML = "";
+    for (var i = 0; i < badgeDefs.length; i++) {
+      var b = badgeDefs[i];
+      var div = document.createElement("div");
+      div.className = "badge-card" + (b.earned ? " unlocked" : "");
+      div.innerHTML =
+        '<h4>' + (b.earned ? "[UNLOCKED] " : "[LOCKED] ") + escapeHtml(b.title) + '</h4>' +
+        '<p>' + escapeHtml(b.desc) + '</p>';
+      grid.appendChild(div);
+    }
+  }
+
+  function renderCommunity() {
+    var factsEl = document.getElementById("savedFactsList");
+    if (!state.fanFacts.length) {
+      factsEl.innerHTML = "<p style='color:var(--ink-soft);'>No fan facts submitted yet.</p>";
+    } else {
+      factsEl.innerHTML = "<strong>Your Saved Fan Facts:</strong>" + state.fanFacts.map(function(f) {
+        return '<div class="saved-item"><strong>' + escapeHtml(f.show) + ':</strong> ' + escapeHtml(f.text) + '</div>';
+      }).join("");
+    }
+
+    var ideasEl = document.getElementById("savedIdeasList");
+    if (!state.appIdeas.length) {
+      ideasEl.innerHTML = "<p style='color:var(--ink-soft);'>No app suggestions saved yet.</p>";
+    } else {
+      ideasEl.innerHTML = "<strong>Your Saved App Ideas:</strong>" + state.appIdeas.map(function(it) {
+        return '<div class="saved-item"><strong>' + escapeHtml(it.title) + '</strong>' + (it.notes ? ' &mdash; ' + escapeHtml(it.notes) : '') + '</div>';
+      }).join("");
+    }
+  }
+
+  function shareProgress(targetMsgId) {
+    var text = "Classic 70's TV Trivia (RetroDial Interactive) | Streak: " + state.streak +
+      " Days | Score: " + state.score + " Pts | Rank: " + getRank(state.score) +
+      " | Shows Mastered: " + getMasteredCount() + "/20";
+    var msgEl = document.getElementById(targetMsgId);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function() {
+        msgEl.textContent = "Progress copied to clipboard!";
+      }).catch(function() {
+        msgEl.textContent = text;
+      });
+    } else {
+      msgEl.textContent = text;
+    }
+  }
+
+  function bindEvents() {
+    var tabBtns = document.querySelectorAll(".tab-btn");
+    for (var i = 0; i < tabBtns.length; i++) {
+      (function(btn) {
+        btn.addEventListener("click", function() {
+          switchTab(btn.getAttribute("data-tab"));
+        });
+      })(tabBtns[i]);
+    }
+
+    document.getElementById("soundToggleBtn").addEventListener("click", function() {
+      state.soundOn = !state.soundOn;
+      saveState();
+      updateHeaderStats();
+      if (state.soundOn) playTone(660, 0.08, "triangle");
+    });
+
+    document.getElementById("channelDial").addEventListener("click", function() {
+      playTone(280, 0.05, "square");
+      state.dialIndex++;
+      updateDialDisplay();
+    });
+
+    document.getElementById("hintBtn").addEventListener("click", useHint);
+
+    document.getElementById("playAnotherBtn").addEventListener("click", function() {
+      startDailyMix();
+    });
+
+    document.getElementById("goGuideBtn").addEventListener("click", function() {
+      switchTab("guide");
+    });
+
+    document.getElementById("shareProgressBtn").addEventListener("click", function() {
+      shareProgress("shareNotice");
+    });
+
+    document.getElementById("badgeShareBtn").addEventListener("click", function() {
+      shareProgress("badgeShareMsg");
+    });
+
+    document.getElementById("bannerRemoveAdsBtn").addEventListener("click", function() {
+      switchTab("adfree");
+    });
+
+    document.getElementById("unlockAdFreeBtn").addEventListener("click", function() {
+      state.adFree = true;
+      saveState();
+      updateHeaderStats();
+    });
+
+    document.getElementById("factForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      var show = document.getElementById("factShow").value.trim();
+      var text = document.getElementById("factText").value.trim();
+      if (!show || !text) return;
+      state.fanFacts.unshift({ show: show, text: text });
+      saveState();
+      document.getElementById("factForm").reset();
+      renderCommunity();
+    });
+
+    document.getElementById("ideaForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      var title = document.getElementById("ideaTitle").value.trim();
+      var notes = document.getElementById("ideaNotes").value.trim();
+      if (!title) return;
+      state.appIdeas.unshift({ title: title, notes: notes });
+      saveState();
+      document.getElementById("ideaForm").reset();
+      renderCommunity();
+    });
+  }
+
+  function initApp() {
+    loadState();
+    bindEvents();
+    updateHeaderStats();
+
+    fetch("data/manifest.json")
+      .then(function(res) {
+        if (!res.ok) throw new Error("Could not load data/manifest.json");
+        return res.json();
+      })
+      .then(function(manifestData) {
+        state.manifest = Array.isArray(manifestData) ? manifestData : (manifestData.shows || []);
+        updateHeaderStats();
+        updateDialDisplay();
+        setInterval(function() {
+          if (state.mode === "daily") {
+            state.dialIndex++;
+            updateDialDisplay();
+          }
+        }, 4500);
+        startDailyMix();
+      })
+      .catch(function(err) {
+        document.getElementById("qCounter").textContent = "Broadcast Error";
+        document.getElementById("qText").textContent = "Unable to load show files: " + err.message;
+      });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initApp);
+  } else {
+    initApp();
+  }
+})();
+</script>
+</body>
+</html>

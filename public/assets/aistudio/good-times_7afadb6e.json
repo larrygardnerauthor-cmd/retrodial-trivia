@@ -1,0 +1,282 @@
+{
+  "id": "good-times",
+  "title": "Good Times",
+  "amazonQuery": "Good Times Complete Series DVD",
+  "questions": [
+    {
+      "question": "In what Chicago housing project was 'Good Times' set?",
+      "options": [
+        "Cabrini-Green",
+        "Robert Taylor Homes",
+        "Stateway Gardens",
+        "Ida B. Wells Homes"
+      ],
+      "correctIndex": 0,
+      "fact": "Although never named directly in dialogue, the opening credits clearly show Chicago's Cabrini-Green housing complex."
+    },
+    {
+      "question": "What was J.J. Evans' famous catchphrase on 'Good Times'?",
+      "options": [
+        "Dy-no-mite!",
+        "Whatchoo talkin' 'bout?",
+        "Kiss my grits!",
+        "Hey, hey, hey!"
+      ],
+      "correctIndex": 0,
+      "fact": "Jimmie Walker's catchphrase 'Dy-no-mite!' became one of the most famous slogans of 1970s television."
+    },
+    {
+      "question": "Before getting her own spinoff 'Good Times', what show did Florida Evans appear on?",
+      "options": [
+        "Maude",
+        "All in the Family",
+        "The Jeffersons",
+        "Sanford and Son"
+      ],
+      "correctIndex": 0,
+      "fact": "Esther Rolle played Florida Evans as Maude Findlay's housekeeper on 'Maude' before starring in 'Good Times'."
+    },
+    {
+      "question": "What was James Evans' middle name, which was also his youngest son's first name?",
+      "options": [
+        "Michael",
+        "Keith",
+        "Nathan",
+        "Bookman"
+      ],
+      "correctIndex": 0,
+      "fact": "James Evans' youngest son was named Michael, known affectionately as the 'militant midget' by his father."
+    },
+    {
+      "question": "What was the name of the Evans family's sarcastic building superintendent?",
+      "options": [
+        "Nathan Bookman",
+        "Willona Woods",
+        "Carl Dixon",
+        "Ned the Wino"
+      ],
+      "correctIndex": 0,
+      "fact": "Johnny Brown played building superintendent Nathan Bookman, whom J.J. frequently teased with nicknames like 'Buffalo Butt'."
+    },
+    {
+      "question": "What was the name of the Evans family's close friend and upstairs neighbor?",
+      "options": [
+        "Willona Woods",
+        "Louise Jefferson",
+        "Helen Willis",
+        "Shirley Wilson"
+      ],
+      "correctIndex": 0,
+      "fact": "Ja'Net DuBois played Willona Woods, the stylish boutique buyer and best friend to Florida Evans."
+    },
+    {
+      "question": "Which future pop superstar joined the cast in Season 5 as Willona's adopted daughter Penny?",
+      "options": [
+        "Janet Jackson",
+        "La Toya Jackson",
+        "Brandy Norwood",
+        "Whitney Houston"
+      ],
+      "correctIndex": 0,
+      "fact": "Janet Jackson joined the series in 1977 playing Millicent 'Penny' Gordon, an abused child adopted by Willona."
+    },
+    {
+      "question": "What was J.J. Evans' primary artistic talent and career aspiration?",
+      "options": [
+        "Painting",
+        "Stand-up comedy",
+        "Saxophone",
+        "Photography"
+      ],
+      "correctIndex": 0,
+      "fact": "J.J. was a gifted painter whose artwork—including the famous 'Black Jesus' painting—was actually created by artist Ernie Barnes."
+    },
+    {
+      "question": "Which Evans child aspired to become a Supreme Court Justice?",
+      "options": [
+        "Michael",
+        "Thelma",
+        "J.J.",
+        "Keith"
+      ],
+      "correctIndex": 0,
+      "fact": "Ralph Carter played Michael Evans, the socially conscious youngest sibling who dreamed of becoming a judge."
+    },
+    {
+      "question": "What profession did Thelma Evans pursue during the later seasons of the show?",
+      "options": [
+        "Dancer and actress",
+        "Nurse",
+        "Schoolteacher",
+        "Fashion designer"
+      ],
+      "correctIndex": 0,
+      "fact": "BernNadette Stanis played Thelma, who pursued a career in dance and theater before marrying Keith Anderson."
+    },
+    {
+      "question": "In what city did James Evans die in a car accident between Seasons 3 and 4?",
+      "options": [
+        "Mississippi",
+        "Detroit",
+        "Atlanta",
+        "St. Louis"
+      ],
+      "correctIndex": 0,
+      "fact": "James Evans died in an automobile accident in Mississippi while traveling to start a new job."
+    },
+    {
+      "question": "What famous two-word exclamation did Florida Evans shout after learning of James' death?",
+      "options": [
+        "Damn, damn, damn!",
+        "No, no, no!",
+        "Lord have mercy!",
+        "Why, why, why!"
+      ],
+      "correctIndex": 0,
+      "fact": "Esther Rolle's emotional smashing of the punch bowl while crying 'Damn, damn, damn!' is one of TV's most memorable dramatic moments."
+    },
+    {
+      "question": "Who was the professional football player that Thelma Evans married in Season 6?",
+      "options": [
+        "Keith Anderson",
+        "Carl Dixon",
+        "Monty",
+        "Lenny"
+      ],
+      "correctIndex": 0,
+      "fact": "Ben Powers played Keith Anderson, a Chicago Bears draft pick who suffered a knee injury at their wedding reception."
+    },
+    {
+      "question": "What was J.J. Evans' full first and middle name?",
+      "options": [
+        "James Junior",
+        "Jeremiah Joseph",
+        "Jonathan James",
+        "Jeffrey Jerome"
+      ],
+      "correctIndex": 0,
+      "fact": "J.J. stood for James Junior, named after his father James Evans Sr."
+    },
+    {
+      "question": "Who was the atheist shop owner whom Florida Evans married at the end of Season 4?",
+      "options": [
+        "Carl Dixon",
+        "Henry Evans",
+        "Alderman Davis",
+        "Sweet Daddy Williams"
+      ],
+      "correctIndex": 0,
+      "fact": "Moses Gunn played Carl Dixon, whom Florida married before moving to Arizona for Season 5."
+    },
+    {
+      "question": "Who co-created 'Good Times' alongside Eric Monte?",
+      "options": [
+        "Mike Evans",
+        "Norman Lear",
+        "Bud Yorkin",
+        "Larry Gelbart"
+      ],
+      "correctIndex": 0,
+      "fact": "Actor Mike Evans—who originally played Lionel Jefferson on 'All in the Family'—co-created 'Good Times' with Eric Monte."
+    },
+    {
+      "question": "What was the name of the local loan shark and hustler who occasionally crossed paths with the Evans family?",
+      "options": [
+        "Sweet Daddy Williams",
+        "Huggy Bear",
+        "Rollin' Stone",
+        "Big Daddy"
+      ],
+      "correctIndex": 0,
+      "fact": "Theodore Wilson played the flashy, sharp-dressed Sweet Daddy Williams."
+    },
+    {
+      "question": "What painting by Ernie Barnes appeared in the 'Good Times' opening credits and on the Evans' wall?",
+      "options": [
+        "The Sugar Shack",
+        "Black Jesus",
+        "High Aspirations",
+        "The Graduate"
+      ],
+      "correctIndex": 0,
+      "fact": "Ernie Barnes' iconic painting 'The Sugar Shack' was featured in the closing credits and later on Marvin Gaye's 'I Want You' album cover."
+    },
+    {
+      "question": "What corrupt local politician frequently tried to exploit the Evans family for votes?",
+      "options": [
+        "Alderman Fred Davis",
+        "Councilman Jackson",
+        "Mayor Daley",
+        "Senator Brooks"
+      ],
+      "correctIndex": 0,
+      "fact": "Albert Reed Jr. played the opportunistic Alderman Fred C. Davis."
+    },
+    {
+      "question": "Which cast member returned to 'Good Times' for its sixth and final season after leaving for Season 5?",
+      "options": [
+        "Esther Rolle",
+        "John Amos",
+        "Jimmie Walker",
+        "Ja'Net DuBois"
+      ],
+      "correctIndex": 0,
+      "fact": "Esther Rolle returned as Florida Evans in the Season 6 premiere after creative disagreements were resolved."
+    },
+    {
+      "question": "What network aired 'Good Times' from 1974 to 1979?",
+      "options": [
+        "CBS",
+        "NBC",
+        "ABC",
+        "PBS"
+      ],
+      "correctIndex": 0,
+      "fact": "'Good Times' ran for six seasons and 133 episodes on CBS."
+    },
+    {
+      "question": "What was the title of the Season 1 episode where the family debates the authenticity of a religious portrait J.J. painted?",
+      "options": [
+        "Black Jesus",
+        "The Miracle",
+        "Sunday Dinner",
+        "Faith and Art"
+      ],
+      "correctIndex": 0,
+      "fact": "In 'Black Jesus', J.J. uses neighborhood wino Ned as his model for a portrait of Jesus that brings unexpected good luck."
+    },
+    {
+      "question": "What job did Willona Woods hold at a department store/boutique?",
+      "options": [
+        "Head buyer",
+        "Store manager",
+        "Window dresser",
+        "Cosmetics clerk"
+      ],
+      "correctIndex": 0,
+      "fact": "Willona worked her way up to become a successful boutique buyer."
+    },
+    {
+      "question": "What was the name of James Evans' father, played by Richard Ward?",
+      "options": [
+        "Henry Evans",
+        "George Evans",
+        "Samuel Evans",
+        "Walter Evans"
+      ],
+      "correctIndex": 0,
+      "fact": "Henry Evans reconciled with James after years of estrangement and later moved to Chicago with his companion Lena."
+    },
+    {
+      "question": "In the series finale, where does the Evans family prepare to move after Keith re-signs with the Chicago Bears?",
+      "options": [
+        "A luxury apartment in the Gold Coast",
+        "Suburban Evanston",
+        "Beverly Hills",
+        "Atlanta, Georgia"
+      ],
+      "correctIndex": 0,
+      "fact": "In the happy series finale, Keith's new Bears contract allows the family to move into a luxury apartment building—where Willona also moves in downstairs."
+    }
+  ]
+}
