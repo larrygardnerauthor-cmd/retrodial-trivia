@@ -1,4 +1,1 @@
-# Authorized Digital Sellers (ads.txt) for retrodialinteractive.com
-# Once your ad network (such as Google AdSense) approves your site,
-# paste your publisher line below, for example:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-6213867860176395, DIRECT, f08c47fec0942fa0
