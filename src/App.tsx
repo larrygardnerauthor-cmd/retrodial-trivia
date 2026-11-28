@@ -417,16 +417,45 @@ function RotaryChannelKnob({
 
 export default function App() {
   const [persisted, setPersisted] = useState<PersistedState>(() => loadPersistedState());
-  const [activeTab, setActiveTab] = useState<TabName>('quiz');
-  const [mode, setMode] = useState<BroadcastMode>('daily');
-  const [modeLabel, setModeLabel] = useState<string>('Daily Mix');
+  const [initialRoute] = useState(() => {
+    const params = new URLSearchParams(window.location.search);
+    const requestedShowId = params.get('show');
+    const requestedTab = params.get('tab');
+    const matchedShow = requestedShowId
+      ? SHOWS_MANIFEST.find((s) => s.id === requestedShowId) || null
+      : null;
+    const validTab: TabName =
+      requestedTab === 'guide' ||
+      requestedTab === 'badges' ||
+      requestedTab === 'community' ||
+      requestedTab === 'adfree'
+        ? requestedTab
+        : 'quiz';
+    return {matchedShow, validTab};
+  });
+  const [activeTab, setActiveTab] = useState<TabName>(() =>
+    initialRoute.matchedShow ? 'quiz' : initialRoute.validTab
+  );
+  const [mode, setMode] = useState<BroadcastMode>(() =>
+    initialRoute.matchedShow ? 'show' : 'daily'
+  );
+  const [modeLabel, setModeLabel] = useState<string>(() =>
+    initialRoute.matchedShow ? initialRoute.matchedShow.title : 'Daily Mix'
+  );
+  const [activeShowId, setActiveShowId] = useState<string | null>(() =>
+    initialRoute.matchedShow ? initialRoute.matchedShow.id : null
+  );
   const [timedMode, setTimedMode] = useState<boolean>(false);
   const [timeLeft, setTimeLeft] = useState<number>(LIGHTNING_SECONDS);
   const [isTimedOut, setIsTimedOut] = useState<boolean>(false);
   const [lastSpeedBonus, setLastSpeedBonus] = useState<number>(0);
-  const [roundQuestions, setRoundQuestions] = useState<ActiveQuestion[]>(() =>
-    createDailyMixRound(loadPersistedState().answeredByShow)
-  );
+  const [roundQuestions, setRoundQuestions] = useState<ActiveQuestion[]>(() => {
+    const saved = loadPersistedState();
+    if (initialRoute.matchedShow) {
+      return createSingleShowRound(initialRoute.matchedShow, saved.answeredByShow);
+    }
+    return createDailyMixRound(saved.answeredByShow);
+  });
   const [roundHistory, setRoundHistory] = useState<RoundHistoryEntry[]>([]);
   const [reviewFilter, setReviewFilter] = useState<'all' | 'missed'>('all');
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -620,6 +649,70 @@ export default function App() {
       setRestoreBusy(false);
     }
   };
+
+  useEffect(() => {
+    const baseUrl = `${window.location.origin}${window.location.pathname}`;
+    let pageTitle = "Classic 70's TV Trivia – 25 Shows & 625 Questions";
+    let pageDescription =
+      'Test your memory across 25 iconic 1970s TV shows and 625 questions with our rotary VHF/UHF dial, spoken announcer, and Daily Mix on RetroDial Interactive.';
+    let canonicalUrl = baseUrl;
+
+    if (activeTab === 'quiz' && mode === 'show' && activeShowId) {
+      const emblem = EMBLEMS_BY_ID[activeShowId];
+      const channelText = emblem ? `${emblem.ch} ` : '';
+      pageTitle = `${modeLabel} Trivia – Classic 70's TV Trivia`;
+      pageDescription = `Test your memory on ${modeLabel} (${channelText}on KRD-70) with 25 classic 1970s TV trivia questions, behind-the-scenes facts, and spoken announcer playback.`;
+      canonicalUrl = `${baseUrl}?show=${encodeURIComponent(activeShowId)}`;
+    } else if (activeTab === 'guide') {
+      pageTitle = "70's TV Guide – All 25 Classic Shows | RetroDial";
+      pageDescription =
+        'Browse all 25 classic 1970s TV trivia channels from All in the Family and M*A*S*H to Taxi and Columbo, plus themed marathon broadcasts.';
+      canonicalUrl = `${baseUrl}?tab=guide`;
+    } else if (activeTab === 'badges') {
+      pageTitle = "Badges & Gold Stamps – Classic 70's TV Trivia";
+    } else if (activeTab === 'community') {
+      pageTitle = "Suggest Fan Facts – Classic 70's TV Trivia";
+    } else if (activeTab === 'adfree') {
+      pageTitle = "Ad-Free Broadcast Pass – Classic 70's TV Trivia";
+    }
+
+    document.title = pageTitle;
+
+    const descMeta = document.querySelector('meta[name="description"]');
+    if (descMeta) {
+      descMeta.setAttribute('content', pageDescription);
+    }
+
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) {
+      ogTitle.setAttribute('content', pageTitle);
+    }
+
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) {
+      ogDesc.setAttribute('content', pageDescription);
+    }
+
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) {
+      ogUrl.setAttribute('content', canonicalUrl);
+    }
+
+    const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twitterTitle) {
+      twitterTitle.setAttribute('content', pageTitle);
+    }
+
+    const twitterDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twitterDesc) {
+      twitterDesc.setAttribute('content', pageDescription);
+    }
+
+    const canonicalLink = document.querySelector('link[rel="canonical"]');
+    if (canonicalLink) {
+      canonicalLink.setAttribute('href', canonicalUrl);
+    }
+  }, [activeShowId, activeTab, mode, modeLabel]);
 
   const triggerChannelFeedback = useCallback((emblem: ShowEmblem) => {
     setChannelFlashKey((prev) => prev + 1);
@@ -896,6 +989,10 @@ export default function App() {
   );
 
   const startDailyMix = useCallback(() => {
+    setActiveShowId(null);
+    if (window.location.search) {
+      window.history.replaceState({}, '', window.location.pathname);
+    }
     resetRoundUi(createDailyMixRound(persisted.answeredByShow), 'daily', 'Daily Mix');
   }, [persisted.answeredByShow, resetRoundUi]);
 
@@ -904,6 +1001,12 @@ export default function App() {
       playDialStaticBurst();
       const emblem = EMBLEMS_BY_ID[showMeta.id];
       if (emblem) triggerChannelFeedback(emblem);
+      setActiveShowId(showMeta.id);
+      window.history.replaceState(
+        {},
+        '',
+        `${window.location.pathname}?show=${encodeURIComponent(showMeta.id)}`
+      );
       resetRoundUi(createSingleShowRound(showMeta, persisted.answeredByShow), 'show', showMeta.title);
     },
     [persisted.answeredByShow, playDialStaticBurst, resetRoundUi, triggerChannelFeedback]
@@ -912,6 +1015,10 @@ export default function App() {
   const startPlaylistRound = useCallback(
     (playlist: BroadcastPlaylist) => {
       playTone(520, 0.06, 'square');
+      setActiveShowId(null);
+      if (window.location.search) {
+        window.history.replaceState({}, '', window.location.pathname);
+      }
       resetRoundUi(
         createPlaylistRound(playlist, persisted.answeredByShow),
         'playlist',
@@ -923,6 +1030,10 @@ export default function App() {
 
   const startFreshReruns = useCallback(() => {
     playTone(520, 0.06, 'square');
+    setActiveShowId(null);
+    if (window.location.search) {
+      window.history.replaceState({}, '', window.location.pathname);
+    }
     resetRoundUi(
       createFreshRerunsRound(persisted.answeredByShow),
       'fresh',
@@ -945,8 +1056,16 @@ export default function App() {
       announcer.stop();
     }
     setActiveTab(tab);
-    if (tab === 'quiz' && (mode !== 'daily' || showSummary)) {
+    if (tab === 'guide') {
+      window.history.replaceState({}, '', `${window.location.pathname}?tab=guide`);
+    } else if (tab === 'quiz' && (mode !== 'daily' || showSummary)) {
+      setActiveShowId(null);
+      if (window.location.search) {
+        window.history.replaceState({}, '', window.location.pathname);
+      }
       resetRoundUi(createDailyMixRound(persisted.answeredByShow), 'daily', 'Daily Mix');
+    } else if (window.location.search && tab !== 'quiz') {
+      window.history.replaceState({}, '', window.location.pathname);
     }
   };
 
