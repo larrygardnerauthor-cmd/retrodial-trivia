@@ -10,7 +10,9 @@ import {
   ExternalLink,
   Lock,
   Mic,
+  QrCode,
   RotateCcw,
+  Share2,
   Sparkles,
   Square,
   Tv,
@@ -20,6 +22,7 @@ import {
   Zap,
 } from 'lucide-react';
 import {FormEvent, useCallback, useEffect, useMemo, useRef, useState} from 'react';
+import {InviteFriendModal} from './components/InviteFriendModal';
 import {LegalDocType, LegalModal} from './components/LegalModal';
 import {OfflineIndicator, PWAInstallButton} from './components/PWAInstallButton';
 import {SignOffIntermission} from './components/SignOffIntermission';
@@ -467,6 +470,7 @@ export default function App() {
   const [newlyMasteredShow, setNewlyMasteredShow] = useState<string | null>(null);
   const [showSummary, setShowSummary] = useState(false);
   const [showSignOff, setShowSignOff] = useState(false);
+  const [showInviteModal, setShowInviteModal] = useState(false);
   const [legalDoc, setLegalDoc] = useState<LegalDocType | null>(null);
   const [checkoutBusy, setCheckoutBusy] = useState(false);
   const [checkoutError, setCheckoutError] = useState('');
@@ -1241,8 +1245,26 @@ export default function App() {
       };
     });
 
+    if (persisted.soundOn) {
+      try {
+        const AudioCtx =
+          window.AudioContext ||
+          (window as unknown as {webkitAudioContext?: typeof AudioContext}).webkitAudioContext;
+        if (AudioCtx) {
+          if (!audioCtxRef.current) {
+            audioCtxRef.current = new AudioCtx();
+          }
+          if (audioCtxRef.current.state === 'suspended') {
+            void audioCtxRef.current.resume();
+          }
+        }
+      } catch {
+        // Ignore audio unlock errors
+      }
+    }
+
     setShowSignOff(true);
-  }, [announcer, currentIndex, roundQuestions.length, roundScore]);
+  }, [announcer, currentIndex, persisted.soundOn, roundQuestions.length, roundScore]);
 
   // Lightning Broadcast 15-second countdown effect
   useEffect(() => {
@@ -1397,14 +1419,31 @@ export default function App() {
     setShowSummary(true);
   };
 
-  const handleShareProgress = (target: 'summary' | 'badges') => {
-    const text = `Classic 70's TV Trivia (RetroDial Interactive) | Streak: ${persisted.streak} Days | Score: ${persisted.score} Pts | Rank: ${getRank(persisted.score)} | Shows Mastered: ${masteredCount}/${SHOWS_MANIFEST.length}`;
+  const handleShareProgress = async (target: 'summary' | 'badges') => {
+    const shareUrl = 'https://retrodialinteractive.com';
+    const text = `Classic 70's TV Trivia (RetroDial Interactive) | Streak: ${persisted.streak} Days | Score: ${persisted.score} Pts | Rank: ${getRank(persisted.score)} | Shows Mastered: ${masteredCount}/${SHOWS_MANIFEST.length}\nPlay free in Safari or Chrome (no App Store needed!): ${shareUrl}`;
     const setMsg = target === 'summary' ? setShareNotice : setBadgeShareMsg;
+
+    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+      try {
+        await navigator.share({
+          title: "Classic 70's TV Trivia | RetroDial Interactive",
+          text: `Streak: ${persisted.streak} Days | Score: ${persisted.score} Pts | Rank: ${getRank(persisted.score)} — Play free in Safari or Chrome (no App Store needed!):`,
+          url: shareUrl,
+        });
+        setMsg('Shared! Friends can tap the link to play.');
+        return;
+      } catch (err) {
+        if (err instanceof Error && err.name === 'AbortError') {
+          return;
+        }
+      }
+    }
 
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard
         .writeText(text)
-        .then(() => setMsg('Progress copied to clipboard!'))
+        .then(() => setMsg('Progress & play link copied!'))
         .catch(() => setMsg(text));
     } else {
       setMsg(text);
@@ -1577,9 +1616,17 @@ export default function App() {
                   </div>
                 </div>
 
-                {/* Header Right Actions: Install App (PWA) + Mobile/Tablet Sound & Tune */}
+                {/* Header Right Actions: Install App (PWA) + Invite Friends QR + Mobile/Tablet Sound & Tune */}
                 <div className="flex w-full sm:w-auto flex-wrap items-center justify-end gap-2">
                   <PWAInstallButton />
+                  <button
+                    type="button"
+                    onClick={() => setShowInviteModal(true)}
+                    className="inline-flex min-h-[40px] cursor-pointer items-center justify-center gap-1.5 rounded-lg border-2 border-[#d4aa4d] bg-[#362010] px-3 py-1.5 text-xs sm:text-sm font-extrabold text-[#ffdf94] transition hover:bg-[#492c17]"
+                  >
+                    <QrCode className="h-4 w-4 shrink-0" />
+                    <span>Invite / QR</span>
+                  </button>
                   {dialOverrideIdx !== null && dialShowMeta && (
                     <button
                       type="button"
@@ -2091,10 +2138,19 @@ export default function App() {
                             </button>
                             <button
                               type="button"
-                              onClick={() => handleShareProgress('summary')}
-                              className="min-h-[44px] w-full sm:w-auto cursor-pointer rounded-lg border-2 border-[#2b1a0e] bg-[#366830] px-4 py-2.5 text-sm sm:text-base font-extrabold text-white shadow-[0_2px_0_#2b1a0e] hover:bg-[#2a5425]"
+                              onClick={() => void handleShareProgress('summary')}
+                              className="inline-flex min-h-[44px] w-full sm:w-auto cursor-pointer items-center justify-center gap-1.5 rounded-lg border-2 border-[#2b1a0e] bg-[#366830] px-4 py-2.5 text-sm sm:text-base font-extrabold text-white shadow-[0_2px_0_#2b1a0e] hover:bg-[#2a5425]"
                             >
-                              Share Progress
+                              <Share2 className="h-4 w-4 shrink-0" />
+                              <span>Share Progress</span>
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => setShowInviteModal(true)}
+                              className="inline-flex min-h-[44px] w-full sm:w-auto cursor-pointer items-center justify-center gap-1.5 rounded-lg border-2 border-[#2b1a0e] bg-[#fffaf0] px-4 py-2.5 text-sm sm:text-base font-extrabold text-[#1a1008] shadow-[0_2px_0_#2b1a0e] hover:bg-[#f4ead4]"
+                            >
+                              <QrCode className="h-4 w-4 shrink-0" />
+                              <span>Invite Friends (QR)</span>
                             </button>
                           </div>
                           {shareNotice && (
@@ -2363,10 +2419,19 @@ export default function App() {
                     <div className="flex flex-wrap items-center gap-3">
                       <button
                         type="button"
-                        onClick={() => handleShareProgress('badges')}
-                        className="min-h-[44px] w-full sm:w-auto cursor-pointer rounded-lg border-2 border-[#2b1a0e] bg-[#366830] px-4 py-2 text-sm sm:text-base font-extrabold text-white shadow-[0_2px_0_#2b1a0e] hover:bg-[#2a5425]"
+                        onClick={() => void handleShareProgress('badges')}
+                        className="inline-flex min-h-[44px] w-full sm:w-auto cursor-pointer items-center justify-center gap-1.5 rounded-lg border-2 border-[#2b1a0e] bg-[#366830] px-4 py-2 text-sm sm:text-base font-extrabold text-white shadow-[0_2px_0_#2b1a0e] hover:bg-[#2a5425]"
                       >
-                        Share My Stats &amp; Badges
+                        <Share2 className="h-4 w-4 shrink-0" />
+                        <span>Share My Stats &amp; Badges</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setShowInviteModal(true)}
+                        className="inline-flex min-h-[44px] w-full sm:w-auto cursor-pointer items-center justify-center gap-1.5 rounded-lg border-2 border-[#2b1a0e] bg-[#fffaf0] px-4 py-2 text-sm sm:text-base font-extrabold text-[#1a1008] shadow-[0_2px_0_#2b1a0e] hover:bg-[#f4ead4]"
+                      >
+                        <QrCode className="h-4 w-4 shrink-0" />
+                        <span>Invite Friends (QR)</span>
                       </button>
                       {badgeShareMsg && (
                         <span className="text-sm font-extrabold text-[#255920]">{badgeShareMsg}</span>
@@ -2872,16 +2937,22 @@ export default function App() {
         </div>
       )}
 
-      {/* KRD-70 Station Sign-Off & Static Snow Intermission */}
+      {/* KRD-70 Station Sign-Off Flag, Anthem, Test Pattern & Static Snow */}
       <SignOffIntermission
         open={showSignOff}
         soundEnabled={persisted.soundOn}
+        sharedAudioCtxRef={audioCtxRef}
         onTurnBackOn={handleTurnTvBackOn}
         onSpeakSignOff={speakSignOff}
         onStopAnnouncer={announcer.stop}
         announcerBusy={announcer.isLoading && announcer.activeKind === 'signoff'}
         announcerPlaying={announcer.isPlaying && announcer.activeKind === 'signoff'}
         announcerError={showSignOff ? announcer.error : null}
+      />
+
+      <InviteFriendModal
+        open={showInviteModal}
+        onClose={() => setShowInviteModal(false)}
       />
 
       <LegalModal
